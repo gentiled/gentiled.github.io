@@ -1,16 +1,128 @@
 [
   {
+    "objectID": "work/reactor-slides.html#human-performance-in-the-operation-of-small-modular-reactors",
+    "href": "work/reactor-slides.html#human-performance-in-the-operation-of-small-modular-reactors",
+    "title": "Davide Gentile",
+    "section": "Human performancein the operation ofsmall modular reactors",
+    "text": "Human performancein the operation ofsmall modular reactors\nA simulator-based research program to inform  control room design and nuclear regulation"
+  },
+  {
+    "objectID": "work/reactor-slides.html#context",
+    "href": "work/reactor-slides.html#context",
+    "title": "Davide Gentile",
+    "section": "Context",
+    "text": "Context\n\n\nHow do crews monitor and control small modular reactors when software handles some of the work? \n\nThis program addressed the need for data to guide control room design and help regulators assess how the reactors will be operated.  We got this data by having participants run scenarios in a simulator."
+  },
+  {
+    "objectID": "work/reactor-slides.html#program-scope",
+    "href": "work/reactor-slides.html#program-scope",
+    "title": "Davide Gentile",
+    "section": "Program Scope",
+    "text": "Program Scope\nThe NSERC–CNSC program had two objectives:\n\nGenerate evidence on operator performance to inform control room design and regulation.\nBuild Canadian capacity to study human performance in simulated nuclear operations.\n\nNSERC–CNSC research initiative"
+  },
+  {
+    "objectID": "work/reactor-slides.html#my-role",
+    "href": "work/reactor-slides.html#my-role",
+    "title": "Davide Gentile",
+    "section": "My role",
+    "text": "My role\nI led a team of 7 researchers\n\nScientific oversight: Guided study questions, experimental design, measurement, and analysis.\nResearch operations: Hired and trained assistants, guided simulator scenario development, and oversaw publication of results."
+  },
+  {
+    "objectID": "work/reactor-slides.html#program-topics",
+    "href": "work/reactor-slides.html#program-topics",
+    "title": "Davide Gentile",
+    "section": "Program topics",
+    "text": "Program topics\nEach researcher had their own research topics, including:\n\n\nDecision aids\nHow do computerized procedures influence operator performance?\n\nMulti-unit operations\nWhat are the implications of monitoring multiple reactors?\n\nPerformance measures\nWhich measures are more reliable for assessing performance?"
+  },
+  {
+    "objectID": "work/reactor-slides.html#evaluation-of-performance-measures",
+    "href": "work/reactor-slides.html#evaluation-of-performance-measures",
+    "title": "Davide Gentile",
+    "section": "Evaluation of performance measures",
+    "text": "Evaluation of performance measures\nWithin the wider program, I designed one experiment (n=26) that evaluated which measures were more reliable at picking up changes in situation awareness and workload, under different experimental conditions varying in level of automation (Type I, II, III) and scenario (normal vs abnormal)."
+  },
+  {
+    "objectID": "work/reactor-slides.html#reporting",
+    "href": "work/reactor-slides.html#reporting",
+    "title": "Davide Gentile",
+    "section": "Reporting",
+    "text": "Reporting\nApril 2025 progress briefing\nI prepared the briefing materials and joined the meeting in Ottawa to report progress to the CNSC, Canada’s nuclear regulator.\nWe reported initial findings and recommendations."
+  },
+  {
+    "objectID": "work/reactor-slides.html#impact",
+    "href": "work/reactor-slides.html#impact",
+    "title": "Davide Gentile",
+    "section": "Impact",
+    "text": "Impact\nWhat did the research program produce?\n\n\n1. New empirical data\nEvidence on operator performance to inform control room design and regulation.\n\n2. Stronger research capacity in Canada\nSimulator scenarios and trained researchers for future studies of human performance in nuclear operations."
+  },
+  {
+    "objectID": "work/index.html#nuclear-research-program",
+    "href": "work/index.html#nuclear-research-program",
+    "title": "Portfolio",
+    "section": "Nuclear research program",
+    "text": "Nuclear research program\nI led human-in-the-loop experiments at the University of Toronto on how automation affects small modular reactor operators, to inform control room design and regulation. Funded by Canada’s nuclear regulator (CNSC) and federal science and engineering research council (NSERC).\n\nHuman Factors Experiments"
+  },
+  {
+    "objectID": "work/index.html#nuclear-plant-designnuclear-plant-design",
+    "href": "work/index.html#nuclear-plant-designnuclear-plant-design",
+    "title": "Portfolio",
+    "section": "Nuclear plant design",
+    "text": "Nuclear plant design\nAt Kinectrics, I apply human factors to nuclear plant and equipment design, bringing the needs of operators and maintainers into engineering decisions.\n\nHuman Factors Consulting"
+  },
+  {
+    "objectID": "work/index.html#medical-device-designmedical-device-design",
+    "href": "work/index.html#medical-device-designmedical-device-design",
+    "title": "Portfolio",
+    "section": "Medical device design",
+    "text": "Medical device design\nI contributed task analysis and operating-experience research on a confidential device project. This case study shows how I’d assess use-related risk and plan evaluation for a radiopharmacy workstation.\n\nHuman Factors Consulting"
+  },
+  {
+    "objectID": "work/index.html#collision-risk-datacollision-risk-data",
+    "href": "work/index.html#collision-risk-datacollision-risk-data",
+    "title": "Portfolio",
+    "section": "Collision risk data",
+    "text": "Collision risk data\nUsing driving data from 3,854 rental-fleet drivers in South Korea, we compared five machine learning models and examined which driving and business factors could improve usage-based insurance models.\n\nML Data"
+  },
+  {
+    "objectID": "work/index.html#practical-model-explainabilitypractical-model-explainability",
+    "href": "work/index.html#practical-model-explainabilitypractical-model-explainability",
+    "title": "Portfolio",
+    "section": "Practical model explainability",
+    "text": "Practical model explainability\nI helped design and test a visualization that let Ericsson’s data scientists compare reliability results across multiple machine learning models and explanation methods.\n\nUX ML"
+  },
+  {
+    "objectID": "work/index.html#why-x-why-not-y-what-if-zwhy-x-why-not-y-what-if-z",
+    "href": "work/index.html#why-x-why-not-y-what-if-zwhy-x-why-not-y-what-if-z",
+    "title": "Portfolio",
+    "section": "Why X? Why-not Y? What-if Z?",
+    "text": "Why X? Why-not Y? What-if Z?\nI designed and ran experiments comparing how different explanations affect people’s decisions when they rely on machine learning advice for equipment diagnostics.\n\nML Experiments"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Davide Gentile",
     "section": "",
-    "text": "Hi, I’m a research leader with 7+ years of experience in AI governance and human oversight of safety-critical automation. I build 0-to-1 research programs, controlled experiments, and risk assessments. My work has informed national nuclear safety regulation, enterprise AI deployment strategy, and ML product design for global teams.\nIf you’d like to learn more about what I do, take a look at some recent work:\n\nTrust in human-AI interactions (2026) is an investigation on how trust is conceptualized across different disciplines.\nA human-subjects experiment (2023) testing the influence of different types of explanations of ML advice on user decisions, published in Artificial Intelligence.\nA follow-up experiment (2025) integrating counterfactual explanations, published in International Journal of Human-Computer Studies.\n\nFull list of publications on Google Scholar →"
+    "text": "Davide Gentile\n\n  Work\n\n\n\n        /\\__/\\_      /\\                         /\\\n   _/\\_/       \\_/\\_/  \\__/\\_          __/\\____/  \\__\n__/                          \\___/\\___/              \\_\n   \\_\\    \\_\\       \\__\\                \\_\\           \\_                   .:.\n ..''''.._       _..---...__       __..---..__              __..--'''''''---..__\n           '''---'          ''-----'          ''----...---'''    _..----.._      '''--.._\n     ...::::...       .....         ..::...             _..---''           ''-.._        \\\n __..:::       ''---''     ''--..__        ''--..___..-'      ...:::....         ''--..___\n\n   ▂▃▂ ▂▅▂▃  ▂▂▃ ▂▃▅▂ ▂▃▂▂  ▂▃▃▂▆▂ ▂▃▂ ▂▅▃▂▂  ▂▃▂▂▅▂  ▂▃▅▂▃ ▂▃▂ ▂▅▂▃▂ ▂▃▂\n..........................................................................................\n    ~~~~~~~~                           ~~~~~~                      ~~~~~~~~~\n                  ~~~~~~~~~~~~                         ~~~~~~~~\n  ~~~~~~                              ~~~~~~~~~~                            ~~~~~~~\n\n\n  Dark mode\n  Light mode"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Writing",
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "Work",
     "section": "",
-    "text": "Effect of this on that. May 2026"
+    "text": "Browse the Work portfolio"
+  },
+  {
+    "objectID": "work/reactor-research.html#nuclear-research-project",
+    "href": "work/reactor-research.html#nuclear-research-project",
+    "title": "Davide Gentile",
+    "section": "Nuclear research project",
+    "text": "Nuclear research project\n\n\nOverview\nIn 2024-25, I led the experimental team in a research program on small modular reactors. I oversaw study design and delivery, worked with research partners, and briefed Canada’s nuclear regulator. The presentation below walks through my role and what the research program delivered.\n\n\n\n\nFullscreen"
+  },
+  {
+    "objectID": "work/reactor-research.html#at-a-glance",
+    "href": "work/reactor-research.html#at-a-glance",
+    "title": "Davide Gentile",
+    "section": "At a glance",
+    "text": "At a glance\nMy role\nI led the experimental team, overseeing study design, measurement, and analysis. I hired and mentored research assistants who built simulator scenarios and ran participant sessions.\nResearch projects\n7+ projects focused on topics ranging from automated decision aids and computerized procedures, multi-unit reactor operations, and human performance measurement.\nOutcomes\nThe program produced original simulator scenarios, human performance data, and a published evaluation of four measures of operator awareness and workload.\nImpact\nThis work increased the evidence base for control room design and regulation of small modular reactors and expanded Canadian capacity to study operator performance in simulation. We provided our recommendations to Canada’s nuclear regulator in Ottawa.\n← Back to Portfolio"
   }
 ]
