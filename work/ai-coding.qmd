@@ -1,0 +1,90 @@
+---
+title: Should a software team pay for AI coding assistants?
+subtitle: Independent reanalysis of METR’s public experiment · Working draft
+---
+
+::: {.portfolio-prose}
+I’d run a limited pilot before buying licences for the whole team. The tool only needs to save a few minutes a week to cover a modest fee, but those savings can disappear if colleagues spend more time reviewing or fixing the code.
+
+## What the experiment can tell us
+
+In [METR’s early 2025 experiment](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), 16 experienced open-source developers completed 246 tasks in familiar repositories. METR randomly allowed AI on 136 tasks and disallowed it on 110. METR estimated that access to AI increased completion time by 19%.
+
+I asked a narrower question. How did access affect initial implementation time, before review? The AI group had longer tasks even by the developers’ pre-assignment forecasts. Expected time without AI averaged 116 minutes in that group and 106 in the comparison group.
+
+```{=html}
+<figure class="result-chart">
+  <strong>Change in initial coding time with AI access</strong>
+  <div class="effect-scale" aria-hidden="true">
+    <span class="effect-zero"></span>
+    <span class="effect-range"></span>
+    <b>+13.3%</b>
+    <div class="ticks"><span>−10%</span><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div>
+  </div>
+  <figcaption>Estimated increase of 13.3%. The approximate 95% interval runs from 5.7% faster to 36.5% slower. Based on 246 tasks from 16 developers.</figcaption>
+</figure>
+```
+
+## Comparing similar work
+
+I compared tasks within each developer, adjusting for the time they predicted they would need without AI. I modelled log minutes, so the estimate describes a proportional change in geometric mean time. It measures the effect of permission to use AI, regardless of whether the developer used it.
+
+I resampled whole developers 10,000 times to keep each person’s tasks together. With only 16 people, the uncertainty interval is approximate. Leaving out one developer at a time moved the estimate from an 8% increase to a 20% increase. The interval still includes a modest time saving.
+
+## What would make a licence worthwhile?
+
+Suppose a licence costs $30 a month and an hour of recovered engineering capacity is worth $75. The team would need to save **24 minutes per person per month** after review and rework. At 20 hours of eligible work per month, that’s a 2% reduction in time. These are illustrative assumptions.
+
+| Monthly licence | Minutes needed at $75/hour | Share of 20 hours |
+|---:|---:|---:|
+| $15 | 12 | 1% |
+| $30 | 24 | 2% |
+| $60 | 48 | 4% |
+
+The early study leaves that 2% saving plausible. It also leaves room for a substantial slowdown. [METR’s later study](https://metr.org/blog/2026-02-24-uplift-update/) found more favourable estimates, but developers reported holding back tasks on which they expected AI to help most. Comparing the two studies directly could confuse changes in task selection with improvements in the tools.
+
+## The pilot I’d run
+
+I’d register eligible tasks before revealing assignment, randomize access within developer and task type, and track total engineering minutes through review and fixes. I’d also monitor defects and unfinished work. I’d expand access if the estimated savings reliably cleared the team’s break-even point and quality held up. If uncertainty still spanned meaningful gains and losses, I’d collect more observations.
+
+::: {.callout-note collapse="true"}
+## Reproduce the analysis in Python
+
+Save [METR’s task records](https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/blob/main/data_complete.csv) as `data_complete.csv`. Run this code with NumPy installed.
+
+```python
+import csv
+from pathlib import Path
+import numpy as np
+
+rows = list(csv.DictReader(Path("data_complete.csv").open()))
+assert len({r["issue_id"] for r in rows}) == len(rows) == 246
+developers = sorted({r["dev_id"] for r in rows})
+assert len(developers) == 16
+
+# Within-developer regression of log initial minutes on assignment and log forecast.
+groups = []
+for dev in developers:
+    observations = np.array([
+        [float(r["ai_treatment"]), np.log(float(r["predicted_time_no_ai"])),
+         np.log(float(r["initial_implementation_time"]))]
+        for r in rows if r["dev_id"] == dev
+    ])
+    centred = observations - observations.mean(axis=0)
+    groups.append(centred.T @ centred)
+
+def percent_change(crossproducts):
+    total = np.sum(crossproducts, axis=0)
+    beta = np.linalg.solve(total[:2, :2], total[:2, 2])
+    return 100 * np.expm1(beta[0])
+
+rng = np.random.default_rng(2025)
+groups = np.array(groups)
+draws = [percent_change(groups[rng.integers(16, size=16)]) for _ in range(10000)]
+print(percent_change(groups), np.percentile(draws, [2.5, 97.5]))
+print([round(percent_change(np.delete(groups, i, axis=0)), 1) for i in range(16)])
+```
+:::
+
+[Back to selected work](../index.qmd){.next-project}
+:::

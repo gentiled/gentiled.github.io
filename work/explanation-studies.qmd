@@ -1,0 +1,30 @@
+---
+title: When do AI explanations improve decisions?
+subtitle: Two experiments in equipment maintenance · 2023 and 2025
+description: How three kinds of explanation affected the decision to accept or override a pump diagnosis.
+image: pump-interface.png
+---
+
+::: {.portfolio-prose}
+A diagnostic system flags a weak leak in a hydraulic pump and recommends an inspection. A severe leak would mean replacing the pump immediately. What would convince you to override the recommendation?
+
+I designed and ran two experiments to see how explanations changed that decision. My co-authors and I measured how often participants made the right call, how long they took and how much effort they reported.
+
+[![The three panels on the right explain the diagnosis. Below them, participants chose a maintenance action and rated their confidence. Open the full-size interface.](pump-interface.png){fig-alt="The model recommends scheduling an inspection. Participants can accept it or choose immediate replacement."}](pump-interface.png)
+
+## What participants saw
+
+In the first experiment, 25 engineering students worked with different displays. A **typical example** showed how the current sensor readings compared with previous weak leaks. A **contrast** showed how those readings compared with severe leaks. Participants made faster decisions and reported less workload with the typical example.
+
+In the follow-up, 24 engineering students also saw **counterfactuals**. These showed the smallest changes in sensor readings that would have led the model to predict a severe leak.
+
+## When people overruled correct advice
+
+With no explanation, participants rejected a correct recommendation **40%** of the time on average. With all three explanations, that figure fell to **21%**. Mean decision time was 95.7 seconds and 66.9 seconds respectively. The evidence for a time saving was less conclusive.
+
+For a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. The next test should check whether people still catch those mistakes.
+
+[Read the 2023 experiment](https://doi.org/10.1016/j.artint.2023.103945) · [Read the 2025 follow-up](https://doi.org/10.1016/j.ijhcs.2024.103434)
+
+[Next project · Predicting collision risk from 3,854 drivers](fleet-collision-risk.qmd){.next-project}
+:::

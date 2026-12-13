@@ -1,0 +1,8 @@
+---
+title: Work
+include-in-header:
+  text: '<meta http-equiv="refresh" content="0; url=../index.html">'
+---
+
+[Browse selected work](../index.qmd)
+

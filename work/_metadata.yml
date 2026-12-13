@@ -1,0 +1,2 @@
+﻿include-before-body:
+  - text: '<span hidden class="work-section-marker"></span>'

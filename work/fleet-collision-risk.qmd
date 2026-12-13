@@ -1,0 +1,40 @@
+---
+title: Predicting collision risk from 3,854 drivers
+subtitle: South Korean rental fleets · Transportation Research Record, 2026
+description: Comparing five classifiers in R using 2.19 million trips, with a focus on class imbalance and the cost of missed collisions.
+image: fleet-curves.png
+---
+
+::: {.portfolio-prose}
+How much does a corporate driver’s collision risk reflect their driving habits, and how much does it reflect the work they’re assigned? In the SK Networks fleet, both categories helped explain which drivers had collisions. This matters for usage-based insurance because an employee may have little control over how frequently they drive or how much time they spend on the road.
+
+A model that classified every driver as collision-free would have been **86.7% accurate**. It would also have missed all 514 drivers who had a collision. That made accuracy a poor guide to choosing a model.
+
+SK Networks collected the records in 2018. I wrote the R code for the analysis and worked with Trevor Waite to analyse and interpret the results. After screening trips for unreliable GPS data and excluding drivers with less than 1,000 km of travel, we had 2,193,723 trips from 3,854 drivers.
+
+## Comparing five models
+
+We used logistic regression to examine individual predictors and compared it with two tree-based approaches, random forest and gradient boosting, as well as nearest neighbours and a support vector machine. This let us test whether more flexible models could better distinguish drivers with a recorded collision.
+
+I used the `caret` package in R. We reserved 30% of the data for testing and used five-fold cross-validation on the remaining 70%. We compared the original training data with three ways to balance the groups, including creating synthetic examples of the smaller group.
+
+## What counts as a good prediction?
+
+We asked how often a model ranked a driver with a collision above one without. Random forest trained on the original class proportions ranked them correctly in **82.3%** of such pairs (AUROC 0.823).
+
+We also checked how many flagged drivers had a collision (precision) as we tried to capture more of the drivers who had one (recall). The same model had the largest area under the precision–recall curve, **0.417**, against a baseline of **0.133**.
+
+[![For each algorithm, these curves show the sampling strategy with the highest recall. Four used undersampling and one used oversampling. Open the full-size comparison.](fleet-curves.png){fig-alt="ROC and precision–recall curves for five resampled models. Precision varies considerably at low recall."}](fleet-curves.png)
+
+## What I’d check before using the model
+
+Rapid acceleration and deceleration mattered across models. So did time on the road. In a corporate fleet, an employee’s assignment can determine how often and how far they drive.
+
+[![Relative importance within three undersampled models. Driving time ranked first for logistic regression and random forest. Open the full-size figure.](fleet-predictors.png){fig-alt="Relative importance of driving patterns, working hours and vehicle characteristics in three models."}](fleet-predictors.png)
+
+Before using these scores for pricing, I’d test them on a later period and a different fleet. I’d also compare drivers with similar travel demands to see how much the model relies on work assignments.
+
+[Read the published study](https://doi.org/10.1177/03611981251372464)
+
+[Next project · Measuring workload and awareness in the control room](reactor-research.qmd){.next-project}
+:::

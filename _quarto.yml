@@ -1,21 +1,31 @@
+profile:
+  default: local
+
 project:
   type: website
-  output-dir: docs
+  output-dir: _local-preview
 
 website:
-  title: "Davide Gentile"
-  #navbar:
-    #left:
-      #- href: index.qmd
-        #text: Home
-      #- about.qmd
+  title: Davide Gentile
+  site-url: https://gentiled.github.io
+  search: false
+  open-graph: true
+  twitter-card: true
+  navbar:
+    collapse: false
+    right:
+      - href: index.qmd
+        text: Work
+      - href: about.qmd
+        text: About
 
 format:
   html:
-    theme: cosmo
-    css: styles.css
-    toc: true
-    toc-depth: 2
+    theme:
+      light: litera
+      dark: darkly
+    css: [styles.css, typography.css, portfolio.css]
+    date-format: YYYY
+    toc: false
 
 editor: visual
-

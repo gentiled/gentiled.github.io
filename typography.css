@@ -1,0 +1,178 @@
+/* Edit these values to change the typography across the website. */
+:root {
+  --column-width: 800px;
+  --body-font: system-ui, sans-serif;
+  --body-size: 16px;
+  --body-weight: 400;
+  --body-line-height: 1.55;
+  --title-size: 25.6px;
+  --section-size: 19.2px;
+  --heading-weight: 500;
+  --strong-weight: 600;
+  --paper: #fefefe;
+  --ink: #454545;
+  --muted: #555;
+  --accent: #0077aa;
+  --visited: #941352;
+}
+
+body {
+  font: var(--body-weight) var(--body-size)/var(--body-line-height) var(--body-font);
+}
+
+#quarto-content main.content,
+body:has(.writing-section-marker) #quarto-content main.quarto-banner-title-block,
+body:has(.writing-section-marker) #title-block-header .quarto-title-banner .quarto-title,
+body:has(.writing-section-marker) #title-block-header:has(.quarto-title-banner) .quarto-title-meta,
+#quarto-header .navbar-container {
+  box-sizing: border-box;
+  width: min(var(--column-width), calc(100% - 32px));
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
+#quarto-content main.content { padding-block: 2rem 3rem; }
+
+main.content h1.title,
+.quarto-title h1.title {
+  font-size: var(--title-size);
+  letter-spacing: normal;
+}
+
+main.content :is(h2, h3),
+body:has(.work-section-marker) main.content section.level2 > h2 {
+  font-size: var(--section-size);
+}
+
+main.content :is(h1, h2, h3, h4),
+.quarto-title h1.title,
+#quarto-header .navbar-brand,
+.quarto-listing .listing-title {
+  font-family: var(--body-font);
+  font-weight: var(--heading-weight);
+  letter-spacing: normal;
+}
+
+main.content :is(strong, b) { font-weight: var(--strong-weight); }
+
+#quarto-header .navbar {
+  position: static;
+  border-bottom: 0;
+}
+
+#quarto-header .navbar :is(.navbar-brand, .nav-link) {
+  font-size: var(--body-size);
+}
+
+main.content a:not(.anchorjs-link) { text-decoration: underline; }
+body.quarto-light main.content a:visited:not(.anchorjs-link) { color: var(--visited); }
+
+.work-entry { margin-block: 0 1.65rem; }
+.work-entry h2 { margin: 0 0 .25rem; }
+.work-entry > p { margin-bottom: .25rem; }
+.work-entry .project-meta p { margin: 0; }
+
+.page-links { margin-block: 0 1rem; }
+.page-links p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 5.6px 16px;
+  margin: 0;
+}
+
+html { scrollbar-gutter: stable; }
+
+#quarto-content main.content:has(.page-links) {
+  position: relative;
+  --page-top: 32px;
+  margin-block: 0;
+  padding-top: var(--page-top);
+}
+
+#quarto-content main.content:has(.page-links) #title-block-header {
+  margin: 0 0 9.6px;
+  padding: 0 3rem 0 0;
+}
+
+main.content:has(.page-links) #title-block-header h1.title {
+  margin: 0;
+  line-height: inherit;
+}
+
+.page-theme-toggle {
+  position: absolute;
+  top: calc(var(--page-top) + .25rem);
+  right: 0;
+  display: flex;
+  align-items: center;
+  width: 1.85rem;
+  height: 1.05rem;
+  padding: .125rem;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.page-theme-toggle::before {
+  content: "";
+  width: .65rem;
+  height: .65rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+body.quarto-dark .page-theme-toggle { justify-content: flex-end; }
+
+/* Quarto adds a floating fallback when its navbar is absent. */
+body:has(.page-theme-toggle) > .quarto-color-scheme-toggle.top-right { display: none; }
+
+
+/* Match the plain portfolio preview in light mode and keep dark mode neutral. */
+body.quarto-dark {
+  --paper: #181818;
+  --ink: #e4e4e4;
+  --muted: #bdbdbd;
+  --accent: #8bc8e6;
+  --visited: #d6a5c6;
+  --rule: #454545;
+  --surface: #202020;
+  --soft: #272727;
+}
+
+main.content p { margin-block: 0 1em; }
+main.content .page-links p { margin: 0; }
+
+#quarto-content main.content:has(.page-links) :is(section.level2 > h2, h2) {
+  margin: 25.6px 0 5.6px;
+  padding: 0;
+  line-height: inherit;
+  border: 0;
+}
+
+body.quarto-dark main.content a:visited:not(.anchorjs-link) { color: var(--visited); }
+
+/* Plain reading pages use the same text rhythm as the Jasper preview. */
+body:has(.page-links) #quarto-content {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+main.content:has(.page-links) .quarto-title-meta:not(:has(> *)) { display: none; }
+
+main.content:has(.page-links) :is(p, li, a) {
+  font-family: inherit;
+  line-height: inherit;
+}
+
+main.content:has(.page-links) a:not(.anchorjs-link),
+main.content:has(.page-links) a:not(.anchorjs-link):hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+main.content:has(.page-links) a:visited:not(.anchorjs-link) { color: var(--visited); }

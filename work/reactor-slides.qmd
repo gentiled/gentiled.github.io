@@ -1,0 +1,136 @@
+---
+title: "Human performance in the operation of small modular reactors"
+subtitle: "A simulator-based research program to inform control room design and nuclear regulation"
+format:
+  revealjs:
+    theme: default
+    slide-level: 2
+    center: false
+    controls: true
+    controls-layout: bottom-right
+    controls-back-arrows: visible
+    navigation-mode: linear
+    slide-number: c/t
+    transition: none
+    background-transition: none
+    incremental: false
+    include-in-header:
+      text: |
+        <style>
+          .reveal { --r-link-color: #173c5c; --r-link-color-hover: #244e70; }
+          .reveal .slides a { text-decoration: underline; }
+
+          .reveal .slide-number { right: 105px; }
+        </style>
+---
+
+## Context
+
+::::: columns
+::: {.column width="47%"}
+**How do crews monitor and control small modular reactors when software handles some of the work?** ![](control-room-cover.png){width="100%" fig-alt="Stylized illustration of two operators seated at a digital control room console."}
+:::
+
+::: {.column width="53%"}
+This program addressed the need for data to guide control room design and help regulators assess how the reactors will be operated.<br> <br> We got this data by having participants run scenarios in a simulator.
+:::
+:::::
+
+## Scope
+
+Two objectives:
+
+- Generate evidence on operator performance to inform control room design and regulation.
+- Build Canadian capacity to study human performance in simulated nuclear operations.
+
+the funding: [NSERC–CNSC research initiative](https://nserc.canada.ca/en/news/nserc-and-canadian-nuclear-safety-commission-launch-new-initiative-supporting-small-modular)
+
+## My role
+
+- **Scientific oversight:** Guided study questions, experimental design, measurement, and analysis.
+
+- **Research operations:** Led a team of 7 researchers, hired and trained assistants, guided simulator scenario development, and oversaw reporting of results.
+
+## Program topics
+
+Each researcher had their own research topics, including:
+
+:::::: columns
+::: {.column width="31%"}
+**Decision aids**
+
+How do computerized procedures influence operator performance?
+:::
+
+::: {.column width="31%"}
+**Multi-unit operations**
+
+What are the implications of monitoring multiple reactors?
+:::
+
+::: {.column width="31%"}
+**Performance measures**
+
+Which measures are more reliable for assessing performance?
+:::
+::::::
+
+## Evaluation of performance measures
+
+Within the wider program, I designed one experiment (n=26) that evaluated which measures were more reliable at picking up changes in situation awareness and workload, under different experimental conditions varying in level of automation (Type I, II, III) and scenario (normal vs abnormal).
+
+------------------------------------------------------------------------
+
+User scores for the four measures, by automation type and scenario
+
+::::: columns
+::: {.column width="67%"}
+![Sensitivity analysis (Gentile et al. 2026) \[[link](https://doi.org/10.1177/15553434261510195)\]](study-results.png){width="100%" fig-alt="Sensitivity of four measures to automation level and scenario"}
+:::
+
+::: {.column width="33%"}
+One workload measure, NASA-TLX, was sensitive to both automation type and scenario.
+:::
+:::::
+
+## Reporting
+
+**April 2025 progress briefing**
+
+I prepared the briefing materials and joined the meeting in Ottawa to report progress to the CNSC, Canada’s nuclear regulator.
+
+We reported initial findings and recommendations.
+
+## Impact
+
+What did the research program produce?
+
+::::: columns
+::: {.column width="48%"}
+**1. New empirical data**
+
+Evidence on operator performance to inform control room design and regulation.
+:::
+
+::: {.column width="48%"}
+**2. Stronger research capacity in Canada**
+
+Simulator scenarios and trained researchers for future studies of human performance in nuclear operations.
+:::
+:::::
+
+```{=html}
+<!-- Two-column slide template. Copy the lines inside this comment.
+## New slide title
+
+::::: columns
+::: {.column width="50%"}
+Left content
+:::
+
+::: {.column width="50%"}
+Right content
+:::
+:::::
+-->
+```

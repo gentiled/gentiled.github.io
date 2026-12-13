@@ -4,3 +4,9 @@
 .Ruserdata
 
 /.quarto/
+/.quarto-build-temp/
+/_local-preview/
+/_preview/
+/_saved-edits/
+/_release-preview/
+/InvestmentDesk-local/

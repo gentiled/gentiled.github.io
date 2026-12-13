@@ -1,0 +1,34 @@
+---
+title: Measuring workload and awareness in the control room
+subtitle: University of Toronto · NSERC–CNSC research program
+description: A simulator experiment with 26 participants tested four measures of workload and situation awareness against task performance.
+image: study-results.png
+---
+
+::: {.portfolio-prose}
+To compare control room designs, researchers need to know which measures can detect a change in operating conditions. We tested four measures in a nuclear plant simulator and examined how closely they tracked performance.
+
+[Open the nine-slide program overview](reactor-slides.qmd)
+
+## Leading the experiments
+
+From 2024 to 2025, I led a team of seven researchers studying how crews might operate small modular reactors. I oversaw study design and measurement, hired and trained research assistants, and guided scenario development. The team built the simulations and ran participant sessions. We briefed the Canadian Nuclear Safety Commission in Ottawa.
+
+## Testing the measures
+
+I designed an experiment in which 26 participants each completed routine and abnormal scenarios at three levels of automation. We compared two ways to measure workload and two ways to assess how well participants understood the state of the plant. We also recorded how long tasks took and how well participants controlled temperature.
+
+The summary on the homepage calls the workload questionnaire (NASA-TLX) and secondary task Workload 1 and 2. Awareness 1 was a self-rating (3D SART). Awareness 2 tested participants’ knowledge of the plant’s state (SACRI).
+
+![The NASA Task Load Index, shown at lower left, was the only measure sensitive to both automation level and scenario.](study-results.png){fig-alt="Four panels compare start-up and loss of feedwater across three automation levels. Workload ratings vary with both factors."}
+
+## Choosing what to measure next
+
+Several scores initially appeared to predict performance. For example, participants’ workload ratings were associated with how well they managed temperature. Most relationships weakened once we accounted for scenario and automation level.
+
+For a new control room design, I’d measure workload alongside temperature control under comparable conditions. That would let us ask two separate questions. Does the interface make the task feel easier? Does it help operators keep the plant within its operating limits?
+
+[Read the 2026 measurement study](https://doi.org/10.1177/15553434261510195)
+
+[Next project · When do AI explanations improve decisions?](explanation-studies.qmd){.next-project}
+:::
