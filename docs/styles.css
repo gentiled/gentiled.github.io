@@ -7,8 +7,11 @@
   --rule: #d8e1ea;
   --surface: #f8fafc;
   --soft: #eef4f9;
-  --art-bg: #e7eef6;
-  --art-ink: #22384f;
+  --art-bg: #eef0f1;
+  --art-ridge: #3d5789;
+  --art-hills: #6b625c;
+  --art-town: #765e68;
+  --art-sea: #31617e;
 }
 
 body.quarto-dark {
@@ -19,8 +22,11 @@ body.quarto-dark {
   --rule: #3b4b5d;
   --surface: #202d3b;
   --soft: #28384a;
-  --art-bg: #23354a;
-  --art-ink: #d6e7f9;
+  --art-bg: #23303e;
+  --art-ridge: #aabce7;
+  --art-hills: #c2b8ad;
+  --art-town: #d0b3bc;
+  --art-sea: #8ab8d7;
 }
 
 body, #quarto-header .navbar {
@@ -181,13 +187,42 @@ main:has(.editorial-selection) h1.title {
   margin-top: clamp(1rem, 10vh, 5rem);
 }
 
-.roseto-home h1 { font-size: 2rem; margin: 0 0 2rem; }
-.roseto-home nav {
+.roseto-home h1 { font-size: 1.6rem; margin: 0 0 .75rem; }
+.roseto-home [role="navigation"] {
   display: grid;
   justify-items: start;
   gap: .65rem;
   border-top: 1px solid var(--rule);
   padding-top: .85rem;
+}
+
+.roseto-home [role="navigation"] p { margin: 0; }
+.roseto-home [role="navigation"] p:empty { display: none; }
+
+#quarto-content main.content:has(.release-home-nav) {
+  max-width: 66rem;
+}
+
+.roseto-home:has(.release-home-nav) h1 { margin-bottom: .7rem; }
+
+.roseto-home .release-home-nav {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.roseto-home:has(.release-home-nav) .roseto-art { aspect-ratio: 9 / 4; }
+
+@media (min-width: 46rem) {
+  .roseto-home:has(.release-home-nav) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr);
+    gap: clamp(1.75rem, 5vw, 4rem);
+  }
+}
+
+@media (max-width: 45.999rem) {
+  .roseto-home:has(.release-home-nav) {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .roseto-art {
@@ -198,9 +233,14 @@ main:has(.editorial-selection) h1.title {
   justify-content: center;
   margin: 0;
   background: var(--art-bg);
-  color: var(--art-ink);
+  color: var(--art-ridge);
   container-type: inline-size;
 }
+
+.roseto-ridge { color: var(--art-ridge); }
+.roseto-hills { color: var(--art-hills); }
+.roseto-town { color: var(--art-town); }
+.roseto-sea { color: var(--art-sea); }
 
 .roseto-art pre {
   position: absolute;
@@ -265,7 +305,7 @@ body:has(.work-section-marker) main.content:not(:has(.work-gallery)) section.lev
 .project-deck p { margin-bottom: .45rem; }
 .project-deck p:last-child { margin-bottom: 0; }
 .project-deck:has(.project-deck-frame) {
-  --deck-width: min(52rem, calc(100vw - 2.2rem));
+  --deck-width: min(calc(100% + 5rem), calc(100vw - 2.2rem));
   width: var(--deck-width);
   margin-inline: calc((100% - var(--deck-width)) / 2);
 }
@@ -304,11 +344,42 @@ body:has(.work-section-marker) main.content:not(:has(.work-gallery)) section.lev
   min-width: 0;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--rule);
-  background: var(--surface);
-  padding: clamp(1rem, 2vw, 1.5rem);
+  border-top: 1px solid var(--rule);
+  padding: .95rem 0 .35rem;
 }
-.project-summary:focus-within { border-color: var(--accent); }
+
+.project-featured {
+  grid-column: 1 / -1;
+  padding: clamp(1.15rem, 3vw, 2rem);
+  border-top: 2px solid var(--accent);
+  background: var(--surface);
+}
+
+.project-summary.project-featured .project-kicker {
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.portfolio-secondary-heading {
+  grid-column: 1 / -1;
+  margin-top: .75rem;
+}
+
+.portfolio-secondary-heading h2 { margin: 0; font-size: 1.15rem; }
+
+.project-summary.project-featured h2 {
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  letter-spacing: -.015em;
+}
+
+.project-featured > p { max-width: 65ch; }
+
+.project-featured-link {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
 
 .project-summary h2 {
   margin: 0 0 .75rem;
@@ -337,16 +408,19 @@ body:has(.work-section-marker) main.content:not(:has(.work-gallery)) section.lev
 .project-meta p {
   display: flex;
   flex-wrap: wrap;
-  gap: .4rem;
+  column-gap: .65rem;
+  row-gap: .15rem;
   margin: 0;
 }
 
 .project-tag {
-  padding: .16rem .45rem;
-  background: var(--soft);
-  color: var(--ink);
+  color: var(--muted);
   font-size: .8125rem;
-  font-weight: 600;
+}
+
+.project-tag + .project-tag::before {
+  content: "·";
+  margin-inline-end: .65rem;
 }
 
 @media (max-width: 56rem) {

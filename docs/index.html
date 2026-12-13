@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
 
-<title>Davide Gentile</title>
+<title>Davide Gentile | Data Scientist</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -55,13 +56,45 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="portfolio.css">
+<meta property="og:title" content="Davide Gentile | Data Scientist">
+<meta property="og:description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
+<meta property="og:site_name" content="Davide Gentile">
+<meta name="twitter:title" content="Davide Gentile | Data Scientist">
+<meta name="twitter:description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
+<meta name="twitter:card" content="summary">
 </head>
 
-<body class="fullcontent">
+<body class="nav-fixed fullcontent">
 
 <div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Davide Gentile</span>
+    </a>
+  </div>
+          <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Work</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+</ul>
+          <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
@@ -71,33 +104,95 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="roseto-home">
-<div>
+<div class="portfolio-home">
+<section id="davide-gentile" class="level1 portfolio-intro">
 <h1>Davide Gentile</h1>
-<nav aria-label="Primary">
-  <a href="work/index.html">Work</a>
-</nav>
-</div>
-<figure class="roseto-art figure" aria-label="Roseto from the Adriatic, with Montepagano on the hill and mountains behind">
-<pre aria-hidden="true">        /\__/\_      /\                         /\
-   _/\_/       \_/\_/  \__/\_          __/\____/  \__
-__/                          \___/\___/              \_
-   \_\    \_\       \__\                \_\           \_                   .:.
- ..''''.._       _..---...__       __..---..__              __..--'''''''---..__
-           '''---'          ''-----'          ''----...---'''    _..----.._      '''--.._
-     ...::::...       .....         ..::...             _..---''           ''-.._        \
- __..:::       ''---''     ''--..__        ''--..___..-'      ...:::....         ''--..___
-
-   ▂▃▂ ▂▅▂▃  ▂▂▃ ▂▃▅▂ ▂▃▂▂  ▂▃▃▂▆▂ ▂▃▂ ▂▅▃▂▂  ▂▃▂▂▅▂  ▂▃▅▂▃ ▂▃▂ ▂▅▂▃▂ ▂▃▂
-..........................................................................................
-    ~~~~~~~~                           ~~~~~~                      ~~~~~~~~~
-                  ~~~~~~~~~~~~                         ~~~~~~~~
-  ~~~~~~                              ~~~~~~~~~~                            ~~~~~~~</pre>
+<p><strong>Data Scientist</strong></p>
+<p>I design experiments, build predictive models and test whether the metrics behind a decision measure what matters.</p>
+</section>
+<section id="selected-work" class="level2">
+<h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
+<div class="featured-study">
+<section id="can-driving-data-predict-collision-risk" class="level3 featured-study-copy">
+<h3 class="anchored" data-anchor-id="can-driving-data-predict-collision-risk">Can driving data predict collision risk?</h3>
+<p>I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable GPS data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.</p>
+<p>Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects the work a driver is assigned.</p>
+<p><em>R · Data validation · Predictive modelling</em></p>
+<p><a href="./work/fleet-collision-risk.html" class="case-link">Read the fleet analysis</a></p>
+</section>
+<figure class="result-chart figure">
+  <strong>AUROC on the held-out test set</strong>
+  <div class="bar-row" style="--value: 82.3%">Random forest <b>0.823</b></div>
+  <div class="bar-row" style="--value: 78.5%">Logistic regression <b>0.785</b></div>
+  <figcaption>Both models used the original training class proportions. Bars use a 0–1 scale. Values are from <a href="https://doi.org/10.1177/03611981251372464">Table 2 of the fleet study</a>.</figcaption>
 </figure>
-<button type="button" class="home-theme-toggle quarto-color-scheme-toggle" onclick="window.quartoToggleColorScheme()">
-  <span class="use-dark">Dark mode</span>
-  <span class="use-light">Light mode</span>
-</button>
+</div>
+<div class="featured-study">
+<section id="which-measures-can-detect-changes-in-control-room-workload-and-awareness" class="level3 featured-study-copy">
+<h3 class="anchored" data-anchor-id="which-measures-can-detect-changes-in-control-room-workload-and-awareness">Which measures can detect changes in control-room workload and awareness?</h3>
+<p>I led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.</p>
+<p>Only the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when comparing control-room designs.</p>
+<p><em>Experimental design · Metric validation · Statistical modelling</em></p>
+<p><a href="./work/reactor-research.html" class="case-link">Read the control-room study</a></p>
+</section>
+<div>
+<div class="measure-summary">
+  
+<table class="table" data-quarto-postprocess="true" aria-describedby="measure-note">
+<caption>Which measures detected a change?</caption>
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Measure</th>
+<th data-quarto-table-cell-role="th" scope="col">Automation level</th>
+<th data-quarto-table-cell-role="th" scope="col">Operating scenario</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-quarto-table-cell-role="th" scope="row">Workload questionnaire (NASA-TLX)</td>
+<td>Detected</td>
+<td>Detected</td>
+</tr>
+<tr class="even">
+<td data-quarto-table-cell-role="th" scope="row">Secondary-task performance</td>
+<td>—</td>
+<td>Detected</td>
+</tr>
+<tr class="odd">
+<td data-quarto-table-cell-role="th" scope="row">Self-rated awareness (3D SART)</td>
+<td>Detected</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td data-quarto-table-cell-role="th" scope="row">Situation awareness test (SACRI)</td>
+<td>—</td>
+<td>Detected</td>
+</tr>
+</tbody>
+</table>
+
+  <p id="measure-note">A dash means the study detected no statistically significant effect.</p>
+</div>
+</div>
+</div>
+<div class="featured-study">
+<section id="when-do-ai-explanations-improve-decisions" class="level3 featured-study-copy">
+<h3 class="anchored" data-anchor-id="when-do-ai-explanations-improve-decisions">When do AI explanations improve decisions?</h3>
+<p>I designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.</p>
+<p>In the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types. A follow-up design test should check whether users still recognize incorrect advice.</p>
+<p><em>Behavioural experimentation · Human–AI interaction</em></p>
+<p><a href="./work/explanation-studies.html" class="case-link">Read the AI explanation experiments</a></p>
+</section>
+<figure class="result-chart figure">
+  <strong>How often did people reject correct advice?</strong>
+  <div class="bar-row" style="--value: 40%">No explanation <b>40%</b></div>
+  <div class="bar-row" style="--value: 27%">Typical cases + contrast <b>27%</b></div>
+  <div class="bar-row" style="--value: 24%">Typical cases + counterfactual <b>24%</b></div>
+  <div class="bar-row" style="--value: 21%">All three explanations <b>21%</b></div>
+  <figcaption>Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale.</figcaption>
+</figure>
+</div>
+</section>
 </div>
 
 

@@ -1,0 +1,202 @@
+:root {
+  --visited: #49647a;
+  --portfolio-paper: #f8f6f0;
+  --portfolio-ink: #232623;
+  --portfolio-muted: #505853;
+  --portfolio-blue: #315970;
+  --portfolio-rule: #d7d9d0;
+  --portfolio-serif: Georgia, "Times New Roman", serif;
+}
+
+body.quarto-dark {
+  --portfolio-paper: #1c2326;
+  --portfolio-ink: #f3eee4;
+  --portfolio-muted: #c6cecb;
+  --portfolio-blue: #aacfe4;
+  --portfolio-rule: #475357;
+}
+
+body:has(.portfolio-home, .portfolio-prose) {
+  background: var(--portfolio-paper);
+  color: var(--portfolio-ink);
+}
+
+#quarto-header .navbar {
+  background: var(--portfolio-paper);
+  border-bottom: 1px solid var(--portfolio-rule);
+  color: var(--portfolio-ink);
+  padding-block: .75rem;
+}
+
+#quarto-header .navbar .navbar-container { width: min(68rem, calc(100% - 2rem)); }
+#quarto-header .navbar-brand,
+#quarto-header .navbar-nav .nav-link,
+#quarto-header .quarto-color-scheme-toggle { color: var(--portfolio-ink); }
+#quarto-header .navbar-brand { font-weight: 650; }
+#quarto-header .navbar-nav .nav-link.active { text-decoration: underline; text-underline-offset: .3em; }
+#quarto-header .navbar-nav { gap: clamp(.25rem, 2vw, 1.25rem); }
+#quarto-header .navbar .navbar-brand-container { margin-right: clamp(.5rem, 3vw, 2rem); }
+body:has(#quarto-header .navbar) .page-links { display: none; }
+
+#quarto-header .navbar :is(a, button):focus-visible,
+main.content :is(a, button):focus-visible {
+  outline: 3px solid var(--portfolio-blue);
+  outline-offset: 4px;
+}
+
+#quarto-content main.content:has(.portfolio-home) {
+  width: min(68rem, calc(100% - 2rem));
+  max-width: none;
+  padding-top: clamp(1.4rem, 3vw, 2.25rem);
+}
+
+main.content :is(.portfolio-home h1, .portfolio-home h2, .portfolio-home h3),
+main.content:has(.portfolio-prose) h1.title,
+main.content .portfolio-prose h2 {
+  font-family: var(--portfolio-serif);
+  color: var(--portfolio-ink);
+}
+
+.portfolio-intro { margin-bottom: 1.4rem; }
+main.content .portfolio-intro h1 {
+  margin: 0 0 .35rem;
+  font-size: clamp(2.1rem, 4.5vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -.04em;
+}
+.portfolio-intro p { margin: 0 0 .45rem; max-width: 38rem; }
+.portfolio-intro strong { color: var(--portfolio-blue); font-size: 1.2rem; }
+main.content .portfolio-home h2 { font-size: clamp(1.45rem, 3vw, 2rem); border: 0; margin: 0; }
+main.content .featured-study h3 {
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  margin: 0 0 .75rem;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.featured-study {
+  display: grid;
+  gap: 1.5rem clamp(2rem, 6vw, 5rem);
+  border-top: 1px solid var(--portfolio-rule);
+  padding-block: clamp(1.3rem, 3vw, 2rem);
+  align-items: start;
+}
+.featured-study:first-of-type { margin-top: .65rem; }
+.featured-study-copy { max-width: 41rem; }
+.featured-study-copy p,
+.portfolio-prose p { line-height: 1.65; }
+.featured-study-copy p:last-child,
+.featured-study figure { margin-bottom: 0; }
+
+@media (min-width: 53rem) {
+  .featured-study { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+}
+
+.measure-summary { background: var(--bs-body-bg); padding: 1rem; font-size: .88rem; }
+.measure-summary table { color: inherit; font-size: inherit; }
+.measure-summary caption { caption-side: top; color: inherit; font-weight: 700; }
+.measure-summary :is(th, td) { padding: .45rem .2rem; }
+.measure-summary p:last-child { margin: 0; color: var(--portfolio-muted); }
+.next-project { display: block; border-top: 1px solid var(--portfolio-rule); margin-top: 2rem; padding-top: 1rem; }
+.profile-links p { display: flex; align-items: center; gap: 1.5rem; margin-top: 2rem; }
+.profile-links a { font-weight: 600; }
+main.content :is(.portfolio-home, .portfolio-prose) :is(h1, h2, h3) { text-wrap: balance; }
+.portfolio-prose p, .featured-study-copy p { text-wrap: pretty; }
+.result-chart {
+  margin: 0;
+  padding: clamp(.85rem, 2vw, 1.35rem);
+  background: var(--bs-body-bg);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.result-chart strong { display: block; margin-bottom: 1rem; }
+.result-chart .bar-row { margin: .7rem 0; }
+.result-chart .bar-row b { float: right; font-variant-numeric: tabular-nums; }
+.result-chart .bar-row::after {
+  content: "";
+  display: block;
+  height: .65rem;
+  margin-top: .25rem;
+  background: linear-gradient(to right, var(--portfolio-blue) var(--value), var(--portfolio-rule) var(--value));
+}
+.result-chart figcaption { margin: 1rem 0 0; line-height: 1.5; color: var(--portfolio-muted); }
+.break-even {
+  margin-top: 1rem;
+  padding-top: .8rem;
+  border-top: 1px solid var(--portfolio-rule);
+}
+.break-even strong { margin-bottom: .25rem; }
+.featured-study > * { min-width: 0; }
+
+/* The horizontal scale spans −10% to +40%. */
+.effect-scale { position: relative; height: 6rem; margin: 0 1rem; }
+.effect-zero {
+  position: absolute;
+  left: 20%;
+  top: .2rem;
+  height: 3.7rem;
+  border-left: 1px dashed var(--portfolio-muted);
+}
+.effect-range {
+  position: absolute;
+  left: 8.6%;
+  width: 84.4%;
+  top: 2.5rem;
+  height: .18rem;
+  background: var(--portfolio-blue);
+}
+.effect-scale b {
+  position: absolute;
+  left: 46.6%;
+  transform: translateX(-50%);
+  text-align: center;
+}
+.effect-scale b::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 2.59rem;
+  transform: translate(-50%, -50%);
+  width: .85rem;
+  height: .85rem;
+  border-radius: 50%;
+  background: var(--portfolio-blue);
+}
+.ticks {
+  position: absolute;
+  top: 4rem;
+  width: 100%;
+  border-top: 1px solid var(--portfolio-rule);
+  display: flex;
+  justify-content: space-between;
+  font-size: .8rem;
+}
+.ticks span { width: 0; display: flex; justify-content: center; }
+.featured-study img, .portfolio-prose img { width: 100%; }
+@media (max-width: 25rem) {
+  .measure-summary { padding: .5rem; font-size: .84rem; }
+  .measure-summary :is(th, td) { padding-inline: .1rem; }
+  #quarto-header .navbar .navbar-container { padding-inline: 0; }
+  #quarto-header .navbar .navbar-brand { margin-right: 0; }
+}
+
+.featured-study img,
+.portfolio-prose img { max-width: 100%; height: auto; }
+.featured-study figcaption,
+.portfolio-prose figcaption,
+main.content:has(.portfolio-prose) .subtitle { color: var(--portfolio-muted); }
+body main.content :is(.portfolio-home, .portfolio-prose) a { color: var(--portfolio-blue); text-underline-offset: .2em; }
+.case-link { display: inline-block; font-weight: 650; }
+
+#quarto-content main.content:has(.portfolio-prose) {
+  width: min(44rem, calc(100% - 2rem));
+  padding-top: clamp(2rem, 5vw, 4rem);
+}
+main.content:has(.portfolio-prose) h1.title {
+  font-size: clamp(2.25rem, 6vw, 3.65rem);
+  line-height: 1.08;
+}
+main.content .portfolio-prose h2 {
+  font-size: 1.55rem;
+  border: 0;
+  padding: 0;
+}
