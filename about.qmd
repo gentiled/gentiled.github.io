@@ -2,16 +2,16 @@
 title: About
 ---
 
-::: {.portfolio-prose}
-Hello, I’m Davide Gentile. I’m a quantitative researcher interested in how technology can extend human capabilities and how data can help people make better decisions.
+:::: portfolio-prose
+I’m a quantitative researcher interested in how automation can extend human capabilities and how data can help people make better decisions.
 
-My path into engineering was somewhat unconventional. I studied *Lettere* in Bologna, Italy, where my coursework ranged from literature, history, and art to computer science. I then studied cognitive science of language in Hamilton, Canada, before getting a PhD in Industrial Engineering at the University of Toronto, where I specialized in human factors.
+My path into engineering was somewhat unconventional: I studied lettere in Bologna, where my coursework ranged from literature, history, and philology to computer science; I then studied cognitive science of language in Hamilton, before getting a PhD in industrial engineering in Toronto.
 
-During my doctoral research, I designed [experiments on human–AI interaction and collaboration](work/explanation-studies.qmd). I’ve also developed [predictive models of collision risk](work/fleet-collision-risk.qmd) using data from more than two million trips and led a research team studying [automation in nuclear control rooms](work/reactor-research.qmd).
+During my research, I designed [experiments on human–AI interaction](work/explanation-studies.qmd), developed [predictive models of collision risk](work/fleet-collision-risk.qmd) using data from 2M+ trips and led a research team studying [automation in nuclear control rooms](work/reactor-research.qmd).
 
-Today, I work in human factors at Kinectrics and teach at George Brown Polytechnic.
+Today, I work in human factors at Kinectrics and teach part-time at George Brown Polytechnic.
 
-::: {.profile-links}
+::: profile-links
 [LinkedIn](https://www.linkedin.com/in/davide-gentile-) [Publications](https://scholar.google.com/citations?user=hpdB69EAAAAJ&hl=en&oi=sra)
 :::
-:::
+::::

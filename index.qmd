@@ -1,26 +1,126 @@
 ---
-title: Davide Gentile
-#subtitle: Senior AI Governance Researcher
-image: docs/images/pr1.png
-about:
-  template: trestles
-  image-width: 13em
-  #image-shape: round
-  links:
-    - text: LinkedIn
-      href: https://www.linkedin.com/in/davide-gentile-/
-    - text: Google Scholar
-      href: https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=hpdB69EAAAAJ
+pagetitle: Davide Gentile | Data Scientist
+description: Experiments, predictive modelling and metric validation by Davide Gentile.
 ---
 
-Hi, I'm a research leader with 7+ years of experience in AI governance and human oversight of safety-critical automation. I build 0-to-1 research programs, controlled experiments, and risk assessments. My work has informed national nuclear safety regulation, enterprise AI deployment strategy, and ML product design for global teams.
+::::::::::::: portfolio-home
+::: portfolio-intro
+# Davide Gentile
 
-If you'd like to learn more about what I do, take a look at some recent work:
+**Data science and experimentation**
 
--   [Trust in human-AI interactions](https://srinstitute.utoronto.ca/s/SRI_Trust_in_human_AI_interactions_2026-06-09.pdf) (2026) is an investigation on how trust is conceptualized across different disciplines.
+I design experiments, build predictive models and test whether the metrics behind a decision measure what matters.
+:::
 
--   [A human-subjects experiment](https://www.sciencedirect.com/science/article/abs/pii/S0004370223000917) (2023) testing the influence of different types of explanations of ML advice on user decisions, published in *Artificial Intelligence*.
+## Selected work
 
--   [A follow-up experiment](https://www.sciencedirect.com/science/article/pii/S1071581924002179) (2025) integrating counterfactual explanations, published in *International Journal of Human-Computer Studies*.
+::::: {.content-visible unless-profile="release"}
+:::: featured-study
+::: featured-study-copy
+### Should a software team pay for AI coding assistants?
 
-Full list of publications on [Google Scholar →](https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=hpdB69EAAAAJ)
+I reanalysed a randomized experiment covering 246 tasks completed by 16 developers to estimate how AI access affected initial coding time. I then calculated how much time a team would need to save to cover the cost of a licence.
+
+At \$30 per month and \$75 per hour of engineering capacity, the break-even point is 24 minutes per developer per month. I’d run a pilot that measures coding, review and rework before buying licences for the whole team.
+
+*Experimentation · Causal inference · Cost–benefit analysis*
+
+[Read the analysis](work/ai-coding.qmd){.case-link}
+:::
+
+```{=html}
+<div class="result-chart">
+<figure>
+  <strong>Change in initial coding time with AI access</strong>
+  <div class="effect-scale" aria-hidden="true">
+    <span class="effect-zero"></span>
+    <span class="effect-range"></span>
+    <b>+13.3%</b>
+    <div class="ticks"><span>−10%</span><span>0%</span><span>10%</span><span>20%</span><span>30%</span><span>40%</span></div>
+  </div>
+  <figcaption>Estimated change of +13.3%, with an approximate 95% interval from −5.7% to +36.5%. The dashed line marks zero change.</figcaption>
+</figure>
+<div class="break-even"><strong>Break-even · 24 minutes per developer per month</strong>Net time saved across coding, review and rework, assuming a $30 monthly licence and $75 per hour of engineering capacity.</div>
+</div>
+```
+::::
+:::::
+
+:::: featured-study
+::: featured-study-copy
+### Can driving data predict collision risk?
+
+I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.
+
+Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs. type of the work a driver is assigned.
+
+*R · Data validation · Predictive modelling*
+
+[Read the fleet analysis](work/fleet-collision-risk.qmd){.case-link}
+:::
+
+```{=html}
+<figure class="result-chart">
+  <strong>AUROC on the held-out test set</strong>
+  <div class="bar-row" style="--value: 82.3%">Random forest <b>0.823</b></div>
+  <div class="bar-row" style="--value: 78.5%">Logistic regression <b>0.785</b></div>
+  <figcaption>Both models used the original training class proportions. Bars use a 0–1 scale. Values are from <a href="https://doi.org/10.1177/03611981251372464">Table 2 of the fleet study</a>.</figcaption>
+</figure>
+```
+::::
+
+:::: featured-study
+::: featured-study-copy
+### Not all measures are equal: a validation analysis of workload and situation awareness in the nuclear control room
+
+I led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.
+
+Only the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.
+
+*Experimental design · Metric validation · Statistical modelling*
+
+[Read the control-room study](work/reactor-research.qmd){.case-link}
+:::
+
+```{=html}
+<div class="measure-summary">
+  <table class="table" aria-describedby="measure-note">
+  <caption>Which measures detected a change?</caption>
+  <thead><tr><th scope="col">Measure</th><th scope="col">Automation level</th><th scope="col">Operating scenario</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">Workload questionnaire (NASA-TLX)</th><td>Detected</td><td>Detected</td></tr>
+    <tr><th scope="row">Secondary-task performance</th><td>—</td><td>Detected</td></tr>
+    <tr><th scope="row">Self-rated awareness (3D SART)</th><td>Detected</td><td>—</td></tr>
+    <tr><th scope="row">Situation awareness test (SACRI)</th><td>—</td><td>Detected</td></tr>
+  </tbody>
+</table>
+  <p id="measure-note">A dash means the study detected no statistically significant effect.</p>
+</div>
+```
+::::
+
+:::: featured-study
+::: featured-study-copy
+### When do AI explanations improve decisions, and when do they hinder them?
+
+I designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.
+
+In the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.
+
+*Behavioural experimentation · Human–AI interaction*
+
+[Read the AI explanation experiments](work/explanation-studies.qmd){.case-link}
+:::
+
+```{=html}
+<figure class="result-chart">
+  <strong>How often did people reject correct advice?</strong>
+  <div class="bar-row" style="--value: 40%">No explanation <b>40%</b></div>
+  <div class="bar-row" style="--value: 27%">Typical cases + contrast <b>27%</b></div>
+  <div class="bar-row" style="--value: 24%">Typical cases + counterfactual <b>24%</b></div>
+  <div class="bar-row" style="--value: 21%">All three explanations <b>21%</b></div>
+  <figcaption>Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale.</figcaption>
+</figure>
+```
+::::
+:::::::::::::
