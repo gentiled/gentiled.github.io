@@ -79,15 +79,15 @@ main.content .featured-study h3 {
   text-wrap: balance;
 }
 body main.content .portfolio-home .featured-study h3 a:any-link {
-  color: var(--portfolio-ink);
+  color: var(--portfolio-ink) !important;
   text-decoration: none;
 }
 .project-title-end { white-space: nowrap; }
-main.content .featured-study h3 .project-arrow,
-body main.content .portfolio-home .featured-study h3 a:any-link:hover {
+main.content .featured-study h3 .project-arrow {
   color: var(--portfolio-blue);
 }
 body main.content .portfolio-home .featured-study h3 a:any-link:hover {
+  color: var(--portfolio-blue) !important;
   text-decoration: underline;
   text-underline-offset: .16em;
 }
