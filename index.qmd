@@ -9,7 +9,7 @@ description: Experiments, predictive modelling and metric validation by Davide G
 
 **Data science and experimentation**
 
-I design experiments, build predictive models and test whether the metrics behind a decision measure what matters.
+I run experiments and build predictive models to assess risk, measure the effects of design choices, and inform decisions.
 :::
 
 ## Selected work
@@ -85,14 +85,14 @@ Only the workload questionnaire detected changes in both automation level and op
 ```{=html}
 <div class="measure-summary">
   <table class="table" aria-describedby="measure-note">
-  <caption>Which measures detected a change?</caption>
-  <thead><tr><th scope="col">Measure</th><th scope="col">Automation level</th><th scope="col">Operating scenario</th></tr></thead>
-  <tbody>
-    <tr><th scope="row">Workload questionnaire (NASA-TLX)</th><td>Detected</td><td>Detected</td></tr>
-    <tr><th scope="row">Secondary-task performance</th><td>—</td><td>Detected</td></tr>
-    <tr><th scope="row">Self-rated awareness (3D SART)</th><td>Detected</td><td>—</td></tr>
-    <tr><th scope="row">Situation awareness test (SACRI)</th><td>—</td><td>Detected</td></tr>
-  </tbody>
+<caption>Which measures detected a change?</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Automation level</th><th scope="col">Operating scenario</th></tr></thead>
+<tbody>
+  <tr><th scope="row">Workload questionnaire (NASA-TLX)</th><td>Detected</td><td>Detected</td></tr>
+  <tr><th scope="row">Secondary-task performance</th><td>—</td><td>Detected</td></tr>
+  <tr><th scope="row">Self-rated awareness (3D SART)</th><td>Detected</td><td>—</td></tr>
+  <tr><th scope="row">Situation awareness test (SACRI)</th><td>—</td><td>Detected</td></tr>
+</tbody>
 </table>
   <p id="measure-note">A dash means the study detected no statistically significant effect.</p>
 </div>
