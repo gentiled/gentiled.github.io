@@ -78,16 +78,16 @@ main.content .featured-study h3 {
   line-height: 1.24;
   text-wrap: balance;
 }
-main.content .featured-study h3 a:any-link {
+body main.content .portfolio-home .featured-study h3 a:any-link {
   color: var(--portfolio-ink);
   text-decoration: none;
 }
 .project-title-end { white-space: nowrap; }
 main.content .featured-study h3 .project-arrow,
-main.content .featured-study h3 a:any-link:hover {
+body main.content .portfolio-home .featured-study h3 a:any-link:hover {
   color: var(--portfolio-blue);
 }
-main.content .featured-study h3 a:any-link:hover {
+body main.content .portfolio-home .featured-study h3 a:any-link:hover {
   text-decoration: underline;
   text-underline-offset: .16em;
 }
