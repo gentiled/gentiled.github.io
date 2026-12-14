@@ -48,15 +48,13 @@ At \$30 per month and \$75 per hour of engineering capacity, the break-even poin
 
 :::: featured-study
 ::: featured-study-copy
-### Can driving data predict collision risk?
+### [Can driving data predict collision [risk? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/fleet-collision-risk.qmd) {.no-anchor}
 
 I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.
 
 Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs. type of the work a driver is assigned.
 
 *R · Data validation · Predictive modelling*
-
-[Read the fleet analysis](work/fleet-collision-risk.qmd){.case-link}
 :::
 
 ```{=html}
@@ -71,15 +69,13 @@ Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road
 
 :::: featured-study
 ::: featured-study-copy
-### Not all measures are equal: a validation analysis of workload and situation awareness in the nuclear control room
+### [Which measures of operator performance can we [trust? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reactor-research.qmd) {.no-anchor}
 
 I led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.
 
 Only the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.
 
 *Experimental design · Metric validation · Statistical modelling*
-
-[Read the control-room study](work/reactor-research.qmd){.case-link}
 :::
 
 ```{=html}
@@ -101,15 +97,13 @@ Only the workload questionnaire detected changes in both automation level and op
 
 :::: featured-study
 ::: featured-study-copy
-### When do AI explanations improve decisions, and when do they hinder them?
+### [When do AI explanations improve [decisions? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/explanation-studies.qmd) {.no-anchor}
 
 I designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.
 
 In the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.
 
 *Behavioural experimentation · Human–AI interaction*
-
-[Read the AI explanation experiments](work/explanation-studies.qmd){.case-link}
 :::
 
 ```{=html}

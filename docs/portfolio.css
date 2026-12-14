@@ -60,19 +60,42 @@ main.content .portfolio-prose h2 {
 .portfolio-intro { margin-bottom: 1.4rem; }
 main.content .portfolio-intro h1 {
   margin: 0 0 .35rem;
-  font-size: clamp(2.1rem, 4.5vw, 3rem);
+  font-size: clamp(2rem, 4vw, 2.6rem);
   line-height: 1.05;
   letter-spacing: -.04em;
 }
 .portfolio-intro p { margin: 0 0 .45rem; max-width: 38rem; }
-.portfolio-intro strong { color: var(--portfolio-blue); font-size: 1.2rem; }
-main.content .portfolio-home h2 { font-size: clamp(1.45rem, 3vw, 2rem); border: 0; margin: 0; }
+.portfolio-intro strong { color: var(--portfolio-blue); font-size: 1.1rem; }
+main.content .portfolio-home h2 {
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  font-weight: 500;
+  border: 0;
+  margin: 0;
+}
 main.content .featured-study h3 {
-  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  font-size: clamp(1.25rem, 2vw, 1.45rem);
   margin: 0 0 .75rem;
-  line-height: 1.2;
+  line-height: 1.24;
   text-wrap: balance;
 }
+main.content .featured-study h3 a:any-link {
+  color: var(--portfolio-ink);
+  text-decoration: none;
+}
+.project-title-end { white-space: nowrap; }
+main.content .featured-study h3 .project-arrow,
+main.content .featured-study h3 a:any-link:hover {
+  color: var(--portfolio-blue);
+}
+main.content .featured-study h3 a:any-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+main.content .featured-study h3 a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.featured-study-copy p > em:only-child { font-size: .9rem; }
 .featured-study {
   display: grid;
   gap: 1.5rem clamp(2rem, 6vw, 5rem);
@@ -185,7 +208,6 @@ main.content :is(.portfolio-home, .portfolio-prose) :is(h1, h2, h3) { text-wrap:
 .portfolio-prose figcaption,
 main.content:has(.portfolio-prose) .subtitle { color: var(--portfolio-muted); }
 body main.content :is(.portfolio-home, .portfolio-prose) a { color: var(--portfolio-blue); text-underline-offset: .2em; }
-.case-link { display: inline-block; font-weight: 650; }
 
 #quarto-content main.content:has(.portfolio-prose) {
   width: min(44rem, calc(100% - 2rem));
