@@ -1,0 +1,12 @@
+project:
+  output-dir: _local-preview
+  render:
+    - index.qmd
+    - about.qmd
+    - work.qmd
+    - work/index.qmd
+    - work/reactor-research.qmd
+    - work/reactor-slides.qmd
+    - work/explanation-studies.qmd
+    - work/fleet-collision-risk.qmd
+    - work/ai-coding.qmd
