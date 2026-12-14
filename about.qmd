@@ -5,11 +5,11 @@ title: About
 :::: portfolio-prose
 I’m a quantitative researcher interested in how automation can extend human capabilities and how data can help people make better decisions.
 
-I took a somewhat unconventional path into data science and experimentation. I studied lettere in Bologna, where my coursework ranged from literature, history and philology to computer science. I then moved to Canada, where I earned an MSc in cognitive science of language in Hamilton and a PhD in industrial engineering in Toronto.
+I took a somewhat unconventional path into data science and experimentation: I studied lettere in Bologna, where my coursework ranged from literature, history and philology to computer science; I then moved to Canada, where I got an MSc in cognitive science of language in Hamilton and a PhD in industrial engineering in Toronto.
 
-Along the way, I led a seven-person research team studying the [effects of automation on nuclear control room operators](work/reactor-research.qmd) for Canada’s nuclear regulator. I also designed experiments to determine  [which explanations help people distinguish](work/explanation-studies.qmd) correct from incorrect machine learning predictions, and developed [collision risk models](work/fleet-collision-risk.qmd) using over two million trips to inform usage-based insurance pricing.
+Along the way, I led a seven-person research team studying the [effects of automation on nuclear control room operators](work/reactor-research.qmd) for Canada’s nuclear regulator. I also designed experiments to determine  [which explanations help people distinguish](work/explanation-studies.qmd) correct from incorrect machine learning predictions, and developed [collision risk models](work/fleet-collision-risk.qmd) using 2M+ trips to inform usage-based insurance pricing.
 
-Today, I work in human factors engineering at Kinectrics and teach ethics and law for data science part-time at George Brown Polytechnic.
+Today, I work in human factors at Kinectrics and teach data science ethics and law part-time at George Brown Polytechnic.
 
 ::: profile-links
 [Publications ↗](https://scholar.google.com/citations?user=hpdB69EAAAAJ&hl=en&oi=sra)
