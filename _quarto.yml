@@ -13,6 +13,10 @@ website:
   twitter-card: true
   navbar:
     collapse: false
+    tools:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/davide-gentile-
+        text: LinkedIn
     right:
       - href: index.qmd
         text: Work
