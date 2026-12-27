@@ -1,5 +1,5 @@
 ---
-title: When do AI explanations improve decisions?
+title: Do AI explanations help people know when to trust AI?
 subtitle: Two experiments in equipment maintenance · 2023 and 2025
 description: How three kinds of explanation affected the decision to accept or override a pump diagnosis.
 image: pump-interface.png
@@ -18,13 +18,36 @@ In the first experiment, 25 engineering students worked with different displays.
 
 In the follow-up, 24 engineering students also saw **counterfactuals**. These showed the smallest changes in sensor readings that would have led the model to predict a severe leak.
 
-## When people overruled correct advice
+## When did people catch the AI’s mistakes?
 
-With no explanation, participants rejected a correct recommendation **40%** of the time on average. With all three explanations, that figure fell to **21%**. Mean decision time was 95.7 seconds and 66.9 seconds respectively. The evidence for a time saving was less conclusive.
+Each participant in the second experiment made 44 decisions in four blocks. We varied the order of the displays across participants. In each block the simulated AI gave nine correct diagnoses and two incorrect ones. Participants could spot a faulty diagnosis by consulting event logs that the AI could not see.
 
-For a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. The next test should check whether people still catch those mistakes.
+With all three explanations, participants rejected correct advice **21%** of the time, down from **40%** without explanations. But when the AI was wrong, the rate at which they caught it was 58% with all three explanations and 62% without them.
+
+| Display | Rejected correct advice | Caught incorrect advice |
+|:---|---:|---:|
+| No explanation | 40% | 62% |
+| Typical cases + contrast | 27% | 55% |
+| Typical cases + counterfactual | 24% | 65% |
+| All three | 21% | 58% |
+
+With only two incorrect diagnoses per block, an individual’s score for catching mistakes could only be 0%, 50% or 100%. That limits how precisely we can assess this part of the decision.
+
+::: {.callout-note collapse="true"}
+## Statistical analysis in R
+
+We calculated rates for each participant under each display. A repeated-measures analysis of variance showed that mistaken overrides varied by display, *F*(3, 69) = 5.20, *p* = .003. The comparison between all three explanations and baseline remained significant after Bonferroni correction (adjusted *p* = .01).
+
+The paper reported a Kruskal–Wallis test for catching incorrect advice (*p* = .85). That test treats groups as independent even though the same participants saw each display. I’d revisit this outcome with a trial-level logistic model accounting for repeated decisions by the same person.
+
+Signal detection sensitivity, which considers both kinds of responses, showed no clear difference across displays (*p* = .45). Mean decision time fell from 95.7 to 66.9 seconds for the baseline and all-three displays, respectively. The adjusted comparison was inconclusive (*p* = .07).
+:::
+
+Both experiments used engineering students in a simulated task. Experienced technicians may recognise fault patterns that students miss. I’d repeat the comparison with technicians before changing a maintenance display.
+
+For a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. I’d include enough incorrect diagnoses in the next test to estimate how often people catch them.
 
 [Read the 2023 experiment](https://doi.org/10.1016/j.artint.2023.103945) · [Read the 2025 follow-up](https://doi.org/10.1016/j.ijhcs.2024.103434)
 
-[Next project · Predicting collision risk from 3,854 drivers](fleet-collision-risk.qmd){.next-project}
+[Next project · Predicting collision risk from 2.19 million trips](fleet-collision-risk.qmd){.next-project}
 :::

@@ -1,0 +1,73 @@
+```{=html}
+<figure class="decision-pair">
+<div class="pair-grid">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 191" role="img" aria-label="When the AI was right. Share of diagnoses accepted. No explanation: 60%. A typical case plus a contrast: 73%. A typical case plus a what-if: 76%. A typical case with both: 79%.">
+<text x="112" y="16" font-size="15" font-weight="650">When the AI was right</text>
+<text x="112" y="34" class="tick">Share of diagnoses accepted</text>
+<g transform="translate(0 19)">
+<path stroke="var(--portfolio-rule)" d="M32 135H222"/>
+<text class="tick" x="14" y="139">50%</text>
+<path stroke="var(--portfolio-rule)" d="M32 105H222"/>
+<text class="tick" x="14" y="109">60%</text>
+<path stroke="var(--portfolio-rule)" d="M32 75H222"/>
+<text class="tick" x="14" y="79">70%</text>
+<path stroke="var(--portfolio-rule)" d="M32 45H222"/>
+<text class="tick" x="14" y="49">80%</text>
+<path stroke="var(--portfolio-muted)" stroke-dasharray="5 4" stroke-width="1.6" d="M32 105H222"/>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M60 105V66"/>
+<circle cx="60" cy="66" r="5" fill="currentColor"/>
+<text x="60" y="56" class="num">73%</text>
+</g>
+<text x="60" y="158">Contrast</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M127 105V57"/>
+<circle cx="127" cy="57" r="5" fill="currentColor"/>
+<text x="127" y="47" class="num">76%</text>
+</g>
+<text x="127" y="158">What-if</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M193 105V48"/>
+<circle cx="193" cy="48" r="5" fill="currentColor"/>
+<text x="193" y="38" class="num">79%</text>
+</g>
+<text x="193" y="158">Both</text>
+</g>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 191" role="img" aria-label="When the AI was wrong. Share of diagnoses rejected. No explanation: 62%. A typical case plus a contrast: 55%. A typical case plus a what-if: 65%. A typical case with both: 58%.">
+<text x="112" y="16" font-size="15" font-weight="650">When the AI was wrong</text>
+<text x="112" y="34" class="tick">Share of diagnoses rejected</text>
+<g transform="translate(0 19)">
+<path stroke="var(--portfolio-rule)" d="M32 135H222"/>
+<text class="tick" x="14" y="139">50%</text>
+<path stroke="var(--portfolio-rule)" d="M32 105H222"/>
+<text class="tick" x="14" y="109">60%</text>
+<path stroke="var(--portfolio-rule)" d="M32 75H222"/>
+<text class="tick" x="14" y="79">70%</text>
+<path stroke="var(--portfolio-rule)" d="M32 45H222"/>
+<text class="tick" x="14" y="49">80%</text>
+<path stroke="var(--portfolio-muted)" stroke-dasharray="5 4" stroke-width="1.6" d="M32 99H222"/>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M60 99V120"/>
+<circle cx="60" cy="120" r="5" fill="currentColor"/>
+<text x="60" y="138" class="num">55%</text>
+</g>
+<text x="60" y="158">Contrast</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M127 99V90"/>
+<circle cx="127" cy="90" r="5" fill="currentColor"/>
+<text x="127" y="80" class="num">65%</text>
+</g>
+<text x="127" y="158">What-if</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M193 99V111"/>
+<circle cx="193" cy="111" r="5" fill="currentColor"/>
+<text x="193" y="129" class="num">58%</text>
+</g>
+<text x="193" y="158">Both</text>
+</g>
+</svg></div>
+<div class="ref">No explanation · 60% of correct diagnoses accepted, 62% of errors caught</div>
+<figcaption>Each display showed a typical case. <b>Contrast</b> compared diagnoses. <b>What-if</b> showed what would change the diagnosis. <a href="https://doi.org/10.1016/j.ijhcs.2024.103434" aria-label="Source for the AI explanation study">Source ↗</a></figcaption>
+</figure>
+```

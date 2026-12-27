@@ -28,7 +28,7 @@ format:
     theme:
       light: litera
       dark: darkly
-    css: [styles.css, typography.css, portfolio.css]
+    css: portfolio.css
     date-format: YYYY
     toc: false
 

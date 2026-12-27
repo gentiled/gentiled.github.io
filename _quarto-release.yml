@@ -9,3 +9,5 @@ project:
     - work/reactor-slides.qmd
     - work/explanation-studies.qmd
     - work/fleet-collision-risk.qmd
+    - work/reliability-engineering-interfaces/index.qmd
+    - work/medical-device.qmd

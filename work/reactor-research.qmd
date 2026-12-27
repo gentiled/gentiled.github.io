@@ -1,34 +1,125 @@
 ---
-title: Measuring workload and awareness in the control room
+title: How can operators supervise multiple automated reactors?
 subtitle: University of Toronto · NSERC–CNSC research program
-description: A simulator experiment with 26 participants tested four measures of workload and situation awareness against task performance.
+description: Leading experimental research on reactor supervision and testing what workload and awareness scores tell us about operator performance.
 image: study-results.png
 ---
 
-::: {.portfolio-prose}
-To compare control room designs, researchers need to know which measures can detect a change in operating conditions. We tested four measures in a nuclear plant simulator and examined how closely they tracked performance.
+::: portfolio-prose
+A crew monitoring four automated reactors sees an alarm on one unit. While they investigate, what helps them notice a change on another? And if a new interface makes their work feel easier, how can we tell whether they actually perform better?
 
-[Open the nine-slide program overview](reactor-slides.qmd)
+As a postdoctoral researcher at the University of Toronto, I led a seven-person team investigating these questions. My own experiment addressed the second one. **Workload ratings helped predict temperature control, but their apparent link to the number of actions disappeared once we accounted for operating conditions.**
 
-## Leading the experiments
+[Open the nine-slide research overview](reactor-slides.qmd)
 
-From 2024 to 2025, I led a team of seven researchers studying how crews might operate small modular reactors. I oversaw study design and measurement, hired and trained research assistants, and guided scenario development. The team built the simulations and ran participant sessions. We briefed the Canadian Nuclear Safety Commission in Ottawa.
+## What the research program asked
 
-## Testing the measures
+The Natural Sciences and Engineering Research Council of Canada and the Canadian Nuclear Safety Commission (CNSC) launched a [research initiative on small modular reactors](https://research.mcmaster.ca/funding/small-modular-reactors-research-grant-initiative-national-sciences-and-engineering-research-council-of-canada-nserc-cnsc/) to support regulatory decisions and build research capacity in Canada. Our group investigated how to evaluate the demands that new control room designs place on people.
 
-I designed an experiment in which 26 participants each completed routine and abnormal scenarios at three levels of automation. We compared two ways to measure workload and two ways to assess how well participants understood the state of the plant. We also recorded how long tasks took and how well participants controlled temperature.
+Greg Jamieson was the principal investigator. I led the analytical and experimental teams in 2024–2025. I hired and trained research assistants, guided simulator scenario development and reviewed experimental designs, measures and statistical analyses. Students and collaborators built simulations and ran participant sessions.
 
-The summary on the homepage calls the workload questionnaire (NASA-TLX) and secondary task Workload 1 and 2. Awareness 1 was a self-rating (3D SART). Awareness 2 tested participants’ knowledge of the plant’s state (SACRI).
+I designed the human performance measurement experiment and led its publication. I also supervised work on three related questions.
 
-![The NASA Task Load Index, shown at lower left, was the only measure sensitive to both automation level and scenario.](study-results.png){fig-alt="Four panels compare start-up and loss of feedwater across three automation levels. Workload ratings vary with both factors."}
+- **Multi-unit supervision.** How does monitoring several reactors change the demands on a crew?
+- **Differences in load.** What happens when the units serve different loads or operate in different states?
+- **Automation failure.** When an automated system fails, what information helps people understand the failure and take over?
 
-## Choosing what to measure next
+A separate team reviewed evidence on automation failures across studies.
 
-Several scores initially appeared to predict performance. For example, participants’ workload ratings were associated with how well they managed temperature. Most relationships weakened once we accounted for scenario and automation level.
+## Designing for four reactors
 
-For a new control room design, I’d measure workload alongside temperature control under comparable conditions. That would let us ask two separate questions. Does the interface make the task feel easier? Does it help operators keep the plant within its operating limits?
+Our team worked on an interface for monitoring four reactors. One design decision is how much of the plant overview should remain visible when a crew examines an individual unit.
 
-[Read the 2026 measurement study](https://doi.org/10.1177/15553434261510195)
+![Conceptual diagram of a crew monitoring four reactors while inspecting one unit in detail.](multi-unit.svg){fig-alt="Four reactors connect to an overview display with Unit 3 selected for detailed inspection."}
 
-[Next project · When do AI explanations improve decisions?](explanation-studies.qmd){.next-project}
+## Designing an experiment within a year
+
+I had a year to design and run the measurement study. Should I train separate groups on different versions of a computerized procedure or have everyone try all three? Separate groups would avoid practice carrying over from one version to the next, but differences in how quickly people learned the simulator could obscure the effect of automation.
+
+I chose a **repeated-measures design**. Each person served as their own comparison, so everyone we trained contributed evidence about all three procedures. Our power calculation called for at least 24 participants. We recruited 26 engineering students.
+
+We used **Rancor**, a simplified nuclear plant simulator, for this experiment. It was separate from the four-reactor interface project.
+
+| Procedure | Who checks the conditions? | Who carries out the action? |
+|:---|:---|:---|
+| I | Participant | Participant |
+| II | Participant with a decision aid | Participant |
+| III | Participant with a decision aid | Participant with an action aid |
+
+Each participant completed six trials. They started the reactor three times, then diagnosed a loss of feedwater and shut the reactor down three times.
+
+**The trade-off was practice.** If everyone tried the most automated procedure last, familiarity with the simulator could make that procedure look easier. We distributed all six possible procedure orders across participants. Each person kept the same order in both scenarios.
+
+We always ran start-up first. We can compare procedures within each scenario, but differences between scenarios could also reflect practice or fatigue.
+
+After each trial, participants rated their workload and situation awareness and answered questions about the plant. A secondary task measured how well they could respond to sounds while operating the simulator.
+
+## Which measures picked up a difference?
+
+| Measure | Automation level | Scenario |
+|:---|:---:|:---:|
+| Workload rating (NASA-TLX) | Yes | Yes |
+| Secondary task performance | No | Yes |
+| Self-rated awareness (3D SART) | Yes | No |
+| Plant state knowledge (SACRI) | No | Yes |
+
+“Yes” indicates a statistically significant effect. “No” means we did not detect one in this experiment.
+
+[![Only the workload questionnaire detected changes in both conditions. Open the full-size study figure.](study-results.png){fig-alt="Four panels compare start-up and loss of feedwater across three automation levels. NASA-TLX varies with both factors."}](study-results.png)
+
+## How consistent were the scores?
+
+The NASA Task Load Index (NASA-TLX) had the highest estimated reliability. The uncertainty intervals overlap, so the estimates alone give us little basis for a firm ranking.
+
+```{=html}
+<figure class="result-chart consistency">
+<strong>Reliability estimates and 95% confidence intervals</strong>
+<div class="icc-axis" aria-hidden="true"><span>0</span><span>0.5</span><span>1</span></div>
+<div class="icc-row"><span>Workload rating</span><i aria-hidden="true" style="--low:57%;--estimate:72%;--high:84%"></i><span>0.72 (0.57–0.84)</span></div>
+<div class="icc-row"><span>Awareness rating</span><i aria-hidden="true" style="--low:40%;--estimate:57%;--high:74%"></i><span>0.57 (0.40–0.74)</span></div>
+<div class="icc-row"><span>Plant knowledge test</span><i aria-hidden="true" style="--low:36%;--estimate:52%;--high:70%"></i><span>0.52 (0.36–0.70)</span></div>
+<div class="icc-row"><span>Secondary task</span><i aria-hidden="true" style="--low:30%;--estimate:51%;--high:73%"></i><span>0.51 (0.30–0.73)</span></div>
+<figcaption>Each dot shows an intraclass correlation. Higher values indicate more consistent scores. Lines show uncertainty around each estimate. <a href="https://doi.org/10.1177/15553434261510195">Table 5</a></figcaption>
+</figure>
+```
+
+## Did workload predict performance?
+
+People who reported higher workload spent less time within the target temperature range. That relationship persisted when we included scenario and procedure type in the model. The same adjustment changed what we could conclude about the number of actions.
+
+| Outcome | Adjusted R² with workload alone | With scenario and procedure type added |
+|:---|---:|---:|
+| Time in temperature range | .02 | .18 |
+| Number of actions | .04 | .66 |
+
+The figures describe the fit of each **whole model**. The larger improvement for action count makes sense. A procedure that helps execute a step changes how many actions the participant needs to take. Once we accounted for the procedure and scenario, workload no longer added clear information about action count.
+
+::: {.callout-note collapse="true"}
+## Experimental design, analysis and limitations
+
+We planned for a within-person effect of *f* = .25 at 90% power and α = .05. The available observations varied by measure, particularly for the secondary task.
+
+We used repeated-measures analysis of variance to test sensitivity to the two experimental factors. We examined correlations among measures for redundancy and used regression to assess whether they explained performance beyond the experimental conditions. We also assessed score reliability and the internal consistency of NASA-TLX (Cronbach’s α = .76).
+
+The regression results describe associations within these trials. They do not establish that reducing perceived workload improves temperature control. A post-trial knowledge test can also miss brief lapses in awareness. I’d test these measures with experienced crews before drawing conclusions about multi-unit operations.
+:::
+
+## What I’d recommend to a regulator
+
+**Ask for evidence that matches the claim.** If the claim is that a procedure reduces workload, NASA-TLX was the most informative of the four measures in our study. If the claim is that crews control the plant more effectively, I’d also want to see an operational outcome such as time in the target temperature range.
+
+**Specify what differs between units.** Two control rooms can each oversee four reactors and place different demands on crews. I’d ask which units share a design, which serve different loads and what the crew must do when units are in different operating states. Those details help reviewers judge whether results from one configuration apply to another.
+
+**Test the moments when demands compete.** Before drawing conclusions about moving from one reactor to four, I’d compare matched scenarios with experienced crews. In the four-unit condition, introduce a change on a second unit while the crew investigates the first. Measure how quickly they notice it and whether they finish the original task correctly. Our measurement experiment alone cannot establish how performance changes with the number of units.
+
+The same test could help evaluate a dispatcher’s display for a fleet of autonomous vehicles. Can the dispatcher respond to one vehicle without missing a problem elsewhere?
+
+## Briefing and publications
+
+I prepared materials for the April 2025 progress briefing in Ottawa and joined the team in reporting preliminary findings to the CNSC. The recommendations above are my interpretation of the research today.
+
+- **First author, 2026.** [Psychometric evaluation of situation awareness and workload measures in a nuclear microworld simulation](https://doi.org/10.1177/15553434261510195). *Journal of Cognitive Engineering and Decision Making*.
+- **Co-author, 2025.** [How differences in small modular reactor design could affect human performance](https://www.ans.org/meetings/ac2025/session/view-3315/). Kingba Lawson-Jack, Stacey Zoutis, Davide Gentile and Greg A. Jamieson, NPIC&HMIT.
+
+[Next project · Do AI explanations help people know when to trust AI?](explanation-studies.qmd){.next-project}
 :::

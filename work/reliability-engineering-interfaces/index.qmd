@@ -1,0 +1,26 @@
+---
+title: Comparing machine learning predictions at Ericsson
+subtitle: Ericsson Global AI Accelerator · Interface design and evaluation
+description: A visual approach to comparing model outputs and explanations for reliability engineers.
+image: polar-chart.png
+---
+
+::: portfolio-prose
+A reliability engineer comparing two classifiers has two questions. Do the models predict the same class? Do they give weight to the same inputs? Even when the predictions agree, the explanations may differ.
+
+## Reading a prediction
+
+As an intern at Ericsson, I worked with a team to design a polar chart that lets engineers compare machine learning models and explanation methods. The chart puts the predicted class and information about individual features in the same view.
+
+[![Open the full-size annotated chart.](polar-chart.png){fig-alt="The left diagram labels the symbols for individual features. The right shows a predicted class within a three-class plot."}](polar-chart.png)
+
+To compare two outputs, start with the predicted class. Then compare the symbols for each feature to see which variables stand out. If the important variables change, an engineer has a specific discrepancy to investigate.
+
+## What the evaluation established
+
+Ericsson data scientists used the chart to identify key variables and review model outputs. That evaluation addressed how people read the model. Whether the chart improves maintenance decisions would require a separate test with reliability engineers working through representative cases.
+
+[Read the design paper in Ergonomics in Design](https://doi.org/10.1177/10648046231166047)
+
+[Back to selected work](../../index.qmd){.next-project}
+:::

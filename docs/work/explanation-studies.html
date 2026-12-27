@@ -8,7 +8,7 @@
 
 <meta name="description" content="How three kinds of explanation affected the decision to accept or override a pump diagnosis.">
 
-<title>Davide Gentile - When do AI explanations improve decisions?</title>
+<title>Davide Gentile - Do AI explanations help people know when to trust AI?</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -55,16 +55,14 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../typography.css">
 <link rel="stylesheet" href="../portfolio.css">
-<meta property="og:title" content="Davide Gentile - When do AI explanations improve decisions?">
+<meta property="og:title" content="Davide Gentile - Do AI explanations help people know when to trust AI?">
 <meta property="og:description" content="How three kinds of explanation affected the decision to accept or override a pump diagnosis.">
 <meta property="og:image" content="https://gentiled.github.io/work/pump-interface.png">
 <meta property="og:site_name" content="Davide Gentile">
 <meta property="og:image:height" content="683">
 <meta property="og:image:width" content="1703">
-<meta name="twitter:title" content="Davide Gentile - When do AI explanations improve decisions?">
+<meta name="twitter:title" content="Davide Gentile - Do AI explanations help people know when to trust AI?">
 <meta name="twitter:description" content="How three kinds of explanation affected the decision to accept or override a pump diagnosis.">
 <meta name="twitter:image" content="https://gentiled.github.io/work/pump-interface.png">
 <meta name="twitter:image-height" content="683">
@@ -111,7 +109,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">When do AI explanations improve decisions?</h1>
+<h1 class="title">Do AI explanations help people know when to trust AI?</h1>
 <p class="subtitle lead">Two experiments in equipment maintenance · 2023 and 2025</p>
 </div>
 
@@ -148,12 +146,64 @@ ul.task-list li input[type="checkbox"] {
 <p>In the first experiment, 25 engineering students worked with different displays. A <strong>typical example</strong> showed how the current sensor readings compared with previous weak leaks. A <strong>contrast</strong> showed how those readings compared with severe leaks. Participants made faster decisions and reported less workload with the typical example.</p>
 <p>In the follow-up, 24 engineering students also saw <strong>counterfactuals</strong>. These showed the smallest changes in sensor readings that would have led the model to predict a severe leak.</p>
 </section>
-<section id="when-people-overruled-correct-advice" class="level2">
-<h2 class="anchored" data-anchor-id="when-people-overruled-correct-advice">When people overruled correct advice</h2>
-<p>With no explanation, participants rejected a correct recommendation <strong>40%</strong> of the time on average. With all three explanations, that figure fell to <strong>21%</strong>. Mean decision time was 95.7 seconds and 66.9 seconds respectively. The evidence for a time saving was less conclusive.</p>
-<p>For a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. The next test should check whether people still catch those mistakes.</p>
+<section id="when-did-people-catch-the-ais-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="when-did-people-catch-the-ais-mistakes">When did people catch the AI’s mistakes?</h2>
+<p>Each participant in the second experiment made 44 decisions in four blocks. We varied the order of the displays across participants. In each block the simulated AI gave nine correct diagnoses and two incorrect ones. Participants could spot a faulty diagnosis by consulting event logs that the AI could not see.</p>
+<p>With all three explanations, participants rejected correct advice <strong>21%</strong> of the time, down from <strong>40%</strong> without explanations. But when the AI was wrong, the rate at which they caught it was 58% with all three explanations and 62% without them.</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Display</th>
+<th style="text-align: right;">Rejected correct advice</th>
+<th style="text-align: right;">Caught incorrect advice</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">No explanation</td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">62%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Typical cases + contrast</td>
+<td style="text-align: right;">27%</td>
+<td style="text-align: right;">55%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Typical cases + counterfactual</td>
+<td style="text-align: right;">24%</td>
+<td style="text-align: right;">65%</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">All three</td>
+<td style="text-align: right;">21%</td>
+<td style="text-align: right;">58%</td>
+</tr>
+</tbody>
+</table>
+<p>With only two incorrect diagnoses per block, an individual’s score for catching mistakes could only be 0%, 50% or 100%. That limits how precisely we can assess this part of the decision.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Statistical analysis in R
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>We calculated rates for each participant under each display. A repeated-measures analysis of variance showed that mistaken overrides varied by display, <em>F</em>(3, 69) = 5.20, <em>p</em> = .003. The comparison between all three explanations and baseline remained significant after Bonferroni correction (adjusted <em>p</em> = .01).</p>
+<p>The paper reported a Kruskal–Wallis test for catching incorrect advice (<em>p</em> = .85). That test treats groups as independent even though the same participants saw each display. I’d revisit this outcome with a trial-level logistic model accounting for repeated decisions by the same person.</p>
+<p>Signal detection sensitivity, which considers both kinds of responses, showed no clear difference across displays (<em>p</em> = .45). Mean decision time fell from 95.7 to 66.9 seconds for the baseline and all-three displays, respectively. The adjusted comparison was inconclusive (<em>p</em> = .07).</p>
+</div>
+</div>
+</div>
+<p>Both experiments used engineering students in a simulated task. Experienced technicians may recognise fault patterns that students miss. I’d repeat the comparison with technicians before changing a maintenance display.</p>
+<p>For a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. I’d include enough incorrect diagnoses in the next test to estimate how often people catch them.</p>
 <p><a href="https://doi.org/10.1016/j.artint.2023.103945">Read the 2023 experiment</a> · <a href="https://doi.org/10.1016/j.ijhcs.2024.103434">Read the 2025 follow-up</a></p>
-<p><a href="../work/fleet-collision-risk.html" class="next-project">Next project · Predicting collision risk from 3,854 drivers</a></p>
+<p><a href="../work/fleet-collision-risk.html" class="next-project">Next project · Predicting collision risk from 2.19 million trips</a></p>
 </section>
 </div>
 

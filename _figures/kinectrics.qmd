@@ -1,0 +1,13 @@
+```{=html}
+<figure class="target-trace">
+<strong>Right value, wrong target</strong>
+<div class="context">A and B represent reactor units or infusion pump channels.</div>
+<div class="trace" role="img" aria-label="Hypothetical test sequence. The intended target is A throughout. The user selects B, enters the right value for A, switches back to A and confirms. The final target alone hides the earlier selection error.">
+<div class="steps"><span>Start</span><span>Select</span><span>Enter value</span><span>Switch</span><span>Confirm</span></div>
+<div class="lane"><span>Intended</span><span class="state">A</span><span class="state">A</span><span class="state">A</span><span class="state">A</span><span class="state">A</span></div>
+<div class="lane"><span>Selected</span><span class="state">A</span><span class="state mismatch">B</span><span class="state mismatch">B</span><span class="state recovered">A</span><span class="state">A</span></div>
+<div class="interval"><span>Wrong target</span><span>Corrected before confirmation</span></div>
+</div>
+<figcaption>Hypothetical test. Record selection errors, unprompted corrections and changes confirmed on the wrong target.</figcaption>
+</figure>
+```

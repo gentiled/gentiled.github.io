@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Comparing five classifiers in R using 2.19 million trips, with a focus on class imbalance and the cost of missed collisions.">
+<meta name="description" content="Comparing 20 collision risk models in R and separating driving behaviour from time on the road.">
 
-<title>Davide Gentile - Predicting collision risk from 3,854 drivers</title>
+<title>Davide Gentile - Predicting collision risk in a corporate fleet</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -55,20 +55,18 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../typography.css">
 <link rel="stylesheet" href="../portfolio.css">
-<meta property="og:title" content="Davide Gentile - Predicting collision risk from 3,854 drivers">
-<meta property="og:description" content="Comparing five classifiers in R using 2.19 million trips, with a focus on class imbalance and the cost of missed collisions.">
-<meta property="og:image" content="https://gentiled.github.io/work/fleet-curves.png">
+<meta property="og:title" content="Davide Gentile - Predicting collision risk in a corporate fleet">
+<meta property="og:description" content="Comparing 20 collision risk models in R and separating driving behaviour from time on the road.">
+<meta property="og:image" content="https://gentiled.github.io/work/fleet-importance.png">
 <meta property="og:site_name" content="Davide Gentile">
-<meta property="og:image:height" content="682">
-<meta property="og:image:width" content="1387">
-<meta name="twitter:title" content="Davide Gentile - Predicting collision risk from 3,854 drivers">
-<meta name="twitter:description" content="Comparing five classifiers in R using 2.19 million trips, with a focus on class imbalance and the cost of missed collisions.">
-<meta name="twitter:image" content="https://gentiled.github.io/work/fleet-curves.png">
-<meta name="twitter:image-height" content="682">
-<meta name="twitter:image-width" content="1387">
+<meta property="og:image:height" content="960">
+<meta property="og:image:width" content="1440">
+<meta name="twitter:title" content="Davide Gentile - Predicting collision risk in a corporate fleet">
+<meta name="twitter:description" content="Comparing 20 collision risk models in R and separating driving behaviour from time on the road.">
+<meta name="twitter:image" content="https://gentiled.github.io/work/fleet-importance.png">
+<meta name="twitter:image-height" content="960">
+<meta name="twitter:image-width" content="1440">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -111,13 +109,13 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Predicting collision risk from 3,854 drivers</h1>
-<p class="subtitle lead">South Korean rental fleets · Transportation Research Record, 2026</p>
+<h1 class="title">Predicting collision risk in a corporate fleet</h1>
+<p class="subtitle lead">SK Networks · South Korea · Transportation Research Record, 2026</p>
 </div>
 
 <div>
   <div class="description">
-    Comparing five classifiers in R using 2.19 million trips, with a focus on class imbalance and the cost of missed collisions.
+    Comparing 20 collision risk models in R and separating driving behaviour from time on the road.
   </div>
 </div>
 
@@ -135,37 +133,113 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="portfolio-prose">
-<p>How much does a corporate driver’s collision risk reflect their driving habits, and how much does it reflect the work they’re assigned? In the SK Networks fleet, both categories helped explain which drivers had collisions. This matters for usage-based insurance because an employee may have little control over how frequently they drive or how much time they spend on the road.</p>
-<p>A model that classified every driver as collision-free would have been <strong>86.7% accurate</strong>. It would also have missed all 514 drivers who had a collision. That made accuracy a poor guide to choosing a model.</p>
-<p>SK Networks collected the records in 2018. I wrote the R code for the analysis and worked with Trevor Waite to analyse and interpret the results. After screening trips for unreliable GPS data and excluding drivers with less than 1,000 km of travel, we had 2,193,723 trips from 3,854 drivers.</p>
-<section id="comparing-five-models" class="level2">
-<h2 class="anchored" data-anchor-id="comparing-five-models">Comparing five models</h2>
-<p>We used logistic regression to examine individual predictors and compared it with two tree-based approaches, random forest and gradient boosting, as well as nearest neighbours and a support vector machine. This let us test whether more flexible models could better distinguish drivers with a recorded collision.</p>
-<p>I used the <code>caret</code> package in R. We reserved 30% of the data for testing and used five-fold cross-validation on the remaining 70%. We compared the original training data with three ways to balance the groups, including creating synthetic examples of the smaller group.</p>
+<section id="the-insurance-problem" class="level2">
+<h2 class="anchored" data-anchor-id="the-insurance-problem">The insurance problem</h2>
+<p>An insurer wants to reward careful driving. Two employees drive equally carefully, but one covers a much larger territory. If that employee gets a higher risk score, what has the insurer learned about their driving?</p>
+<p>I wrote the R analysis for a study of corporate rental vehicles using records collected by SK Networks. Trevor Waite and I compared 20 models. <strong>Time on the road was one of the strongest predictors</strong>, alongside rapid changes in speed. That distinction matters when deciding how to price coverage.</p>
 </section>
-<section id="what-counts-as-a-good-prediction" class="level2">
-<h2 class="anchored" data-anchor-id="what-counts-as-a-good-prediction">What counts as a good prediction?</h2>
-<p>We asked how often a model ranked a driver with a collision above one without. Random forest trained on the original class proportions ranked them correctly in <strong>82.3%</strong> of such pairs (AUROC 0.823).</p>
-<p>We also checked how many flagged drivers had a collision (precision) as we tried to capture more of the drivers who had one (recall). The same model had the largest area under the precision–recall curve, <strong>0.417</strong>, against a baseline of <strong>0.133</strong>.</p>
+<section id="from-five-million-trips-to-3854-drivers" class="level2">
+<h2 class="anchored" data-anchor-id="from-five-million-trips-to-3854-drivers">From five million trips to 3,854 drivers</h2>
+<p>SK Networks recorded 5,025,867 trips by 9,412 drivers across 141 businesses in 2018. Drivers switched cars, so we used smartphone-linked IDs to group trips by driver across vehicles.</p>
+<p>We screened out trips shorter than 10 minutes, distances outside 1–600 km and average speeds above 150 km/h. We also excluded drivers with less than 1,000 km of travel. That left <strong>2,193,723 trips</strong>. For each driver we recorded whether their employer had reported at least one fleet collision requiring repairs that year. <a href="https://doi.org/10.1177/03611981251372464">Study data, pp.&nbsp;294–295</a></p>
+</section>
+<section id="comparing-20-candidate-models" class="level2">
+<h2 class="anchored" data-anchor-id="comparing-20-candidate-models">Comparing 20 candidate models</h2>
+<p>Only 514 of the 3,854 drivers had a recorded collision. A rule that labelled everyone collision-free would have scored <strong>86.7% accuracy</strong> and missed all 514. We wanted to know how reliably each model ranked drivers with a collision above those without one.</p>
+<p>I used R’s <code>caret</code> package to compare five algorithms under four sampling strategies. We used five-fold cross-validation on 70% of drivers and tested all models on the same remaining 30%.</p>
+<p>Random forest trained on the original class proportions had the highest AUROC, <strong>0.823</strong>. In a pair drawn from the test set, one driver with a collision and one without, the model ranked the driver with a collision higher about 82% of the time. It also had the highest area under the precision–recall curve, 0.417 against a baseline of 0.133. <a href="https://doi.org/10.1177/03611981251372464">Table 2</a></p>
+<div>
+<details class="fleet-details">
+<summary>Compare all 20 test scores by sampling strategy</summary>
+<p>Each cell shows test AUROC. Bold values mark the highest score in each row, including ties.</p>
+
+<table data-quarto-postprocess="true" aria-label="Held-out AUROC by algorithm and training sample" class="table">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th" scope="col">Algorithm</th>
+<th data-quarto-table-cell-role="th" scope="col">Original</th>
+<th data-quarto-table-cell-role="th" scope="col">Up</th>
+<th data-quarto-table-cell-role="th" scope="col">Down</th>
+<th data-quarto-table-cell-role="th" scope="col">SMOTE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td data-quarto-table-cell-role="th" scope="row">Random forest</td>
+<td><strong>0.823</strong></td>
+<td>0.820</td>
+<td>0.817</td>
+<td>0.808</td>
+</tr>
+<tr class="even">
+<td data-quarto-table-cell-role="th" scope="row">Gradient boosting</td>
+<td><strong>0.809</strong></td>
+<td>0.808</td>
+<td><strong>0.809</strong></td>
+<td>0.805</td>
+</tr>
+<tr class="odd">
+<td data-quarto-table-cell-role="th" scope="row">Support vector machine</td>
+<td>0.661</td>
+<td><strong>0.794</strong></td>
+<td>0.778</td>
+<td>0.787</td>
+</tr>
+<tr class="even">
+<td data-quarto-table-cell-role="th" scope="row">Logistic regression</td>
+<td>0.785</td>
+<td>0.791</td>
+<td>0.792</td>
+<td><strong>0.793</strong></td>
+</tr>
+<tr class="odd">
+<td data-quarto-table-cell-role="th" scope="row">Nearest neighbours</td>
+<td><strong>0.773</strong></td>
+<td>0.739</td>
+<td>0.768</td>
+<td>0.765</td>
+</tr>
+</tbody>
+</table>
+
+<p>Original kept the observed class proportions. Up repeated examples from the smaller group. Down sampled fewer drivers from the larger group. SMOTE created synthetic examples of the smaller group. Resampling applied only to training data.</p>
+</details>
+</div>
+<p>The choice also affected whom a fleet team might flag for review. At the classifications reported in Table 2, undersampling raised random forest’s recall from 13.6% to 74.7%. Precision fell from 56.8% to 32.1%. The team would catch more drivers with collisions, but roughly two in three people flagged would have no recorded collision.</p>
+<div class="fleet-details">
+<details>
+<summary>
+How to read the original model curves
+</summary>
+<p>The paper’s Figure 2 shows the version of each algorithm that caught the largest share of drivers with a collision. For random forest, that was the undersampled version. The 82.3% ranking result above comes from training on the original proportions.</p>
+<p><strong>Left (ROC).</strong> As you move right, the model flags more collision-free drivers. The height shows how many of the drivers with a collision it catches. The dashed diagonal represents chance.</p>
+<p><strong>Right (precision–recall).</strong> Choose the share of drivers with a collision you want to catch on the horizontal axis. The height tells you what share of the drivers you flag actually had a collision.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><a href="fleet-curves.png"><img src="fleet-curves.png" class="img-fluid figure-img" alt="ROC and precision–recall curves for five resampled models. Precision varies considerably at low recall."></a></p>
-<figcaption>For each algorithm, these curves show the sampling strategy with the highest recall. Four used undersampling and one used oversampling. Open the full-size comparison.</figcaption>
+<p><a href="fleet-curves.png"><img src="fleet-curves.png" class="img-fluid figure-img" alt="The five ROC curves sit above the chance diagonal. Precision generally falls as recall rises. Four models use undersampling and nearest neighbours uses oversampling."></a></p>
+<figcaption>Original curves for all five algorithms. Open the full-size figure.</figcaption>
+</figure>
+</div>
+<p><a href="https://doi.org/10.1177/03611981251372464">Figure 2 and model definitions</a></p>
+</details>
+</div>
+</section>
+<section id="what-drove-the-predictions" class="level2">
+<h2 class="anchored" data-anchor-id="what-drove-the-predictions">What drove the predictions?</h2>
+<p>Driving time ranked first in two of the three models we examined for predictor importance. Rapid acceleration and braking ranked first in the third. These comparisons used undersampled training data for all three models.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="fleet-importance.png" class="img-fluid figure-img" alt="Driving time and rapid speed changes scored 100 and 84.5 in random forest, 100 and 99.5 in logistic regression, and 50 and 100 in gradient boosting."></p>
+<figcaption>Two predictors from <a href="https://doi.org/10.1177/03611981251372464">Figure 3</a>. Each model’s strongest predictor scores 100. The scores describe relative importance within a model, not a percentage of collisions caused.</figcaption>
 </figure>
 </div>
 </section>
-<section id="what-id-check-before-using-the-model" class="level2">
-<h2 class="anchored" data-anchor-id="what-id-check-before-using-the-model">What I’d check before using the model</h2>
-<p>Rapid acceleration and deceleration mattered across models. So did time on the road. In a corporate fleet, an employee’s assignment can determine how often and how far they drive.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><a href="fleet-predictors.png"><img src="fleet-predictors.png" class="img-fluid figure-img" alt="Relative importance of driving patterns, working hours and vehicle characteristics in three models."></a></p>
-<figcaption>Relative importance within three undersampled models. Driving time ranked first for logistic regression and random forest. Open the full-size figure.</figcaption>
-</figure>
-</div>
-<p>Before using these scores for pricing, I’d test them on a later period and a different fleet. I’d also compare drivers with similar travel demands to see how much the model relies on work assignments.</p>
+<section id="would-i-use-this-model-to-set-premiums" class="level2">
+<h2 class="anchored" data-anchor-id="would-i-use-this-model-to-set-premiums">Would I use this model to set premiums?</h2>
+<p><strong>I’d hold off on individual pricing.</strong> An employer can determine how much time someone spends on the road. To assess driving behaviour, I’d first compare drivers with similar hours behind the wheel and measure how much the behavioural indicators improve prediction.</p>
+<p>The driving records and collisions also came from the same year. Before using the scores to price future coverage, I’d test them on a later year and another fleet. I’d check whether groups with a predicted 10% risk actually had a collision rate close to 10%.</p>
 <p><a href="https://doi.org/10.1177/03611981251372464">Read the published study</a></p>
-<p><a href="../work/reactor-research.html" class="next-project">Next project · Measuring workload and awareness in the control room</a></p>
+<p><a href="../work/medical-device.html" class="next-project">Next project · Human factors engineering in safety-critical systems</a></p>
 </section>
 </div>
 

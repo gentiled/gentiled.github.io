@@ -1,0 +1,35 @@
+---
+title: Human factors engineering in safety-critical systems
+subtitle: Kinectrics · Nuclear engineering and medical devices
+description: From operating and maintaining nuclear equipment to planning medical device usability validation.
+---
+
+::: portfolio-prose
+When I review a task, I want to know what the person doing it can see, what they have to remember and how they can tell whether an action worked. At Kinectrics, I bring those questions to nuclear engineering and medical device projects.
+
+## Operating and maintaining nuclear equipment
+
+I work with engineers to examine how people will operate, maintain and support plant systems. The same equipment can pose different problems for an operator monitoring it during normal use and a maintainer returning it to service.
+
+For example, a status display might tell an operator that equipment is available. A maintainer may also need to verify which component changed state. Looking at the task from each person’s perspective helps identify what the design needs to communicate.
+
+## Planning medical device usability validation
+
+I conducted task and risk analyses and planned usability validation for a medical device. My work covered planning. The example below illustrates the reasoning with a hypothetical task to protect project confidentiality.
+
+## What would an observer need to see?
+
+Imagine a user entering a setting, checking it against an instruction and confirming it. A colleague interrupts between entry and confirmation. When the user returns, the screen still shows the value they entered.
+
+**Task analysis.** Entering a value and verifying it are separate actions. A test that records only the final value could miss a skipped check whenever the user happened to enter the right value.
+
+**Risk analysis.** If a user resumes at the wrong step, an entry error could go unnoticed. The consequence depends on what the setting controls. That connection to possible harm determines why the step matters.
+
+**Validation planning.** I’d give the participant a realistic goal without prompting them to check the setting. I’d record the value confirmed, any corrections and the sequence of actions after the interruption.
+
+## What the observations can establish
+
+A correct final setting alone can’t establish that someone checked it. If the check leaves no visible trace, I’d mark it as unobserved and ask the participant afterwards how they decided to proceed. That distinction keeps the observation separate from the participant’s account.
+
+[Next project · Comparing machine learning predictions at Ericsson](reliability-engineering-interfaces/index.qmd){.next-project}
+:::

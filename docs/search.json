@@ -1,73 +1,122 @@
 [
   {
-    "objectID": "work/fleet-collision-risk.html#comparing-five-models",
-    "href": "work/fleet-collision-risk.html#comparing-five-models",
-    "title": "Predicting collision risk from 3,854 drivers",
-    "section": "Comparing five models",
-    "text": "Comparing five models\nWe used logistic regression to examine individual predictors and compared it with two tree-based approaches, random forest and gradient boosting, as well as nearest neighbours and a support vector machine. This let us test whether more flexible models could better distinguish drivers with a recorded collision.\nI used the caret package in R. We reserved 30% of the data for testing and used five-fold cross-validation on the remaining 70%. We compared the original training data with three ways to balance the groups, including creating synthetic examples of the smaller group."
+    "objectID": "work/medical-device.html#operating-and-maintaining-nuclear-equipment",
+    "href": "work/medical-device.html#operating-and-maintaining-nuclear-equipment",
+    "title": "Human factors engineering in safety-critical systems",
+    "section": "Operating and maintaining nuclear equipment",
+    "text": "Operating and maintaining nuclear equipment\nI work with engineers to examine how people will operate, maintain and support plant systems. The same equipment can pose different problems for an operator monitoring it during normal use and a maintainer returning it to service.\nFor example, a status display might tell an operator that equipment is available. A maintainer may also need to verify which component changed state. Looking at the task from each person’s perspective helps identify what the design needs to communicate."
   },
   {
-    "objectID": "work/fleet-collision-risk.html#what-counts-as-a-good-prediction",
-    "href": "work/fleet-collision-risk.html#what-counts-as-a-good-prediction",
-    "title": "Predicting collision risk from 3,854 drivers",
-    "section": "What counts as a good prediction?",
-    "text": "What counts as a good prediction?\nWe asked how often a model ranked a driver with a collision above one without. Random forest trained on the original class proportions ranked them correctly in 82.3% of such pairs (AUROC 0.823).\nWe also checked how many flagged drivers had a collision (precision) as we tried to capture more of the drivers who had one (recall). The same model had the largest area under the precision–recall curve, 0.417, against a baseline of 0.133.\n\n\n\nFor each algorithm, these curves show the sampling strategy with the highest recall. Four used undersampling and one used oversampling. Open the full-size comparison."
+    "objectID": "work/medical-device.html#planning-medical-device-usability-validation",
+    "href": "work/medical-device.html#planning-medical-device-usability-validation",
+    "title": "Human factors engineering in safety-critical systems",
+    "section": "Planning medical device usability validation",
+    "text": "Planning medical device usability validation\nI conducted task and risk analyses and planned usability validation for a medical device. My work covered planning. The example below illustrates the reasoning with a hypothetical task to protect project confidentiality."
   },
   {
-    "objectID": "work/fleet-collision-risk.html#what-id-check-before-using-the-model",
-    "href": "work/fleet-collision-risk.html#what-id-check-before-using-the-model",
-    "title": "Predicting collision risk from 3,854 drivers",
-    "section": "What I’d check before using the model",
-    "text": "What I’d check before using the model\nRapid acceleration and deceleration mattered across models. So did time on the road. In a corporate fleet, an employee’s assignment can determine how often and how far they drive.\n\n\n\nRelative importance within three undersampled models. Driving time ranked first for logistic regression and random forest. Open the full-size figure.\n\n\nBefore using these scores for pricing, I’d test them on a later period and a different fleet. I’d also compare drivers with similar travel demands to see how much the model relies on work assignments.\nRead the published study\nNext project · Measuring workload and awareness in the control room"
+    "objectID": "work/medical-device.html#what-would-an-observer-need-to-see",
+    "href": "work/medical-device.html#what-would-an-observer-need-to-see",
+    "title": "Human factors engineering in safety-critical systems",
+    "section": "What would an observer need to see?",
+    "text": "What would an observer need to see?\nImagine a user entering a setting, checking it against an instruction and confirming it. A colleague interrupts between entry and confirmation. When the user returns, the screen still shows the value they entered.\nTask analysis. Entering a value and verifying it are separate actions. A test that records only the final value could miss a skipped check whenever the user happened to enter the right value.\nRisk analysis. If a user resumes at the wrong step, an entry error could go unnoticed. The consequence depends on what the setting controls. That connection to possible harm determines why the step matters.\nValidation planning. I’d give the participant a realistic goal without prompting them to check the setting. I’d record the value confirmed, any corrections and the sequence of actions after the interruption."
   },
   {
-    "objectID": "work/reactor-slides.html#context",
-    "href": "work/reactor-slides.html#context",
+    "objectID": "work/medical-device.html#what-the-observations-can-establish",
+    "href": "work/medical-device.html#what-the-observations-can-establish",
+    "title": "Human factors engineering in safety-critical systems",
+    "section": "What the observations can establish",
+    "text": "What the observations can establish\nA correct final setting alone can’t establish that someone checked it. If the check leaves no visible trace, I’d mark it as unobserved and ask the participant afterwards how they decided to proceed. That distinction keeps the observation separate from the participant’s account.\nNext project · Comparing machine learning predictions at Ericsson"
+  },
+  {
+    "objectID": "work/fleet-collision-risk.html#the-insurance-problem",
+    "href": "work/fleet-collision-risk.html#the-insurance-problem",
+    "title": "Predicting collision risk in a corporate fleet",
+    "section": "The insurance problem",
+    "text": "The insurance problem\nAn insurer wants to reward careful driving. Two employees drive equally carefully, but one covers a much larger territory. If that employee gets a higher risk score, what has the insurer learned about their driving?\nI wrote the R analysis for a study of corporate rental vehicles using records collected by SK Networks. Trevor Waite and I compared 20 models. Time on the road was one of the strongest predictors, alongside rapid changes in speed. That distinction matters when deciding how to price coverage."
+  },
+  {
+    "objectID": "work/fleet-collision-risk.html#from-five-million-trips-to-3854-drivers",
+    "href": "work/fleet-collision-risk.html#from-five-million-trips-to-3854-drivers",
+    "title": "Predicting collision risk in a corporate fleet",
+    "section": "From five million trips to 3,854 drivers",
+    "text": "From five million trips to 3,854 drivers\nSK Networks recorded 5,025,867 trips by 9,412 drivers across 141 businesses in 2018. Drivers switched cars, so we used smartphone-linked IDs to group trips by driver across vehicles.\nWe screened out trips shorter than 10 minutes, distances outside 1–600 km and average speeds above 150 km/h. We also excluded drivers with less than 1,000 km of travel. That left 2,193,723 trips. For each driver we recorded whether their employer had reported at least one fleet collision requiring repairs that year. Study data, pp. 294–295"
+  },
+  {
+    "objectID": "work/fleet-collision-risk.html#comparing-20-candidate-models",
+    "href": "work/fleet-collision-risk.html#comparing-20-candidate-models",
+    "title": "Predicting collision risk in a corporate fleet",
+    "section": "Comparing 20 candidate models",
+    "text": "Comparing 20 candidate models\nOnly 514 of the 3,854 drivers had a recorded collision. A rule that labelled everyone collision-free would have scored 86.7% accuracy and missed all 514. We wanted to know how reliably each model ranked drivers with a collision above those without one.\nI used R’s caret package to compare five algorithms under four sampling strategies. We used five-fold cross-validation on 70% of drivers and tested all models on the same remaining 30%.\nRandom forest trained on the original class proportions had the highest AUROC, 0.823. In a pair drawn from the test set, one driver with a collision and one without, the model ranked the driver with a collision higher about 82% of the time. It also had the highest area under the precision–recall curve, 0.417 against a baseline of 0.133. Table 2\n\n\nCompare all 20 test scores by sampling strategy\nEach cell shows test AUROC. Bold values mark the highest score in each row, including ties.\n\n\n\n\nAlgorithm\nOriginal\nUp\nDown\nSMOTE\n\n\n\n\nRandom forest\n0.823\n0.820\n0.817\n0.808\n\n\nGradient boosting\n0.809\n0.808\n0.809\n0.805\n\n\nSupport vector machine\n0.661\n0.794\n0.778\n0.787\n\n\nLogistic regression\n0.785\n0.791\n0.792\n0.793\n\n\nNearest neighbours\n0.773\n0.739\n0.768\n0.765\n\n\n\n\nOriginal kept the observed class proportions. Up repeated examples from the smaller group. Down sampled fewer drivers from the larger group. SMOTE created synthetic examples of the smaller group. Resampling applied only to training data.\n\n\nThe choice also affected whom a fleet team might flag for review. At the classifications reported in Table 2, undersampling raised random forest’s recall from 13.6% to 74.7%. Precision fell from 56.8% to 32.1%. The team would catch more drivers with collisions, but roughly two in three people flagged would have no recorded collision.\n\n\n\nHow to read the original model curves\n\nThe paper’s Figure 2 shows the version of each algorithm that caught the largest share of drivers with a collision. For random forest, that was the undersampled version. The 82.3% ranking result above comes from training on the original proportions.\nLeft (ROC). As you move right, the model flags more collision-free drivers. The height shows how many of the drivers with a collision it catches. The dashed diagonal represents chance.\nRight (precision–recall). Choose the share of drivers with a collision you want to catch on the horizontal axis. The height tells you what share of the drivers you flag actually had a collision.\n\n\n\nOriginal curves for all five algorithms. Open the full-size figure.\n\n\nFigure 2 and model definitions"
+  },
+  {
+    "objectID": "work/fleet-collision-risk.html#what-drove-the-predictions",
+    "href": "work/fleet-collision-risk.html#what-drove-the-predictions",
+    "title": "Predicting collision risk in a corporate fleet",
+    "section": "What drove the predictions?",
+    "text": "What drove the predictions?\nDriving time ranked first in two of the three models we examined for predictor importance. Rapid acceleration and braking ranked first in the third. These comparisons used undersampled training data for all three models.\n\n\n\nTwo predictors from Figure 3. Each model’s strongest predictor scores 100. The scores describe relative importance within a model, not a percentage of collisions caused."
+  },
+  {
+    "objectID": "work/fleet-collision-risk.html#would-i-use-this-model-to-set-premiums",
+    "href": "work/fleet-collision-risk.html#would-i-use-this-model-to-set-premiums",
+    "title": "Predicting collision risk in a corporate fleet",
+    "section": "Would I use this model to set premiums?",
+    "text": "Would I use this model to set premiums?\nI’d hold off on individual pricing. An employer can determine how much time someone spends on the road. To assess driving behaviour, I’d first compare drivers with similar hours behind the wheel and measure how much the behavioural indicators improve prediction.\nThe driving records and collisions also came from the same year. Before using the scores to price future coverage, I’d test them on a later year and another fleet. I’d check whether groups with a predicted 10% risk actually had a collision rate close to 10%.\nRead the published study\nNext project · Human factors engineering in safety-critical systems"
+  },
+  {
+    "objectID": "work/reactor-slides.html#one-crew-several-reactors",
+    "href": "work/reactor-slides.html#one-crew-several-reactors",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Context",
-    "text": "Context\n\n\nHow do crews monitor and control small modular reactors when software handles some of the work? \n\nThis program addressed the need for data to guide control room design and help regulators assess how the reactors will be operated.  We got this data by having participants run scenarios in a simulator."
+    "section": "One crew, several reactors",
+    "text": "One crew, several reactors\n\n\n\n\n\nConceptual view of multi-unit supervision\n\n\n\nAutomation handles routine tasks. When one unit needs attention, the crew still has to monitor the others.\nHow can we test whether a control room supports both tasks?"
   },
   {
-    "objectID": "work/reactor-slides.html#scope",
-    "href": "work/reactor-slides.html#scope",
+    "objectID": "work/reactor-slides.html#a-simulator-research-program",
+    "href": "work/reactor-slides.html#a-simulator-research-program",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Scope",
-    "text": "Scope\nTwo objectives:\n\nGenerate evidence on operator performance to inform control room design and regulation.\nBuild Canadian capacity to study human performance in simulated nuclear operations.\n\nthe funding: NSERC–CNSC research initiative"
+    "section": "A simulator research program",
+    "text": "A simulator research program\nAt the University of Toronto, we used simulated operations to study the demands of supervising small modular reactors.\nThe team developed scenarios and worked on an interface for monitoring four reactors.\nThe Natural Sciences and Engineering Research Council of Canada and the Canadian Nuclear Safety Commission funded the program."
   },
   {
     "objectID": "work/reactor-slides.html#my-role",
     "href": "work/reactor-slides.html#my-role",
     "title": "Human performance in the operation of small modular reactors",
     "section": "My role",
-    "text": "My role\n\nScientific oversight: Guided study questions, experimental design, measurement, and analysis.\nResearch operations: Led a team of 7 researchers, hired and trained assistants, guided simulator scenario development, and oversaw reporting of results."
+    "text": "My role\nI led the seven-person analytical and experimental team under principal investigator Greg Jamieson. I trained research assistants and guided scenario development.\nI designed the measurement experiment and led its publication. For the other three studies I reviewed the experimental design, measures and statistical analyses.\nStudents and collaborators built simulations and ran participant sessions."
   },
   {
-    "objectID": "work/reactor-slides.html#program-topics",
-    "href": "work/reactor-slides.html#program-topics",
+    "objectID": "work/reactor-slides.html#four-research-questions",
+    "href": "work/reactor-slides.html#four-research-questions",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Program topics",
-    "text": "Program topics\nEach researcher had their own research topics, including:\n\n\nDecision aids\nHow do computerized procedures influence operator performance?\n\nMulti-unit operations\nWhat are the implications of monitoring multiple reactors?\n\nPerformance measures\nWhich measures are more reliable for assessing performance?"
+    "section": "Four research questions",
+    "text": "Four research questions\n\nWhat changes when a crew supervises multiple units?\nWhich workload and situation awareness measures detect changes in operating conditions?\nHow does supervision change when reactor loads differ?\nWhen automation fails, what information helps operators understand the failure?"
   },
   {
-    "objectID": "work/reactor-slides.html#evaluation-of-performance-measures",
-    "href": "work/reactor-slides.html#evaluation-of-performance-measures",
+    "objectID": "work/reactor-slides.html#six-trials-per-participant",
+    "href": "work/reactor-slides.html#six-trials-per-participant",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Evaluation of performance measures",
-    "text": "Evaluation of performance measures\nWithin the wider program, I designed one experiment (n=26) that evaluated which measures were more reliable at picking up changes in situation awareness and workload, under different experimental conditions varying in level of automation (Type I, II, III) and scenario (normal vs abnormal)."
+    "section": "Six trials per participant",
+    "text": "Six trials per participant\nWith one year to run the experiment, I chose a repeated-measures design. We recruited 26 engineering students.\nEach person used three levels of assistance in two scenarios. We varied procedure order across participants to spread the effects of practice.\nStart-up always came first. Practice or fatigue could therefore influence comparisons between scenarios."
   },
   {
-    "objectID": "work/reactor-slides.html#reporting",
-    "href": "work/reactor-slides.html#reporting",
+    "objectID": "work/reactor-slides.html#which-measures-detected-a-change",
+    "href": "work/reactor-slides.html#which-measures-detected-a-change",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Reporting",
-    "text": "Reporting\nApril 2025 progress briefing\nI prepared the briefing materials and joined the meeting in Ottawa to report progress to the CNSC, Canada’s nuclear regulator.\nWe reported initial findings and recommendations."
+    "section": "Which measures detected a change?",
+    "text": "Which measures detected a change?\n\n\n\n\nOnly the workload rating (NASA-TLX) detected effects of both automation level and scenario.\nGentile et al., 2026"
   },
   {
-    "objectID": "work/reactor-slides.html#impact",
-    "href": "work/reactor-slides.html#impact",
+    "objectID": "work/reactor-slides.html#workload-and-performance",
+    "href": "work/reactor-slides.html#workload-and-performance",
     "title": "Human performance in the operation of small modular reactors",
-    "section": "Impact",
-    "text": "Impact\nWhat did the research program produce?\n\n\n1. New empirical data\nEvidence on operator performance to inform control room design and regulation.\n\n2. Stronger research capacity in Canada\nSimulator scenarios and trained researchers for future studies of human performance in nuclear operations."
+    "section": "Workload and performance",
+    "text": "Workload and performance\nHigher workload ratings predicted less time in the target temperature range even after adjustment for scenario and procedure type.\nThe apparent link between workload and action count disappeared after the same adjustment.\nDesign implication\nCompare interfaces under equivalent conditions. Measure how demanding the task feels and how well operators control the plant."
+  },
+  {
+    "objectID": "work/reactor-slides.html#what-id-ask-a-design-team",
+    "href": "work/reactor-slides.html#what-id-ask-a-design-team",
+    "title": "Human performance in the operation of small modular reactors",
+    "section": "What I’d ask a design team",
+    "text": "What I’d ask a design team\nWhat changes when the crew supervises several units with different loads? Can they spot a second problem while resolving the first?\nI’d test both detection and recovery with experienced crews.\nApril 2025 briefing · I prepared materials and joined the team in reporting progress to the CNSC in Ottawa.\nRead the measurement study\nReturn to the project"
   },
   {
     "objectID": "work/index.html",
@@ -81,21 +130,21 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m a quantitative researcher interested in how automation can extend human capabilities and how data can help people make better decisions.\nI took a somewhat unconventional path into data science and experimentation: I studied lettere in Bologna, where my coursework ranged from literature, history and philology to computer science; I then moved to Canada, where I got an MSc in cognitive science of language in Hamilton and a PhD in industrial engineering in Toronto.\nAlong the way, I led a seven-person research team studying the effects of automation on nuclear control room operators for Canada’s nuclear regulator. I also designed experiments to determine which explanations help people distinguish correct from incorrect machine learning predictions, and developed collision risk models using 2M+ trips to inform usage-based insurance pricing.\nToday, I work in human factors at Kinectrics and teach data science ethics and law part-time at George Brown Polytechnic.\n\nPublications ↗"
+    "text": "I’m Davide Gentile. I’m interested in how technology can extend human capabilities and how we can measure whether it actually does.\nI work as a human factors engineering analyst at Kinectrics, where I contribute to nuclear engineering and medical device projects. I also teach data science ethics and law part-time at George Brown Polytechnic.\nBefore joining Kinectrics, I led a seven-person research team at the University of Toronto studying how crews supervise automated reactors. My doctoral research explored when people should question an AI diagnosis.\nI’ve also built collision risk models using more than two million trips and worked with a team at Ericsson to help engineers interpret machine learning predictions.\nI came to engineering by way of lettere in Bologna, Italy, where I studied literature, history, philology and computer science. I moved to Canada for an MSc in cognitive science of language in Hamilton, Ontario, before getting my PhD in industrial engineering at the University of Toronto.\nI still enjoy reading history, especially accounts that let me see a decision through the eyes of someone who didn’t yet know how it would turn out.\n\nPublications ↗ Contact me on LinkedIn ↗"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Davide Gentile",
+    "title": "Davide Gentile, PhD",
     "section": "",
-    "text": "Data science and experimentation\nI run experiments and build predictive models to assess risk, measure the effects of design choices, and inform decisions.\n\n\n\n\n\n\nI wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.\nRandom forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs. type of the work a driver is assigned.\nR · Data validation · Predictive modelling\n\n\n  AUROC on the held-out test set\n  Random forest 0.823\n  Logistic regression 0.785\n  Both models used the original training class proportions. Bars use a 0–1 scale. Values are from Table 2 of the fleet study.\n\n\n\n\n\nI led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.\nOnly the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.\nExperimental design · Metric validation · Statistical modelling\n\n\n\n  \n\nWhich measures detected a change?\n\n\nMeasure\nAutomation level\nOperating scenario\n\n\n\n\nWorkload questionnaire (NASA-TLX)\nDetected\nDetected\n\n\nSecondary-task performance\n—\nDetected\n\n\nSelf-rated awareness (3D SART)\nDetected\n—\n\n\nSituation awareness test (SACRI)\n—\nDetected\n\n\n\n\n  A dash means the study detected no statistically significant effect.\n\n\n\n\n\n\nI designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.\nIn the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.\nBehavioural experimentation · Human–AI interaction\n\n\n  How often did people reject correct advice?\n  No explanation 40%\n  Typical cases + contrast 27%\n  Typical cases + counterfactual 24%\n  All three explanations 21%\n  Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale."
+    "text": "Applied Research & Data Science\nI study how automation and AI affect human performance and decision-making. I’ve led a research team and used controlled experiments, statistical modelling and machine learning to assess risk and evaluate how people operate complex systems.\n\n\n\n\n\n\nAt the University of Toronto, I led a seven-person team across four studies of nuclear control room automation. I designed a simulator experiment to test how well workload and awareness scores tracked performance. Workload ratings predicted temperature control even after we accounted for the operating scenario and the assistance participants received.\n\n\nReported workload fell as automation increased\n\n\nStart-up\n\n4.5\n\n4.0\n\n3.5\n\n3.0\n\n4.15\nType I\n\n3.85\nType II\n\n3.29\nType III\n\n\nLoss of feedwater\n\n4.5\n\n4.0\n\n3.5\n\n3.0\n\n4.24\nType I\n\n3.90\nType II\n\n3.63\nType III\n\nMean workload (NASA-TLX, 1–7). Type I showed the procedure, Type II added live data and Type III added controls. Source ↗\n\n\n\n\n\nI designed two experiments at the University of Toronto to investigate how people respond to AI recommendations. Explanations increased acceptance of correct advice from 60% to 79%, but we found no clear improvement in detecting incorrect advice. The findings suggest that evaluating AI explanations requires measuring both appropriate reliance and the ability to challenge mistakes.\n\n\n\n\nWhen the AI was right\nShare of diagnoses accepted\n\n\n50%\n\n60%\n\n70%\n\n80%\n\n\n\n\n73%\n\nContrast\n\n\n\n76%\n\nWhat-if\n\n\n\n79%\n\nBoth\n\n\n\nWhen the AI was wrong\nShare of diagnoses rejected\n\n\n50%\n\n60%\n\n70%\n\n80%\n\n\n\n\n55%\n\nContrast\n\n\n\n65%\n\nWhat-if\n\n\n\n58%\n\nBoth\n\n\nNo explanation · 60% of correct diagnoses accepted, 62% of errors caught\nEach display showed a typical case. Contrast compared diagnoses. What-if showed what would change the diagnosis. Source ↗\n\n\n\n\n\nHow well can an insurer estimate collision risk from driving records? I analysed SK Networks’ fleet data from 3,854 drivers in South Korea. Using R, I compared five algorithms and four ways of handling the small share of drivers with a collision.\nRandom forest ranked drivers best. But time on the road mattered alongside driving behaviour. A higher score could reflect the demands of a driver’s job.\n\n\n  How well did each model rank collision risk?\n  In pairs where only one driver had a collision, how often did the model give that driver a higher risk score?\n  76%80%84%\n  Random forest82.3%\n  Gradient boosting80.9%\n  Support vector machine79.4%\n  Logistic regression79.3%\n  Nearest neighbours77.3%\n  Best result per algorithm on the same test set. Source ↗\n\n\n\n\n\nAt Kinectrics, I work with engineers on how people operate and maintain nuclear systems. For a medical device, I analysed tasks and risks and planned usability validation. A question I’d test in both settings is whether users notice when they enter the right value for the wrong target.\n\n\nRight value, wrong target\nA and B represent reactor units or infusion pump channels.\n\nStartSelectEnter valueSwitchConfirm\nIntendedAAAAA\nSelectedABBAA\nWrong targetCorrected before confirmation\n\nHypothetical test. Record selection errors, unprompted corrections and changes confirmed on the wrong target.\n\n\n\n\n\nAt Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare machine learning predictions and the explanations behind them. In our evaluation, Ericsson data scientists used the chart to identify influential inputs, compare explanation methods and check whether the results made sense.\n\n\nSame prediction, different explanations\n\n\nMethod 1\n\n\n\n\n\n\nA\n\n\n\nB\n\n\n\nC\n\n\n\nD\n\n\n\nE\n\n\n\nF\n\n\n\n\nMethod 2\n\n\n\n\n\n\nA\n\n\n\nB\n\n\n\nC\n\n\n\nD\n\n\n\nE\n\n\n\nF\n\n\n\nLonger petals indicate greater importance. In this example, the two methods rank different inputs highest, A and D. Source ↗"
   },
   {
     "objectID": "index.html#selected-work",
     "href": "index.html#selected-work",
-    "title": "Davide Gentile",
+    "title": "Davide Gentile, PhD",
     "section": "",
-    "text": "I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.\nRandom forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs. type of the work a driver is assigned.\nR · Data validation · Predictive modelling\n\n\n  AUROC on the held-out test set\n  Random forest 0.823\n  Logistic regression 0.785\n  Both models used the original training class proportions. Bars use a 0–1 scale. Values are from Table 2 of the fleet study.\n\n\n\n\n\nI led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.\nOnly the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.\nExperimental design · Metric validation · Statistical modelling\n\n\n\n  \n\nWhich measures detected a change?\n\n\nMeasure\nAutomation level\nOperating scenario\n\n\n\n\nWorkload questionnaire (NASA-TLX)\nDetected\nDetected\n\n\nSecondary-task performance\n—\nDetected\n\n\nSelf-rated awareness (3D SART)\nDetected\n—\n\n\nSituation awareness test (SACRI)\n—\nDetected\n\n\n\n\n  A dash means the study detected no statistically significant effect.\n\n\n\n\n\n\nI designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.\nIn the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.\nBehavioural experimentation · Human–AI interaction\n\n\n  How often did people reject correct advice?\n  No explanation 40%\n  Typical cases + contrast 27%\n  Typical cases + counterfactual 24%\n  All three explanations 21%\n  Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale."
+    "text": "At the University of Toronto, I led a seven-person team across four studies of nuclear control room automation. I designed a simulator experiment to test how well workload and awareness scores tracked performance. Workload ratings predicted temperature control even after we accounted for the operating scenario and the assistance participants received.\n\n\nReported workload fell as automation increased\n\n\nStart-up\n\n4.5\n\n4.0\n\n3.5\n\n3.0\n\n4.15\nType I\n\n3.85\nType II\n\n3.29\nType III\n\n\nLoss of feedwater\n\n4.5\n\n4.0\n\n3.5\n\n3.0\n\n4.24\nType I\n\n3.90\nType II\n\n3.63\nType III\n\nMean workload (NASA-TLX, 1–7). Type I showed the procedure, Type II added live data and Type III added controls. Source ↗\n\n\n\n\n\nI designed two experiments at the University of Toronto to investigate how people respond to AI recommendations. Explanations increased acceptance of correct advice from 60% to 79%, but we found no clear improvement in detecting incorrect advice. The findings suggest that evaluating AI explanations requires measuring both appropriate reliance and the ability to challenge mistakes.\n\n\n\n\nWhen the AI was right\nShare of diagnoses accepted\n\n\n50%\n\n60%\n\n70%\n\n80%\n\n\n\n\n73%\n\nContrast\n\n\n\n76%\n\nWhat-if\n\n\n\n79%\n\nBoth\n\n\n\nWhen the AI was wrong\nShare of diagnoses rejected\n\n\n50%\n\n60%\n\n70%\n\n80%\n\n\n\n\n55%\n\nContrast\n\n\n\n65%\n\nWhat-if\n\n\n\n58%\n\nBoth\n\n\nNo explanation · 60% of correct diagnoses accepted, 62% of errors caught\nEach display showed a typical case. Contrast compared diagnoses. What-if showed what would change the diagnosis. Source ↗\n\n\n\n\n\nHow well can an insurer estimate collision risk from driving records? I analysed SK Networks’ fleet data from 3,854 drivers in South Korea. Using R, I compared five algorithms and four ways of handling the small share of drivers with a collision.\nRandom forest ranked drivers best. But time on the road mattered alongside driving behaviour. A higher score could reflect the demands of a driver’s job.\n\n\n  How well did each model rank collision risk?\n  In pairs where only one driver had a collision, how often did the model give that driver a higher risk score?\n  76%80%84%\n  Random forest82.3%\n  Gradient boosting80.9%\n  Support vector machine79.4%\n  Logistic regression79.3%\n  Nearest neighbours77.3%\n  Best result per algorithm on the same test set. Source ↗\n\n\n\n\n\nAt Kinectrics, I work with engineers on how people operate and maintain nuclear systems. For a medical device, I analysed tasks and risks and planned usability validation. A question I’d test in both settings is whether users notice when they enter the right value for the wrong target.\n\n\nRight value, wrong target\nA and B represent reactor units or infusion pump channels.\n\nStartSelectEnter valueSwitchConfirm\nIntendedAAAAA\nSelectedABBAA\nWrong targetCorrected before confirmation\n\nHypothetical test. Record selection errors, unprompted corrections and changes confirmed on the wrong target.\n\n\n\n\n\nAt Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare machine learning predictions and the explanations behind them. In our evaluation, Ericsson data scientists used the chart to identify influential inputs, compare explanation methods and check whether the results made sense.\n\n\nSame prediction, different explanations\n\n\nMethod 1\n\n\n\n\n\n\nA\n\n\n\nB\n\n\n\nC\n\n\n\nD\n\n\n\nE\n\n\n\nF\n\n\n\n\nMethod 2\n\n\n\n\n\n\nA\n\n\n\nB\n\n\n\nC\n\n\n\nD\n\n\n\nE\n\n\n\nF\n\n\n\nLonger petals indicate greater importance. In this example, the two methods rank different inputs highest, A and D. Source ↗"
   },
   {
     "objectID": "work.html",
@@ -105,38 +154,87 @@
     "text": "Browse selected work"
   },
   {
-    "objectID": "work/reactor-research.html#leading-the-experiments",
-    "href": "work/reactor-research.html#leading-the-experiments",
-    "title": "Measuring workload and awareness in the control room",
-    "section": "Leading the experiments",
-    "text": "Leading the experiments\nFrom 2024 to 2025, I led a team of seven researchers studying how crews might operate small modular reactors. I oversaw study design and measurement, hired and trained research assistants, and guided scenario development. The team built the simulations and ran participant sessions. We briefed the Canadian Nuclear Safety Commission in Ottawa."
+    "objectID": "work/reactor-research.html#what-the-research-program-asked",
+    "href": "work/reactor-research.html#what-the-research-program-asked",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "What the research program asked",
+    "text": "What the research program asked\nThe Natural Sciences and Engineering Research Council of Canada and the Canadian Nuclear Safety Commission (CNSC) launched a research initiative on small modular reactors to support regulatory decisions and build research capacity in Canada. Our group investigated how to evaluate the demands that new control room designs place on people.\nGreg Jamieson was the principal investigator. I led the analytical and experimental teams in 2024–2025. I hired and trained research assistants, guided simulator scenario development and reviewed experimental designs, measures and statistical analyses. Students and collaborators built simulations and ran participant sessions.\nI designed the human performance measurement experiment and led its publication. I also supervised work on three related questions.\n\nMulti-unit supervision. How does monitoring several reactors change the demands on a crew?\nDifferences in load. What happens when the units serve different loads or operate in different states?\nAutomation failure. When an automated system fails, what information helps people understand the failure and take over?\n\nA separate team reviewed evidence on automation failures across studies."
   },
   {
-    "objectID": "work/reactor-research.html#testing-the-measures",
-    "href": "work/reactor-research.html#testing-the-measures",
-    "title": "Measuring workload and awareness in the control room",
-    "section": "Testing the measures",
-    "text": "Testing the measures\nI designed an experiment in which 26 participants each completed routine and abnormal scenarios at three levels of automation. We compared two ways to measure workload and two ways to assess how well participants understood the state of the plant. We also recorded how long tasks took and how well participants controlled temperature.\nThe summary on the homepage calls the workload questionnaire (NASA-TLX) and secondary task Workload 1 and 2. Awareness 1 was a self-rating (3D SART). Awareness 2 tested participants’ knowledge of the plant’s state (SACRI).\n\n\n\nThe NASA Task Load Index, shown at lower left, was the only measure sensitive to both automation level and scenario."
+    "objectID": "work/reactor-research.html#designing-for-four-reactors",
+    "href": "work/reactor-research.html#designing-for-four-reactors",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "Designing for four reactors",
+    "text": "Designing for four reactors\nOur team worked on an interface for monitoring four reactors. One design decision is how much of the plant overview should remain visible when a crew examines an individual unit.\n\n\n\nConceptual diagram of a crew monitoring four reactors while inspecting one unit in detail."
   },
   {
-    "objectID": "work/reactor-research.html#choosing-what-to-measure-next",
-    "href": "work/reactor-research.html#choosing-what-to-measure-next",
-    "title": "Measuring workload and awareness in the control room",
-    "section": "Choosing what to measure next",
-    "text": "Choosing what to measure next\nSeveral scores initially appeared to predict performance. For example, participants’ workload ratings were associated with how well they managed temperature. Most relationships weakened once we accounted for scenario and automation level.\nFor a new control room design, I’d measure workload alongside temperature control under comparable conditions. That would let us ask two separate questions. Does the interface make the task feel easier? Does it help operators keep the plant within its operating limits?\nRead the 2026 measurement study\nNext project · When do AI explanations improve decisions?"
+    "objectID": "work/reactor-research.html#designing-an-experiment-within-a-year",
+    "href": "work/reactor-research.html#designing-an-experiment-within-a-year",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "Designing an experiment within a year",
+    "text": "Designing an experiment within a year\nI had a year to design and run the measurement study. Should I train separate groups on different versions of a computerized procedure or have everyone try all three? Separate groups would avoid practice carrying over from one version to the next, but differences in how quickly people learned the simulator could obscure the effect of automation.\nI chose a repeated-measures design. Each person served as their own comparison, so everyone we trained contributed evidence about all three procedures. Our power calculation called for at least 24 participants. We recruited 26 engineering students.\nWe used Rancor, a simplified nuclear plant simulator, for this experiment. It was separate from the four-reactor interface project.\n\n\n\n\n\n\n\n\nProcedure\nWho checks the conditions?\nWho carries out the action?\n\n\n\n\nI\nParticipant\nParticipant\n\n\nII\nParticipant with a decision aid\nParticipant\n\n\nIII\nParticipant with a decision aid\nParticipant with an action aid\n\n\n\nEach participant completed six trials. They started the reactor three times, then diagnosed a loss of feedwater and shut the reactor down three times.\nThe trade-off was practice. If everyone tried the most automated procedure last, familiarity with the simulator could make that procedure look easier. We distributed all six possible procedure orders across participants. Each person kept the same order in both scenarios.\nWe always ran start-up first. We can compare procedures within each scenario, but differences between scenarios could also reflect practice or fatigue.\nAfter each trial, participants rated their workload and situation awareness and answered questions about the plant. A secondary task measured how well they could respond to sounds while operating the simulator."
+  },
+  {
+    "objectID": "work/reactor-research.html#which-measures-picked-up-a-difference",
+    "href": "work/reactor-research.html#which-measures-picked-up-a-difference",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "Which measures picked up a difference?",
+    "text": "Which measures picked up a difference?\n\n\n\nMeasure\nAutomation level\nScenario\n\n\n\n\nWorkload rating (NASA-TLX)\nYes\nYes\n\n\nSecondary task performance\nNo\nYes\n\n\nSelf-rated awareness (3D SART)\nYes\nNo\n\n\nPlant state knowledge (SACRI)\nNo\nYes\n\n\n\n“Yes” indicates a statistically significant effect. “No” means we did not detect one in this experiment.\n\n\n\nOnly the workload questionnaire detected changes in both conditions. Open the full-size study figure."
+  },
+  {
+    "objectID": "work/reactor-research.html#how-consistent-were-the-scores",
+    "href": "work/reactor-research.html#how-consistent-were-the-scores",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "How consistent were the scores?",
+    "text": "How consistent were the scores?\nThe NASA Task Load Index (NASA-TLX) had the highest estimated reliability. The uncertainty intervals overlap, so the estimates alone give us little basis for a firm ranking.\n\nReliability estimates and 95% confidence intervals\n00.51\nWorkload rating0.72 (0.57–0.84)\nAwareness rating0.57 (0.40–0.74)\nPlant knowledge test0.52 (0.36–0.70)\nSecondary task0.51 (0.30–0.73)\nEach dot shows an intraclass correlation. Higher values indicate more consistent scores. Lines show uncertainty around each estimate. Table 5"
+  },
+  {
+    "objectID": "work/reactor-research.html#did-workload-predict-performance",
+    "href": "work/reactor-research.html#did-workload-predict-performance",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "Did workload predict performance?",
+    "text": "Did workload predict performance?\nPeople who reported higher workload spent less time within the target temperature range. That relationship persisted when we included scenario and procedure type in the model. The same adjustment changed what we could conclude about the number of actions.\n\n\n\n\n\n\n\n\nOutcome\nAdjusted R² with workload alone\nWith scenario and procedure type added\n\n\n\n\nTime in temperature range\n.02\n.18\n\n\nNumber of actions\n.04\n.66\n\n\n\nThe figures describe the fit of each whole model. The larger improvement for action count makes sense. A procedure that helps execute a step changes how many actions the participant needs to take. Once we accounted for the procedure and scenario, workload no longer added clear information about action count.\n\n\n\n\n\n\nExperimental design, analysis and limitations\n\n\n\n\n\nWe planned for a within-person effect of f = .25 at 90% power and α = .05. The available observations varied by measure, particularly for the secondary task.\nWe used repeated-measures analysis of variance to test sensitivity to the two experimental factors. We examined correlations among measures for redundancy and used regression to assess whether they explained performance beyond the experimental conditions. We also assessed score reliability and the internal consistency of NASA-TLX (Cronbach’s α = .76).\nThe regression results describe associations within these trials. They do not establish that reducing perceived workload improves temperature control. A post-trial knowledge test can also miss brief lapses in awareness. I’d test these measures with experienced crews before drawing conclusions about multi-unit operations."
+  },
+  {
+    "objectID": "work/reactor-research.html#what-id-recommend-to-a-regulator",
+    "href": "work/reactor-research.html#what-id-recommend-to-a-regulator",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "What I’d recommend to a regulator",
+    "text": "What I’d recommend to a regulator\nAsk for evidence that matches the claim. If the claim is that a procedure reduces workload, NASA-TLX was the most informative of the four measures in our study. If the claim is that crews control the plant more effectively, I’d also want to see an operational outcome such as time in the target temperature range.\nSpecify what differs between units. Two control rooms can each oversee four reactors and place different demands on crews. I’d ask which units share a design, which serve different loads and what the crew must do when units are in different operating states. Those details help reviewers judge whether results from one configuration apply to another.\nTest the moments when demands compete. Before drawing conclusions about moving from one reactor to four, I’d compare matched scenarios with experienced crews. In the four-unit condition, introduce a change on a second unit while the crew investigates the first. Measure how quickly they notice it and whether they finish the original task correctly. Our measurement experiment alone cannot establish how performance changes with the number of units.\nThe same test could help evaluate a dispatcher’s display for a fleet of autonomous vehicles. Can the dispatcher respond to one vehicle without missing a problem elsewhere?"
+  },
+  {
+    "objectID": "work/reactor-research.html#briefing-and-publications",
+    "href": "work/reactor-research.html#briefing-and-publications",
+    "title": "How can operators supervise multiple automated reactors?",
+    "section": "Briefing and publications",
+    "text": "Briefing and publications\nI prepared materials for the April 2025 progress briefing in Ottawa and joined the team in reporting preliminary findings to the CNSC. The recommendations above are my interpretation of the research today.\n\nFirst author, 2026. Psychometric evaluation of situation awareness and workload measures in a nuclear microworld simulation. Journal of Cognitive Engineering and Decision Making.\nCo-author, 2025. How differences in small modular reactor design could affect human performance. Kingba Lawson-Jack, Stacey Zoutis, Davide Gentile and Greg A. Jamieson, NPIC&HMIT.\n\nNext project · Do AI explanations help people know when to trust AI?"
   },
   {
     "objectID": "work/explanation-studies.html#what-participants-saw",
     "href": "work/explanation-studies.html#what-participants-saw",
-    "title": "When do AI explanations improve decisions?",
+    "title": "Do AI explanations help people know when to trust AI?",
     "section": "What participants saw",
     "text": "What participants saw\nIn the first experiment, 25 engineering students worked with different displays. A typical example showed how the current sensor readings compared with previous weak leaks. A contrast showed how those readings compared with severe leaks. Participants made faster decisions and reported less workload with the typical example.\nIn the follow-up, 24 engineering students also saw counterfactuals. These showed the smallest changes in sensor readings that would have led the model to predict a severe leak."
   },
   {
-    "objectID": "work/explanation-studies.html#when-people-overruled-correct-advice",
-    "href": "work/explanation-studies.html#when-people-overruled-correct-advice",
-    "title": "When do AI explanations improve decisions?",
-    "section": "When people overruled correct advice",
-    "text": "When people overruled correct advice\nWith no explanation, participants rejected a correct recommendation 40% of the time on average. With all three explanations, that figure fell to 21%. Mean decision time was 95.7 seconds and 66.9 seconds respectively. The evidence for a time saving was less conclusive.\nFor a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. The next test should check whether people still catch those mistakes.\nRead the 2023 experiment · Read the 2025 follow-up\nNext project · Predicting collision risk from 3,854 drivers"
+    "objectID": "work/explanation-studies.html#when-did-people-catch-the-ais-mistakes",
+    "href": "work/explanation-studies.html#when-did-people-catch-the-ais-mistakes",
+    "title": "Do AI explanations help people know when to trust AI?",
+    "section": "When did people catch the AI’s mistakes?",
+    "text": "When did people catch the AI’s mistakes?\nEach participant in the second experiment made 44 decisions in four blocks. We varied the order of the displays across participants. In each block the simulated AI gave nine correct diagnoses and two incorrect ones. Participants could spot a faulty diagnosis by consulting event logs that the AI could not see.\nWith all three explanations, participants rejected correct advice 21% of the time, down from 40% without explanations. But when the AI was wrong, the rate at which they caught it was 58% with all three explanations and 62% without them.\n\n\n\nDisplay\nRejected correct advice\nCaught incorrect advice\n\n\n\n\nNo explanation\n40%\n62%\n\n\nTypical cases + contrast\n27%\n55%\n\n\nTypical cases + counterfactual\n24%\n65%\n\n\nAll three\n21%\n58%\n\n\n\nWith only two incorrect diagnoses per block, an individual’s score for catching mistakes could only be 0%, 50% or 100%. That limits how precisely we can assess this part of the decision.\n\n\n\n\n\n\nStatistical analysis in R\n\n\n\n\n\nWe calculated rates for each participant under each display. A repeated-measures analysis of variance showed that mistaken overrides varied by display, F(3, 69) = 5.20, p = .003. The comparison between all three explanations and baseline remained significant after Bonferroni correction (adjusted p = .01).\nThe paper reported a Kruskal–Wallis test for catching incorrect advice (p = .85). That test treats groups as independent even though the same participants saw each display. I’d revisit this outcome with a trial-level logistic model accounting for repeated decisions by the same person.\nSignal detection sensitivity, which considers both kinds of responses, showed no clear difference across displays (p = .45). Mean decision time fell from 95.7 to 66.9 seconds for the baseline and all-three displays, respectively. The adjusted comparison was inconclusive (p = .07).\n\n\n\nBoth experiments used engineering students in a simulated task. Experienced technicians may recognise fault patterns that students miss. I’d repeat the comparison with technicians before changing a maintenance display.\nFor a design team, I’d track two kinds of errors separately. A display that discourages people from overruling good advice could also make them hesitate when the model is wrong. I’d include enough incorrect diagnoses in the next test to estimate how often people catch them.\nRead the 2023 experiment · Read the 2025 follow-up\nNext project · Predicting collision risk from 2.19 million trips"
+  },
+  {
+    "objectID": "work/reliability-engineering-interfaces/index.html#reading-a-prediction",
+    "href": "work/reliability-engineering-interfaces/index.html#reading-a-prediction",
+    "title": "Comparing machine learning predictions at Ericsson",
+    "section": "Reading a prediction",
+    "text": "Reading a prediction\nAs an intern at Ericsson, I worked with a team to design a polar chart that lets engineers compare machine learning models and explanation methods. The chart puts the predicted class and information about individual features in the same view.\n\n\n\nOpen the full-size annotated chart.\n\n\nTo compare two outputs, start with the predicted class. Then compare the symbols for each feature to see which variables stand out. If the important variables change, an engineer has a specific discrepancy to investigate."
+  },
+  {
+    "objectID": "work/reliability-engineering-interfaces/index.html#what-the-evaluation-established",
+    "href": "work/reliability-engineering-interfaces/index.html#what-the-evaluation-established",
+    "title": "Comparing machine learning predictions at Ericsson",
+    "section": "What the evaluation established",
+    "text": "What the evaluation established\nEricsson data scientists used the chart to identify key variables and review model outputs. That evaluation addressed how people read the model. Whether the chart improves maintenance decisions would require a separate test with reliability engineers working through representative cases.\nRead the design paper in Ergonomics in Design\nBack to selected work"
   }
 ]

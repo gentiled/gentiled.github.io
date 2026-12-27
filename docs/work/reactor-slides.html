@@ -320,7 +320,8 @@
     }
   </style>
   <style>
-    .reveal { --r-link-color: #173c5c; --r-link-color-hover: #244e70; }
+    .reveal { --r-link-color: #0077aa; --r-link-color-hover: #244e70; }
+    .reveal { --r-main-font: system-ui, sans-serif; --r-heading-font: system-ui, sans-serif; --r-main-color: #454545; --r-heading-color: #454545; --r-main-font-size: 34px; --r-heading1-size: 1.7em; --r-heading2-size: 1.35em; --r-heading-text-transform: none; }
     .reveal .slides a { text-decoration: underline; }
 
     .reveal .slide-number { right: 105px; }
@@ -345,99 +346,74 @@
 </div>
 
 </section>
-<section id="context" class="slide level2">
-<h2>Context</h2>
+<section id="one-crew-several-reactors" class="slide level2">
+<h2>One crew, several reactors</h2>
 <div class="columns">
-<div class="column" style="width:47%;">
-<p><strong>How do crews monitor and control small modular reactors when software handles some of the work?</strong> <img data-src="control-room-cover.png" style="width:100.0%" alt="Stylized illustration of two operators seated at a digital control room console."></p>
-</div><div class="column" style="width:53%;">
-<p>This program addressed the need for data to guide control room design and help regulators assess how the reactors will be operated.<br> <br> We got this data by having participants run scenarios in a simulator.</p>
+<div class="column" style="width:49%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="multi-unit.svg" style="width:100.0%" alt="A shared overview connects four units to a detailed view of Unit 3."></p>
+<figcaption>Conceptual view of multi-unit supervision</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:48%;">
+<p>Automation handles routine tasks. When one unit needs attention, the crew still has to monitor the others.</p>
+<p>How can we test whether a control room supports both tasks?</p>
 </div>
 </div>
 </section>
-<section id="scope" class="slide level2">
-<h2>Scope</h2>
-<p>Two objectives:</p>
-<ul>
-<li>Generate evidence on operator performance to inform control room design and regulation.</li>
-<li>Build Canadian capacity to study human performance in simulated nuclear operations.</li>
-</ul>
-<p>the funding: <a href="https://nserc.canada.ca/en/news/nserc-and-canadian-nuclear-safety-commission-launch-new-initiative-supporting-small-modular">NSERC–CNSC research initiative</a></p>
+<section id="a-simulator-research-program" class="slide level2">
+<h2>A simulator research program</h2>
+<p>At the University of Toronto, we used simulated operations to study the demands of supervising small modular reactors.</p>
+<p>The team developed scenarios and worked on an interface for monitoring four reactors.</p>
+<p>The Natural Sciences and Engineering Research Council of Canada and the Canadian Nuclear Safety Commission <a href="https://research.mcmaster.ca/funding/small-modular-reactors-research-grant-initiative-national-sciences-and-engineering-research-council-of-canada-nserc-cnsc/">funded the program</a>.</p>
 </section>
 <section id="my-role" class="slide level2">
 <h2>My role</h2>
+<p>I led the seven-person analytical and experimental team under principal investigator Greg Jamieson. I trained research assistants and guided scenario development.</p>
+<p>I designed the measurement experiment and led its publication. For the other three studies I reviewed the experimental design, measures and statistical analyses.</p>
+<p>Students and collaborators built simulations and ran participant sessions.</p>
+</section>
+<section id="four-research-questions" class="slide level2">
+<h2>Four research questions</h2>
 <ul>
-<li><p><strong>Scientific oversight:</strong> Guided study questions, experimental design, measurement, and analysis.</p></li>
-<li><p><strong>Research operations:</strong> Led a team of 7 researchers, hired and trained assistants, guided simulator scenario development, and oversaw reporting of results.</p></li>
+<li>What changes when a crew supervises multiple units?</li>
+<li>Which workload and situation awareness measures detect changes in operating conditions?</li>
+<li>How does supervision change when reactor loads differ?</li>
+<li>When automation fails, what information helps operators understand the failure?</li>
 </ul>
 </section>
-<section id="program-topics" class="slide level2">
-<h2>Program topics</h2>
-<p>Each researcher had their own research topics, including:</p>
+<section id="six-trials-per-participant" class="slide level2">
+<h2>Six trials per participant</h2>
+<p>With one year to run the experiment, I chose a repeated-measures design. We recruited 26 engineering students.</p>
+<p>Each person used three levels of assistance in two scenarios. We varied procedure order across participants to spread the effects of practice.</p>
+<p>Start-up always came first. Practice or fatigue could therefore influence comparisons between scenarios.</p>
+</section>
+<section id="which-measures-detected-a-change" class="slide level2">
+<h2>Which measures detected a change?</h2>
 <div class="columns">
-<div class="column" style="width:31%;">
-<p><strong>Decision aids</strong></p>
-<p>How do computerized procedures influence operator performance?</p>
-</div><div class="column" style="width:31%;">
-<p><strong>Multi-unit operations</strong></p>
-<p>What are the implications of monitoring multiple reactors?</p>
-</div><div class="column" style="width:31%;">
-<p><strong>Performance measures</strong></p>
-<p>Which measures are more reliable for assessing performance?</p>
+<div class="column" style="width:62%;">
+<p><img data-src="study-results.png" style="width:100.0%" alt="NASA-TLX was sensitive to both experimental factors."></p>
+</div><div class="column" style="width:36%;">
+<p>Only the workload rating (NASA-TLX) detected effects of both automation level and scenario.</p>
+<p><a href="https://doi.org/10.1177/15553434261510195">Gentile et al., 2026</a></p>
 </div>
 </div>
 </section>
-<section id="evaluation-of-performance-measures" class="slide level2">
-<h2>Evaluation of performance measures</h2>
-<p>Within the wider program, I designed one experiment (n=26) that evaluated which measures were more reliable at picking up changes in situation awareness and workload, under different experimental conditions varying in level of automation (Type I, II, III) and scenario (normal vs abnormal).</p>
+<section id="workload-and-performance" class="slide level2">
+<h2>Workload and performance</h2>
+<p>Higher workload ratings predicted less time in the target temperature range even after adjustment for scenario and procedure type.</p>
+<p>The apparent link between workload and action count disappeared after the same adjustment.</p>
+<p><strong>Design implication</strong></p>
+<p>Compare interfaces under equivalent conditions. Measure how demanding the task feels and how well operators control the plant.</p>
 </section>
-<section class="slide level2">
-
-<p>User scores for the four measures, by automation type and scenario</p>
-<div class="columns">
-<div class="column" style="width:67%;">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="study-results.png" style="width:100.0%" alt="Sensitivity of four measures to automation level and scenario"></p>
-<figcaption>Sensitivity analysis (Gentile et al.&nbsp;2026) [<a href="https://doi.org/10.1177/15553434261510195">link</a>]</figcaption>
-</figure>
-</div>
-</div><div class="column" style="width:33%;">
-<p>One workload measure, NASA-TLX, was sensitive to both automation type and scenario.</p>
-</div>
-</div>
-</section>
-<section id="reporting" class="slide level2">
-<h2>Reporting</h2>
-<p><strong>April 2025 progress briefing</strong></p>
-<p>I prepared the briefing materials and joined the meeting in Ottawa to report progress to the CNSC, Canada’s nuclear regulator.</p>
-<p>We reported initial findings and recommendations.</p>
-</section>
-<section id="impact" class="slide level2">
-<h2>Impact</h2>
-<p>What did the research program produce?</p>
-<div class="columns">
-<div class="column" style="width:48%;">
-<p><strong>1. New empirical data</strong></p>
-<p>Evidence on operator performance to inform control room design and regulation.</p>
-</div><div class="column" style="width:48%;">
-<p><strong>2. Stronger research capacity in Canada</strong></p>
-<p>Simulator scenarios and trained researchers for future studies of human performance in nuclear operations.</p>
-</div>
-</div>
-<!-- Two-column slide template. Copy the lines inside this comment.
-## New slide title
-
-::::: columns
-::: {.column width="50%"}
-Left content
-:::
-
-::: {.column width="50%"}
-Right content
-:::
-:::::
--->
+<section id="what-id-ask-a-design-team" class="slide level2">
+<h2>What I’d ask a design team</h2>
+<p>What changes when the crew supervises several units with different loads? Can they spot a second problem while resolving the first?</p>
+<p>I’d test both detection and recovery with experienced crews.</p>
+<p><strong>April 2025 briefing</strong> · I prepared materials and joined the team in reporting progress to the CNSC in Ottawa.</p>
+<p><a href="https://doi.org/10.1177/15553434261510195">Read the measurement study</a></p>
+<p><a href="../work/reactor-research.html">Return to the project</a></p>
 
 <div class="quarto-auto-generated-content">
 <div class="footer footer-default">

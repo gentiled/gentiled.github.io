@@ -1,0 +1,13 @@
+```{=html}
+<figure class="result-chart fleet-ranking">
+  <strong>How well did each model rank collision risk?</strong>
+  <p class="fleet-pair">In pairs where only one driver had a collision, how often did the model give that driver a higher risk score?</p>
+  <div class="fleet-axis" aria-hidden="true"><span>76%</span><span>80%</span><span>84%</span></div>
+  <div class="fleet-row fleet-leader">Random forest<i style="--score: .823"></i><b>82.3%</b></div>
+  <div class="fleet-row">Gradient boosting<i style="--score: .809"></i><b>80.9%</b></div>
+  <div class="fleet-row">Support vector machine<i style="--score: .794"></i><b>79.4%</b></div>
+  <div class="fleet-row">Logistic regression<i style="--score: .793"></i><b>79.3%</b></div>
+  <div class="fleet-row">Nearest neighbours<i style="--score: .773"></i><b>77.3%</b></div>
+  <figcaption>Best result per algorithm on the same test set. <a href="https://doi.org/10.1177/03611981251372464" aria-label="Source for the fleet collision study">Source ↗</a></figcaption>
+</figure>
+```

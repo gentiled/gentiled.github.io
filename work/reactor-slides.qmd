@@ -17,120 +17,89 @@ format:
     include-in-header:
       text: |
         <style>
-          .reveal { --r-link-color: #173c5c; --r-link-color-hover: #244e70; }
+          .reveal { --r-link-color: #0077aa; --r-link-color-hover: #244e70; }
+          .reveal { --r-main-font: system-ui, sans-serif; --r-heading-font: system-ui, sans-serif; --r-main-color: #454545; --r-heading-color: #454545; --r-main-font-size: 34px; --r-heading1-size: 1.7em; --r-heading2-size: 1.35em; --r-heading-text-transform: none; }
           .reveal .slides a { text-decoration: underline; }
 
           .reveal .slide-number { right: 105px; }
         </style>
 ---
 
-## Context
+## One crew, several reactors
 
-::::: columns
-::: {.column width="47%"}
-**How do crews monitor and control small modular reactors when software handles some of the work?** ![](control-room-cover.png){width="100%" fig-alt="Stylized illustration of two operators seated at a digital control room console."}
+:::: columns
+::: {.column width="49%"}
+![Conceptual view of multi-unit supervision](multi-unit.svg){width="100%" fig-alt="A shared overview connects four units to a detailed view of Unit 3."}
 :::
+::: {.column width="48%"}
+Automation handles routine tasks. When one unit needs attention, the crew still has to monitor the others.
 
-::: {.column width="53%"}
-This program addressed the need for data to guide control room design and help regulators assess how the reactors will be operated.<br> <br> We got this data by having participants run scenarios in a simulator.
+How can we test whether a control room supports both tasks?
 :::
-:::::
+::::
 
-## Scope
+## A simulator research program
 
-Two objectives:
+At the University of Toronto, we used simulated operations to study the demands of supervising small modular reactors.
 
-- Generate evidence on operator performance to inform control room design and regulation.
-- Build Canadian capacity to study human performance in simulated nuclear operations.
+The team developed scenarios and worked on an interface for monitoring four reactors.
 
-the funding: [NSERC–CNSC research initiative](https://nserc.canada.ca/en/news/nserc-and-canadian-nuclear-safety-commission-launch-new-initiative-supporting-small-modular)
+The Natural Sciences and Engineering Research Council of Canada and the Canadian Nuclear Safety Commission [funded the program](https://research.mcmaster.ca/funding/small-modular-reactors-research-grant-initiative-national-sciences-and-engineering-research-council-of-canada-nserc-cnsc/).
 
 ## My role
 
-- **Scientific oversight:** Guided study questions, experimental design, measurement, and analysis.
+I led the seven-person analytical and experimental team under principal investigator Greg Jamieson. I trained research assistants and guided scenario development.
 
-- **Research operations:** Led a team of 7 researchers, hired and trained assistants, guided simulator scenario development, and oversaw reporting of results.
+I designed the measurement experiment and led its publication. For the other three studies I reviewed the experimental design, measures and statistical analyses.
 
-## Program topics
+Students and collaborators built simulations and ran participant sessions.
 
-Each researcher had their own research topics, including:
+## Four research questions
 
-:::::: columns
-::: {.column width="31%"}
-**Decision aids**
+- What changes when a crew supervises multiple units?
+- Which workload and situation awareness measures detect changes in operating conditions?
+- How does supervision change when reactor loads differ?
+- When automation fails, what information helps operators understand the failure?
 
-How do computerized procedures influence operator performance?
+## Six trials per participant
+
+With one year to run the experiment, I chose a repeated-measures design. We recruited 26 engineering students.
+
+Each person used three levels of assistance in two scenarios. We varied procedure order across participants to spread the effects of practice.
+
+Start-up always came first. Practice or fatigue could therefore influence comparisons between scenarios.
+
+## Which measures detected a change?
+
+:::: columns
+::: {.column width="62%"}
+![](study-results.png){width="100%" fig-alt="NASA-TLX was sensitive to both experimental factors."}
 :::
+::: {.column width="36%"}
+Only the workload rating (NASA-TLX) detected effects of both automation level and scenario.
 
-::: {.column width="31%"}
-**Multi-unit operations**
-
-What are the implications of monitoring multiple reactors?
+[Gentile et al., 2026](https://doi.org/10.1177/15553434261510195)
 :::
+::::
 
-::: {.column width="31%"}
-**Performance measures**
+## Workload and performance
 
-Which measures are more reliable for assessing performance?
-:::
-::::::
+Higher workload ratings predicted less time in the target temperature range even after adjustment for scenario and procedure type.
 
-## Evaluation of performance measures
+The apparent link between workload and action count disappeared after the same adjustment.
 
-Within the wider program, I designed one experiment (n=26) that evaluated which measures were more reliable at picking up changes in situation awareness and workload, under different experimental conditions varying in level of automation (Type I, II, III) and scenario (normal vs abnormal).
+**Design implication**
 
-------------------------------------------------------------------------
+Compare interfaces under equivalent conditions. Measure how demanding the task feels and how well operators control the plant.
 
-User scores for the four measures, by automation type and scenario
+## What I’d ask a design team
 
-::::: columns
-::: {.column width="67%"}
-![Sensitivity analysis (Gentile et al. 2026) \[[link](https://doi.org/10.1177/15553434261510195)\]](study-results.png){width="100%" fig-alt="Sensitivity of four measures to automation level and scenario"}
-:::
+What changes when the crew supervises several units with different loads? Can they spot a second problem while resolving the first?
 
-::: {.column width="33%"}
-One workload measure, NASA-TLX, was sensitive to both automation type and scenario.
-:::
-:::::
+I’d test both detection and recovery with experienced crews.
 
-## Reporting
+**April 2025 briefing** · I prepared materials and joined the team in reporting progress to the CNSC in Ottawa.
 
-**April 2025 progress briefing**
+[Read the measurement study](https://doi.org/10.1177/15553434261510195)
 
-I prepared the briefing materials and joined the meeting in Ottawa to report progress to the CNSC, Canada’s nuclear regulator.
-
-We reported initial findings and recommendations.
-
-## Impact
-
-What did the research program produce?
-
-::::: columns
-::: {.column width="48%"}
-**1. New empirical data**
-
-Evidence on operator performance to inform control room design and regulation.
-:::
-
-::: {.column width="48%"}
-**2. Stronger research capacity in Canada**
-
-Simulator scenarios and trained researchers for future studies of human performance in nuclear operations.
-:::
-:::::
-
-```{=html}
-<!-- Two-column slide template. Copy the lines inside this comment.
-## New slide title
-
-::::: columns
-::: {.column width="50%"}
-Left content
-:::
-
-::: {.column width="50%"}
-Right content
-:::
-:::::
--->
-```
+[Return to the project](reactor-research.qmd)

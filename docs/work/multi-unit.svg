@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" role="img" aria-labelledby="t d">
+<title id="t">Four reactors, one control room</title>
+<desc id="d">A conceptual diagram connects four reactor units to a shared overview and a detail view for the selected unit.</desc>
+<defs>
+  <g id="unit" fill="#e9f5fa" stroke="#0077aa" stroke-width="2">
+    <rect x="-16" y="7" width="32" height="47" rx="14"/>
+    <path d="M-22 21H22M-22 41H22M-8 26V36M0 26V36M8 26V36"/>
+  </g>
+</defs>
+<rect width="480" height="214" fill="white"/>
+<g stroke="#78909b" stroke-width="1.6" fill="none">
+ <path d="M60 85V99H420V85M180 85V99M300 85V99M240 99V117"/>
+ <rect x="114" y="117" width="156" height="62"/>
+ <rect x="282" y="117" width="84" height="62"/>
+ <path d="M192 179V185M175 185H209M324 179V185M307 185H341"/>
+</g>
+<use href="#unit" x="60"/><use href="#unit" x="180"/><use href="#unit" x="300"/><use href="#unit" x="420"/>
+<g fill="#e9f5fa" stroke="#0077aa">
+ <rect x="122" y="125" width="29" height="46"/><rect x="159" y="125" width="29" height="46"/>
+ <rect x="196" y="125" width="29" height="46" fill="#0077aa"/><rect x="233" y="125" width="29" height="46"/>
+</g>
+<use href="#unit" x="324" y="117"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#454545" font-size="17">
+ <text x="60" y="76">Unit 1</text><text x="180" y="76">Unit 2</text><text x="300" y="76">Unit 3</text><text x="420" y="76">Unit 4</text>
+ <text x="136" y="154">1</text><text x="173" y="154">2</text><text x="210" y="154" fill="white">3</text><text x="247" y="154">4</text>
+ <text x="192" y="207">Overview</text><text x="324" y="207">Unit 3 detail</text>
+</g></svg>

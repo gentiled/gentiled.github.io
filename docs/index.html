@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
+<meta name="description" content="Experimental research and predictive modelling in human performance, automation and AI-assisted decision-making.">
 
-<title>Davide Gentile | Data Scientist</title>
+<title>Davide Gentile, PhD | Applied Research &amp; Data Science</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -55,14 +55,12 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="typography.css">
-<link rel="stylesheet" href="portfolio.css?v=charcoal-titles">
-<meta property="og:title" content="Davide Gentile | Data Scientist">
-<meta property="og:description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
+<link rel="stylesheet" href="portfolio.css">
+<meta property="og:title" content="Davide Gentile, PhD | Applied Research &amp; Data Science">
+<meta property="og:description" content="Experimental research and predictive modelling in human performance, automation and AI-assisted decision-making.">
 <meta property="og:site_name" content="Davide Gentile">
-<meta name="twitter:title" content="Davide Gentile | Data Scientist">
-<meta name="twitter:description" content="Experiments, predictive modelling and metric validation by Davide Gentile.">
+<meta name="twitter:title" content="Davide Gentile, PhD | Applied Research &amp; Data Science">
+<meta name="twitter:description" content="Experimental research and predictive modelling in human performance, automation and AI-assisted decision-making.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -106,88 +104,249 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="portfolio-home">
-<section id="davide-gentile" class="level1 portfolio-intro">
-<h1>Davide Gentile</h1>
-<p><strong>Data science and experimentation</strong></p>
-<p>I run experiments and build predictive models to assess risk, measure the effects of design choices, and inform decisions.</p>
+<section id="davide-gentile-phd" class="level1 no-anchor portfolio-intro">
+<h1 class="no-anchor">Davide Gentile, PhD</h1>
+<p><strong>Applied Research &amp; Data Science</strong></p>
+<p>I study how automation and AI affect human performance and decision-making. I’ve led a research team and used controlled experiments, statistical modelling and machine learning to assess risk and evaluate how people operate complex systems.</p>
 </section>
-<section id="selected-work" class="level2">
-<h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
+<section id="selected-work" class="level2 no-anchor">
+<h2 class="no-anchor" data-anchor-id="selected-work">Selected work</h2>
 <div class="featured-study">
-<section id="can-driving-data-predict-collision-risk" class="level3 no-anchor featured-study-copy">
-<h3 class="no-anchor" data-anchor-id="can-driving-data-predict-collision-risk"><a href="./work/fleet-collision-risk.html">Can driving data predict collision <span class="project-title-end">risk?&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
-<p>I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.</p>
-<p>Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs.&nbsp;type of the work a driver is assigned.</p>
-<p><em>R · Data validation · Predictive modelling</em></p>
+<section id="how-can-operators-supervise-multiple-automated-reactors" class="level3 no-anchor featured-study-copy">
+<h3 class="no-anchor" data-anchor-id="how-can-operators-supervise-multiple-automated-reactors"><a href="./work/reactor-research.html">How can operators supervise multiple automated <span class="project-title-end">reactors?&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
+<p>At the University of Toronto, I led a seven-person team across four studies of nuclear control room automation. I designed a simulator experiment to test how well workload and awareness scores tracked performance. Workload ratings predicted temperature control even after we accounted for the operating scenario and the assistance participants received.</p>
 </section>
-<figure class="result-chart figure">
-  <strong>AUROC on the held-out test set</strong>
-  <div class="bar-row" style="--value: 82.3%">Random forest <b>0.823</b></div>
-  <div class="bar-row" style="--value: 78.5%">Logistic regression <b>0.785</b></div>
-  <figcaption>Both models used the original training class proportions. Bars use a 0–1 scale. Values are from <a href="https://doi.org/10.1177/03611981251372464">Table 2 of the fleet study</a>.</figcaption>
+<figure class="nuclear-plot figure">
+<strong>Reported workload fell as automation increased</strong>
+<div class="panels">
+<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 224 182" role="img" aria-label="Start-up. Mean workload scores for procedure types I, II and III: 4.15, 3.85, 3.29.">
+<text x="112" y="15" font-size="15" font-weight="600">Start-up</text>
+<path d="M30 38.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="42.0" class="tick">4.5</text>
+<path d="M30 74.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="78.0" class="tick">4.0</text>
+<path d="M30 110.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="114.0" class="tick">3.5</text>
+<path d="M30 146.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="150.0" class="tick">3.0</text><polyline points="48,63.20 122,84.80 196,125.12" fill="none" stroke="var(--portfolio-blue)" stroke-width="2.4"></polyline>
+<circle cx="48" cy="63.199999999999974" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="48" y="53.199999999999974" class="value">4.15</text>
+<text x="48" y="162" class="tick">Type I</text>
+<circle cx="122" cy="84.8" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="122" y="74.8" class="value">3.85</text>
+<text x="122" y="162" class="tick">Type II</text>
+<circle cx="196" cy="125.12" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="196" y="115.12" class="value">3.29</text>
+<text x="196" y="162" class="tick">Type III</text>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 224 182" role="img" aria-label="Loss of feedwater. Mean workload scores for procedure types I, II and III: 4.24, 3.90, 3.63.">
+<text x="112" y="15" font-size="15" font-weight="600">Loss of feedwater</text>
+<path d="M30 38.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="42.0" class="tick">4.5</text>
+<path d="M30 74.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="78.0" class="tick">4.0</text>
+<path d="M30 110.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="114.0" class="tick">3.5</text>
+<path d="M30 146.0 H216" stroke="var(--portfolio-rule)"></path>
+<text x="12" y="150.0" class="tick">3.0</text><polyline points="48,56.72 122,81.20 196,100.64" fill="none" stroke="var(--portfolio-blue)" stroke-width="2.4"></polyline>
+<circle cx="48" cy="56.719999999999985" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="48" y="46.719999999999985" class="value">4.24</text>
+<text x="48" y="162" class="tick">Type I</text>
+<circle cx="122" cy="81.2" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="122" y="71.2" class="value">3.90</text>
+<text x="122" y="162" class="tick">Type II</text>
+<circle cx="196" cy="100.64000000000001" r="4.3" fill="var(--portfolio-blue)"></circle>
+<text x="196" y="90.64000000000001" class="value">3.63</text>
+<text x="196" y="162" class="tick">Type III</text>
+</svg></div>
+<figcaption>Mean workload (NASA-TLX, 1–7). Type I showed the procedure, Type II added live data and Type III added controls. <a href="https://doi.org/10.1177/15553434261510195" aria-label="Source for the nuclear workload study">Source ↗</a></figcaption>
 </figure>
 </div>
 <div class="featured-study">
-<section id="which-measures-of-operator-performance-can-we-trust" class="level3 no-anchor featured-study-copy">
-<h3 class="no-anchor" data-anchor-id="which-measures-of-operator-performance-can-we-trust"><a href="./work/reactor-research.html">Which measures of operator performance can we <span class="project-title-end">trust?&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
-<p>I led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.</p>
-<p>Only the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.</p>
-<p><em>Experimental design · Metric validation · Statistical modelling</em></p>
+<section id="do-ai-explanations-help-people-know-when-to-trust-ai" class="level3 no-anchor featured-study-copy">
+<h3 class="no-anchor" data-anchor-id="do-ai-explanations-help-people-know-when-to-trust-ai"><a href="./work/explanation-studies.html">Do AI explanations help people know when to trust <span class="project-title-end">AI?&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
+<p>I designed two experiments at the University of Toronto to investigate how people respond to AI recommendations. Explanations increased acceptance of correct advice from 60% to 79%, but we found no clear improvement in detecting incorrect advice. The findings suggest that evaluating AI explanations requires measuring both appropriate reliance and the ability to challenge mistakes.</p>
 </section>
-<div>
-<div class="measure-summary">
-  
-<table class="table" data-quarto-postprocess="true" aria-describedby="measure-note">
-<caption>Which measures detected a change?</caption>
-<thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th" scope="col">Measure</th>
-<th data-quarto-table-cell-role="th" scope="col">Automation level</th>
-<th data-quarto-table-cell-role="th" scope="col">Operating scenario</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td data-quarto-table-cell-role="th" scope="row">Workload questionnaire (NASA-TLX)</td>
-<td>Detected</td>
-<td>Detected</td>
-</tr>
-<tr class="even">
-<td data-quarto-table-cell-role="th" scope="row">Secondary-task performance</td>
-<td>—</td>
-<td>Detected</td>
-</tr>
-<tr class="odd">
-<td data-quarto-table-cell-role="th" scope="row">Self-rated awareness (3D SART)</td>
-<td>Detected</td>
-<td>—</td>
-</tr>
-<tr class="even">
-<td data-quarto-table-cell-role="th" scope="row">Situation awareness test (SACRI)</td>
-<td>—</td>
-<td>Detected</td>
-</tr>
-</tbody>
-</table>
-
-  <p id="measure-note">A dash means the study detected no statistically significant effect.</p>
-</div>
-</div>
+<figure class="decision-pair figure">
+<div class="pair-grid">
+<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 224 191" role="img" aria-label="When the AI was right. Share of diagnoses accepted. No explanation: 60%. A typical case plus a contrast: 73%. A typical case plus a what-if: 76%. A typical case with both: 79%.">
+<text x="112" y="16" font-size="15" font-weight="650">When the AI was right</text>
+<text x="112" y="34" class="tick">Share of diagnoses accepted</text>
+<g transform="translate(0 19)">
+<path stroke="var(--portfolio-rule)" d="M32 135H222"></path>
+<text class="tick" x="14" y="139">50%</text>
+<path stroke="var(--portfolio-rule)" d="M32 105H222"></path>
+<text class="tick" x="14" y="109">60%</text>
+<path stroke="var(--portfolio-rule)" d="M32 75H222"></path>
+<text class="tick" x="14" y="79">70%</text>
+<path stroke="var(--portfolio-rule)" d="M32 45H222"></path>
+<text class="tick" x="14" y="49">80%</text>
+<path stroke="var(--portfolio-muted)" stroke-dasharray="5 4" stroke-width="1.6" d="M32 105H222"></path>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M60 105V66"></path>
+<circle cx="60" cy="66" r="5" fill="currentColor"></circle>
+<text x="60" y="56" class="num">73%</text>
+</g>
+<text x="60" y="158">Contrast</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M127 105V57"></path>
+<circle cx="127" cy="57" r="5" fill="currentColor"></circle>
+<text x="127" y="47" class="num">76%</text>
+</g>
+<text x="127" y="158">What-if</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M193 105V48"></path>
+<circle cx="193" cy="48" r="5" fill="currentColor"></circle>
+<text x="193" y="38" class="num">79%</text>
+</g>
+<text x="193" y="158">Both</text>
+</g>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 224 191" role="img" aria-label="When the AI was wrong. Share of diagnoses rejected. No explanation: 62%. A typical case plus a contrast: 55%. A typical case plus a what-if: 65%. A typical case with both: 58%.">
+<text x="112" y="16" font-size="15" font-weight="650">When the AI was wrong</text>
+<text x="112" y="34" class="tick">Share of diagnoses rejected</text>
+<g transform="translate(0 19)">
+<path stroke="var(--portfolio-rule)" d="M32 135H222"></path>
+<text class="tick" x="14" y="139">50%</text>
+<path stroke="var(--portfolio-rule)" d="M32 105H222"></path>
+<text class="tick" x="14" y="109">60%</text>
+<path stroke="var(--portfolio-rule)" d="M32 75H222"></path>
+<text class="tick" x="14" y="79">70%</text>
+<path stroke="var(--portfolio-rule)" d="M32 45H222"></path>
+<text class="tick" x="14" y="49">80%</text>
+<path stroke="var(--portfolio-muted)" stroke-dasharray="5 4" stroke-width="1.6" d="M32 99H222"></path>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M60 99V120"></path>
+<circle cx="60" cy="120" r="5" fill="currentColor"></circle>
+<text x="60" y="138" class="num">55%</text>
+</g>
+<text x="60" y="158">Contrast</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M127 99V90"></path>
+<circle cx="127" cy="90" r="5" fill="currentColor"></circle>
+<text x="127" y="80" class="num">65%</text>
+</g>
+<text x="127" y="158">What-if</text>
+<g class="mark">
+<path stroke="currentColor" stroke-width="3" d="M193 99V111"></path>
+<circle cx="193" cy="111" r="5" fill="currentColor"></circle>
+<text x="193" y="129" class="num">58%</text>
+</g>
+<text x="193" y="158">Both</text>
+</g>
+</svg></div>
+<div class="ref">No explanation · 60% of correct diagnoses accepted, 62% of errors caught</div>
+<figcaption>Each display showed a typical case. <b>Contrast</b> compared diagnoses. <b>What-if</b> showed what would change the diagnosis. <a href="https://doi.org/10.1016/j.ijhcs.2024.103434" aria-label="Source for the AI explanation study">Source ↗</a></figcaption>
+</figure>
 </div>
 <div class="featured-study">
-<section id="when-do-ai-explanations-improve-decisions" class="level3 no-anchor featured-study-copy">
-<h3 class="no-anchor" data-anchor-id="when-do-ai-explanations-improve-decisions"><a href="./work/explanation-studies.html">When do AI explanations improve <span class="project-title-end">decisions?&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
-<p>I designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.</p>
-<p>In the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.</p>
-<p><em>Behavioural experimentation · Human–AI interaction</em></p>
+<section id="predicting-collision-risk-from-2.19-million-trips" class="level3 no-anchor featured-study-copy">
+<h3 class="no-anchor" data-anchor-id="predicting-collision-risk-from-2.19-million-trips"><a href="./work/fleet-collision-risk.html">Predicting collision risk from 2.19 million <span class="project-title-end">trips&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
+<p>How well can an insurer estimate collision risk from driving records? I analysed SK Networks’ fleet data from 3,854 drivers in South Korea. Using R, I compared five algorithms and four ways of handling the small share of drivers with a collision.</p>
+<p>Random forest ranked drivers best. But time on the road mattered alongside driving behaviour. A higher score could reflect the demands of a driver’s job.</p>
 </section>
-<figure class="result-chart figure">
-  <strong>How often did people reject correct advice?</strong>
-  <div class="bar-row" style="--value: 40%">No explanation <b>40%</b></div>
-  <div class="bar-row" style="--value: 27%">Typical cases + contrast <b>27%</b></div>
-  <div class="bar-row" style="--value: 24%">Typical cases + counterfactual <b>24%</b></div>
-  <div class="bar-row" style="--value: 21%">All three explanations <b>21%</b></div>
-  <figcaption>Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale.</figcaption>
+<figure class="result-chart fleet-ranking figure">
+  <strong>How well did each model rank collision risk?</strong>
+  <p class="fleet-pair">In pairs where only one driver had a collision, how often did the model give that driver a higher risk score?</p>
+  <div class="fleet-axis" aria-hidden="true"><span>76%</span><span>80%</span><span>84%</span></div>
+  <div class="fleet-row fleet-leader">Random forest<i style="--score: .823"></i><b>82.3%</b></div>
+  <div class="fleet-row">Gradient boosting<i style="--score: .809"></i><b>80.9%</b></div>
+  <div class="fleet-row">Support vector machine<i style="--score: .794"></i><b>79.4%</b></div>
+  <div class="fleet-row">Logistic regression<i style="--score: .793"></i><b>79.3%</b></div>
+  <div class="fleet-row">Nearest neighbours<i style="--score: .773"></i><b>77.3%</b></div>
+  <figcaption>Best result per algorithm on the same test set. <a href="https://doi.org/10.1177/03611981251372464" aria-label="Source for the fleet collision study">Source ↗</a></figcaption>
+</figure>
+</div>
+<div class="featured-study">
+<section id="human-factors-engineering-in-safety-critical-systems" class="level3 no-anchor featured-study-copy">
+<h3 class="no-anchor" data-anchor-id="human-factors-engineering-in-safety-critical-systems"><a href="./work/medical-device.html">Human factors engineering in safety-critical <span class="project-title-end">systems&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
+<p>At Kinectrics, I work with engineers on how people operate and maintain nuclear systems. For a medical device, I analysed tasks and risks and planned usability validation. A question I’d test in both settings is whether users notice when they enter the right value for the wrong target.</p>
+</section>
+<figure class="target-trace figure">
+<strong>Right value, wrong target</strong>
+<div class="context">A and B represent reactor units or infusion pump channels.</div>
+<div class="trace" role="img" aria-label="Hypothetical test sequence. The intended target is A throughout. The user selects B, enters the right value for A, switches back to A and confirms. The final target alone hides the earlier selection error.">
+<div class="steps"><span>Start</span><span>Select</span><span>Enter value</span><span>Switch</span><span>Confirm</span></div>
+<div class="lane"><span>Intended</span><span class="state">A</span><span class="state">A</span><span class="state">A</span><span class="state">A</span><span class="state">A</span></div>
+<div class="lane"><span>Selected</span><span class="state">A</span><span class="state mismatch">B</span><span class="state mismatch">B</span><span class="state recovered">A</span><span class="state">A</span></div>
+<div class="interval"><span>Wrong target</span><span>Corrected before confirmation</span></div>
+</div>
+<figcaption>Hypothetical test. Record selection errors, unprompted corrections and changes confirmed on the wrong target.</figcaption>
+</figure>
+</div>
+<div class="featured-study">
+<section id="comparing-machine-learning-predictions-at-ericsson" class="level3 no-anchor featured-study-copy">
+<h3 class="no-anchor" data-anchor-id="comparing-machine-learning-predictions-at-ericsson"><a href="./work/reliability-engineering-interfaces/index.html">Comparing machine learning predictions at <span class="project-title-end">Ericsson&nbsp;<span class="project-arrow" aria-hidden="true">→</span></span></a></h3>
+<p>At Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare machine learning predictions and the explanations behind them. In our evaluation, Ericsson data scientists used the chart to identify influential inputs, compare explanation methods and check whether the results made sense.</p>
+</section>
+<figure class="ericsson-plot figure">
+<strong>Same prediction, different explanations</strong>
+<div class="glyph-pair">
+<svg viewbox="0 0 210 156" role="img" aria-label="Method 1 gives input A the most weight.">
+<text x="105" y="15" class="method">Method 1</text>
+<g transform="translate(105 89)">
+<circle r="18" fill="none" stroke="var(--portfolio-rule)"></circle>
+<circle r="36" fill="none" stroke="var(--portfolio-rule)"></circle>
+<circle r="52" fill="none" stroke="var(--portfolio-rule)"></circle>
+<g class="dominant">
+<path transform="rotate(-30)" d="M0 0 L-15.6 -49.60488 A52 52 0 0 1 15.6 -49.60488Z"></path>
+<text x="-32.00" y="-51.43">A</text>
+</g>
+<g class="other">
+<path transform="rotate(30)" d="M0 0 L-8.4 -26.71032 A28 28 0 0 1 8.4 -26.71032Z"></path>
+<text x="32.00" y="-51.43">B</text>
+</g>
+<g class="other">
+<path transform="rotate(90)" d="M0 0 L-5.1 -16.21698 A17 17 0 0 1 5.1 -16.21698Z"></path>
+<text x="64.00" y="4.00">C</text>
+</g>
+<g class="other">
+<path transform="rotate(150)" d="M0 0 L-10.5 -33.3879 A35 35 0 0 1 10.5 -33.3879Z"></path>
+<text x="32.00" y="59.43">D</text>
+</g>
+<g class="other">
+<path transform="rotate(210)" d="M0 0 L-6.8999999999999995 -21.94062 A23 23 0 0 1 6.8999999999999995 -21.94062Z"></path>
+<text x="-32.00" y="59.43">E</text>
+</g>
+<g class="other">
+<path transform="rotate(270)" d="M0 0 L-3.9 -12.40122 A13 13 0 0 1 3.9 -12.40122Z"></path>
+<text x="-64.00" y="4.00">F</text>
+</g>
+</g>
+</svg>
+<svg viewbox="0 0 210 156" role="img" aria-label="Method 2 gives input D the most weight.">
+<text x="105" y="15" class="method">Method 2</text>
+<g transform="translate(105 89)">
+<circle r="18" fill="none" stroke="var(--portfolio-rule)"></circle>
+<circle r="36" fill="none" stroke="var(--portfolio-rule)"></circle>
+<circle r="52" fill="none" stroke="var(--portfolio-rule)"></circle>
+<g class="other">
+<path transform="rotate(-30)" d="M0 0 L-6.3 -20.03274 A21 21 0 0 1 6.3 -20.03274Z"></path>
+<text x="-32.00" y="-51.43">A</text>
+</g>
+<g class="other">
+<path transform="rotate(30)" d="M0 0 L-9.299999999999999 -29.57214 A31 31 0 0 1 9.299999999999999 -29.57214Z"></path>
+<text x="32.00" y="-51.43">B</text>
+</g>
+<g class="other">
+<path transform="rotate(90)" d="M0 0 L-5.1 -16.21698 A17 17 0 0 1 5.1 -16.21698Z"></path>
+<text x="64.00" y="4.00">C</text>
+</g>
+<g class="dominant">
+<path transform="rotate(150)" d="M0 0 L-15.6 -49.60488 A52 52 0 0 1 15.6 -49.60488Z"></path>
+<text x="32.00" y="59.43">D</text>
+</g>
+<g class="other">
+<path transform="rotate(210)" d="M0 0 L-7.5 -23.8485 A25 25 0 0 1 7.5 -23.8485Z"></path>
+<text x="-32.00" y="59.43">E</text>
+</g>
+<g class="other">
+<path transform="rotate(270)" d="M0 0 L-3.0 -9.5394 A10 10 0 0 1 3.0 -9.5394Z"></path>
+<text x="-64.00" y="4.00">F</text>
+</g>
+</g>
+</svg></div>
+<figcaption>Longer petals indicate greater importance. In this example, the two methods rank different inputs highest, A and D. <a href="https://doi.org/10.1177/10648046231166047" aria-label="Source for the Ericsson design paper">Source ↗</a></figcaption>
 </figure>
 </div>
 </section>

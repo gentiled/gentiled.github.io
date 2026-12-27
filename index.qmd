@@ -1,18 +1,52 @@
 ---
-pagetitle: Davide Gentile | Data Scientist
-description: Experiments, predictive modelling and metric validation by Davide Gentile.
+pagetitle: Davide Gentile, PhD | Applied Research & Data Science
+description: Experimental research and predictive modelling in human performance, automation and AI-assisted decision-making.
 ---
 
 ::::::::::::: portfolio-home
 ::: portfolio-intro
-# Davide Gentile
+# Davide Gentile, PhD {.no-anchor}
 
-**Data science and experimentation**
+**Applied Research & Data Science**
 
-I run experiments and build predictive models to assess risk, measure the effects of design choices, and inform decisions.
+I study how automation and AI affect human performance and decision-making. I’ve led a research team and used controlled experiments, statistical modelling and machine learning to assess risk and evaluate how people operate complex systems.
 :::
 
-## Selected work
+## Selected work {.no-anchor}
+
+:::: featured-study
+::: featured-study-copy
+### [How can operators supervise multiple automated [reactors? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reactor-research.qmd) {.no-anchor}
+
+At the University of Toronto, I led a seven-person team across four studies of nuclear control room automation. I designed a simulator experiment to test how well workload and awareness scores tracked performance. Workload ratings predicted temperature control even after we accounted for the operating scenario and the assistance participants received.
+:::
+
+{{< include _figures/nuclear.qmd >}}
+
+::::
+
+:::: featured-study
+::: featured-study-copy
+### [Do AI explanations help people know when to trust [AI? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/explanation-studies.qmd) {.no-anchor}
+
+I designed two experiments at the University of Toronto to investigate how people respond to AI recommendations. Explanations increased acceptance of correct advice from 60% to 79%, but we found no clear improvement in detecting incorrect advice. The findings suggest that evaluating AI explanations requires measuring both appropriate reliance and the ability to challenge mistakes.
+:::
+
+{{< include _figures/phd.qmd >}}
+
+::::
+
+:::: featured-study
+::: featured-study-copy
+### [Predicting collision risk from 2.19 million [trips [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/fleet-collision-risk.qmd) {.no-anchor}
+
+How well can an insurer estimate collision risk from driving records? I analysed SK Networks’ fleet data from 3,854 drivers in South Korea. Using R, I compared five algorithms and four ways of handling the small share of drivers with a collision.
+
+Random forest ranked drivers best. But time on the road mattered alongside driving behaviour. A higher score could reflect the demands of a driver’s job.
+:::
+
+{{< include _figures/fleet.qmd >}}
+::::
 
 ::::: {.content-visible unless-profile="release"}
 :::: featured-study
@@ -48,73 +82,24 @@ At \$30 per month and \$75 per hour of engineering capacity, the break-even poin
 
 :::: featured-study
 ::: featured-study-copy
-### [Can driving data predict collision [risk? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/fleet-collision-risk.qmd) {.no-anchor}
+### [Human factors engineering in safety-critical [systems [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/medical-device.qmd) {.no-anchor}
 
-I wrote the R analysis for 2.19 million trips from 3,854 drivers in a South Korean corporate fleet. After screening trips for unreliable data, I compared five classifiers and tested how different approaches to class imbalance affected their performance.
-
-Random forest achieved an AUROC of 0.823. Driving behaviour and time on the road both contributed to predictions, raising a question for insurers about how much a risk score reflects driving behavior vs. type of the work a driver is assigned.
-
-*R · Data validation · Predictive modelling*
+At Kinectrics, I work with engineers on how people operate and maintain nuclear systems. For a medical device, I analysed tasks and risks and planned usability validation. A question I’d test in both settings is whether users notice when they enter the right value for the wrong target.
 :::
 
-```{=html}
-<figure class="result-chart">
-  <strong>AUROC on the held-out test set</strong>
-  <div class="bar-row" style="--value: 82.3%">Random forest <b>0.823</b></div>
-  <div class="bar-row" style="--value: 78.5%">Logistic regression <b>0.785</b></div>
-  <figcaption>Both models used the original training class proportions. Bars use a 0–1 scale. Values are from <a href="https://doi.org/10.1177/03611981251372464">Table 2 of the fleet study</a>.</figcaption>
-</figure>
-```
+{{< include _figures/kinectrics.qmd >}}
+
 ::::
 
 :::: featured-study
 ::: featured-study-copy
-### [Which measures of operator performance can we [trust? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reactor-research.qmd) {.no-anchor}
+### [Comparing machine learning predictions at [Ericsson [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reliability-engineering-interfaces/index.qmd) {.no-anchor}
 
-I led a seven-person research team at the University of Toronto and designed a simulator experiment with 26 participants to evaluate four measures of workload and situation awareness. I tested their reliability, sensitivity and ability to predict performance.
-
-Only the workload questionnaire detected changes in both automation level and operating scenario. Several apparent relationships with performance weakened after accounting for those conditions. The findings help researchers choose what to measure when testing control room designs.
-
-*Experimental design · Metric validation · Statistical modelling*
+At Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare machine learning predictions and the explanations behind them. In our evaluation, Ericsson data scientists used the chart to identify influential inputs, compare explanation methods and check whether the results made sense.
 :::
 
-```{=html}
-<div class="measure-summary">
-  <table class="table" aria-describedby="measure-note">
-<caption>Which measures detected a change?</caption>
-<thead><tr><th scope="col">Measure</th><th scope="col">Automation level</th><th scope="col">Operating scenario</th></tr></thead>
-<tbody>
-  <tr><th scope="row">Workload questionnaire (NASA-TLX)</th><td>Detected</td><td>Detected</td></tr>
-  <tr><th scope="row">Secondary-task performance</th><td>—</td><td>Detected</td></tr>
-  <tr><th scope="row">Self-rated awareness (3D SART)</th><td>Detected</td><td>—</td></tr>
-  <tr><th scope="row">Situation awareness test (SACRI)</th><td>—</td><td>Detected</td></tr>
-</tbody>
-</table>
-  <p id="measure-note">A dash means the study detected no statistically significant effect.</p>
-</div>
-```
+{{< include _figures/ericsson.qmd >}}
+
 ::::
 
-:::: featured-study
-::: featured-study-copy
-### [When do AI explanations improve [decisions? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/explanation-studies.qmd) {.no-anchor}
-
-I designed and ran two controlled experiments to see how explanations changed people’s decisions to accept or override an AI diagnosis.
-
-In the follow-up, participants rejected correct recommendations 40% of the time without an explanation and 21% of the time with three complementary explanation types.
-
-*Behavioural experimentation · Human–AI interaction*
-:::
-
-```{=html}
-<figure class="result-chart">
-  <strong>How often did people reject correct advice?</strong>
-  <div class="bar-row" style="--value: 40%">No explanation <b>40%</b></div>
-  <div class="bar-row" style="--value: 27%">Typical cases + contrast <b>27%</b></div>
-  <div class="bar-row" style="--value: 24%">Typical cases + counterfactual <b>24%</b></div>
-  <div class="bar-row" style="--value: 21%">All three explanations <b>21%</b></div>
-  <figcaption>Mean percentage of correct AI recommendations rejected in the second experiment (n = 24). Bars use a 0–100% scale.</figcaption>
-</figure>
-```
-::::
 :::::::::::::

@@ -1,17 +1,23 @@
 ---
 title: About
+description: Davide Gentile’s work in human factors engineering, experimental research and machine learning in Canada.
 ---
 
 :::: portfolio-prose
-I’m a quantitative researcher interested in how automation can extend human capabilities and how data can help people make better decisions.
+I’m Davide Gentile. I’m interested in how technology can extend human capabilities and how we can measure whether it actually does.
 
-I took a somewhat unconventional path into data science and experimentation: I studied lettere in Bologna, where my coursework ranged from literature, history and philology to computer science; I then moved to Canada, where I got an MSc in cognitive science of language in Hamilton and a PhD in industrial engineering in Toronto.
+I work as a human factors engineering analyst at Kinectrics, where I contribute to [nuclear engineering and medical device projects](work/medical-device.qmd). I also teach data science ethics and law part-time at George Brown Polytechnic.
 
-Along the way, I led a seven-person research team studying the [effects of automation on nuclear control room operators](work/reactor-research.qmd) for Canada’s nuclear regulator. I also designed experiments to determine  [which explanations help people distinguish](work/explanation-studies.qmd) correct from incorrect machine learning predictions, and developed [collision risk models](work/fleet-collision-risk.qmd) using 2M+ trips to inform usage-based insurance pricing.
+Before joining Kinectrics, I led a seven-person research team at the University of Toronto studying [how crews supervise automated reactors](work/reactor-research.qmd). My doctoral research explored [when people should question an AI diagnosis](work/explanation-studies.qmd).
 
-Today, I work in human factors at Kinectrics and teach data science ethics and law part-time at George Brown Polytechnic.
+I’ve also built [collision risk models](work/fleet-collision-risk.qmd) using more than two million trips and worked with a team at Ericsson to [help engineers interpret machine learning predictions](work/reliability-engineering-interfaces/index.qmd).
+
+I came to engineering by way of *lettere* in Bologna, Italy, where I studied literature, history, philology and computer science. I moved to Canada for an MSc in cognitive science of language in Hamilton, Ontario, before getting my PhD in industrial engineering at the University of Toronto.
+
+I still enjoy reading history, especially accounts that let me see a decision through the eyes of someone who didn’t yet know how it would turn out.
 
 ::: profile-links
 [Publications ↗](https://scholar.google.com/citations?user=hpdB69EAAAAJ&hl=en&oi=sra)
+[Contact me on LinkedIn ↗](https://www.linkedin.com/in/davide-gentile-)
 :::
 ::::

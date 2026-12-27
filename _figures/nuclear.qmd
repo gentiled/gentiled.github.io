@@ -1,0 +1,47 @@
+```{=html}
+<figure class="nuclear-plot">
+<strong>Reported workload fell as automation increased</strong>
+<div class="panels">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 182" role="img" aria-label="Start-up. Mean workload scores for procedure types I, II and III: 4.15, 3.85, 3.29.">
+<text x="112" y="15" font-size="15" font-weight="600">Start-up</text>
+<path d="M30 38.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="42.0" class="tick">4.5</text>
+<path d="M30 74.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="78.0" class="tick">4.0</text>
+<path d="M30 110.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="114.0" class="tick">3.5</text>
+<path d="M30 146.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="150.0" class="tick">3.0</text><polyline points="48,63.20 122,84.80 196,125.12" fill="none" stroke="var(--portfolio-blue)" stroke-width="2.4"/>
+<circle cx="48" cy="63.199999999999974" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="48" y="53.199999999999974" class="value">4.15</text>
+<text x="48" y="162" class="tick">Type I</text>
+<circle cx="122" cy="84.8" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="122" y="74.8" class="value">3.85</text>
+<text x="122" y="162" class="tick">Type II</text>
+<circle cx="196" cy="125.12" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="196" y="115.12" class="value">3.29</text>
+<text x="196" y="162" class="tick">Type III</text>
+</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 182" role="img" aria-label="Loss of feedwater. Mean workload scores for procedure types I, II and III: 4.24, 3.90, 3.63.">
+<text x="112" y="15" font-size="15" font-weight="600">Loss of feedwater</text>
+<path d="M30 38.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="42.0" class="tick">4.5</text>
+<path d="M30 74.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="78.0" class="tick">4.0</text>
+<path d="M30 110.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="114.0" class="tick">3.5</text>
+<path d="M30 146.0 H216" stroke="var(--portfolio-rule)"/>
+<text x="12" y="150.0" class="tick">3.0</text><polyline points="48,56.72 122,81.20 196,100.64" fill="none" stroke="var(--portfolio-blue)" stroke-width="2.4"/>
+<circle cx="48" cy="56.719999999999985" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="48" y="46.719999999999985" class="value">4.24</text>
+<text x="48" y="162" class="tick">Type I</text>
+<circle cx="122" cy="81.2" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="122" y="71.2" class="value">3.90</text>
+<text x="122" y="162" class="tick">Type II</text>
+<circle cx="196" cy="100.64000000000001" r="4.3" fill="var(--portfolio-blue)"/>
+<text x="196" y="90.64000000000001" class="value">3.63</text>
+<text x="196" y="162" class="tick">Type III</text>
+</svg></div>
+<figcaption>Mean workload (NASA-TLX, 1–7). Type I showed the procedure, Type II added live data and Type III added controls. <a href="https://doi.org/10.1177/15553434261510195" aria-label="Source for the nuclear workload study">Source ↗</a></figcaption>
+</figure>
+```
