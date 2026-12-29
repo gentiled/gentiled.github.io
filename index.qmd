@@ -7,7 +7,9 @@ description: Experimental research and predictive modelling in human performance
 ::: portfolio-intro
 # Davide Gentile, PhD {.no-anchor}
 
-I study how automation affects human performance. I use experiments and statistical models to examine how people monitor complex systems, spot errors and decide when to intervene.
+**Applied Research & Data Science**
+
+I design experiments and develop statistical and machine learning models to evaluate human performance, predict risk and inform engineering decisions.
 :::
 
 ## Selected work {.no-anchor}
