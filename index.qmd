@@ -3,46 +3,42 @@ pagetitle: Davide Gentile, PhD | Applied Research & Data Science
 description: Experimental research and predictive modelling in human performance, automation and AI-assisted decision-making.
 ---
 
-::::::::::::: portfolio-home
+::::::::::::::::: portfolio-home
 ::: portfolio-intro
 # Davide Gentile, PhD {.no-anchor}
 
-**Applied Research & Data Science**
-
-I study how automation and AI affect human performance and decision-making. I’ve led a research team and used controlled experiments, statistical modelling and machine learning to assess risk and evaluate how people operate complex systems.
+I study how automation affects human performance. I use experiments and statistical models to examine how people monitor complex systems, spot errors and decide when to intervene.
 :::
 
 ## Selected work {.no-anchor}
 
 :::: featured-study
 ::: featured-study-copy
-### [How can operators supervise multiple automated [reactors? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reactor-research.qmd) {.no-anchor}
+### [How can operators supervise multiple automated [reactors? ]{.project-title-end}[→]{.project-arrow aria-hidden="true"}](work/reactor-research.qmd) {.no-anchor}
 
-At the University of Toronto, I led a seven-person team across four studies of nuclear control room automation. I designed a simulator experiment to test how well workload and awareness scores tracked performance. Workload ratings predicted temperature control even after we accounted for the operating scenario and the assistance participants received.
+At the University of Toronto, I led a team of seven across four studies of nuclear control room automation. In the simulator study I designed, participants’ workload ratings helped predict how well they controlled reactor temperature, even after we accounted for the scenario and the level of automation.
 :::
 
 {{< include _figures/nuclear.qmd >}}
-
 ::::
 
 :::: featured-study
 ::: featured-study-copy
-### [Do AI explanations help people know when to trust [AI? [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/explanation-studies.qmd) {.no-anchor}
+### [Can explanations help people spot an AI’s [mistakes? ]{.project-title-end}[→]{.project-arrow aria-hidden="true"}](work/explanation-studies.qmd) {.no-anchor}
 
-I designed two experiments at the University of Toronto to investigate how people respond to AI recommendations. Explanations increased acceptance of correct advice from 60% to 79%, but we found no clear improvement in detecting incorrect advice. The findings suggest that evaluating AI explanations requires measuring both appropriate reliance and the ability to challenge mistakes.
+I designed two experiments at the University of Toronto in which engineering students evaluated AI diagnoses of pump faults. In the second experiment, students accepted correct diagnoses 60% of the time without explanations and 79% with all three explanations. We found no clear improvement in their ability to catch incorrect diagnoses.
 :::
 
 {{< include _figures/phd.qmd >}}
-
 ::::
 
 :::: featured-study
 ::: featured-study-copy
-### [Predicting collision risk from 2.19 million [trips [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/fleet-collision-risk.qmd) {.no-anchor}
+### [Predicting collision risk from 2.19 million [trips ]{.project-title-end}[→]{.project-arrow aria-hidden="true"}](work/fleet-collision-risk.qmd) {.no-anchor}
 
-How well can an insurer estimate collision risk from driving records? I analysed SK Networks’ fleet data from 3,854 drivers in South Korea. Using R, I compared five algorithms and four ways of handling the small share of drivers with a collision.
+I compared 20 models of collision risk in R using SK Networks’ records for 3,854 drivers in South Korea. A random forest performed best at ranking drivers by risk. Time on the road was one of the strongest predictors, alongside rapid changes in speed.
 
-Random forest ranked drivers best. But time on the road mattered alongside driving behaviour. A higher score could reflect the demands of a driver’s job.
+For an insurer, that distinction matters. A high score could reflect how much driving a job requires.
 :::
 
 {{< include _figures/fleet.qmd >}}
@@ -82,24 +78,21 @@ At \$30 per month and \$75 per hour of engineering capacity, the break-even poin
 
 :::: featured-study
 ::: featured-study-copy
-### [Human factors engineering in safety-critical [systems [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/medical-device.qmd) {.no-anchor}
+### [Human factors engineering in safety-critical [systems ]{.project-title-end}[→]{.project-arrow aria-hidden="true"}](work/medical-device.qmd) {.no-anchor}
 
-At Kinectrics, I work with engineers on how people operate and maintain nuclear systems. For a medical device, I analysed tasks and risks and planned usability validation. A question I’d test in both settings is whether users notice when they enter the right value for the wrong target.
+How would someone notice if they entered the right value for the wrong target? This is the kind of question I consider at Kinectrics, where I work with engineers on the operation and maintenance of nuclear systems. I also analysed tasks and risks and planned usability validation for a medical device.
 :::
 
 {{< include _figures/kinectrics.qmd >}}
-
 ::::
 
 :::: featured-study
 ::: featured-study-copy
-### [Comparing machine learning predictions at [Ericsson [→]{.project-arrow aria-hidden="true"}]{.project-title-end}](work/reliability-engineering-interfaces/index.qmd) {.no-anchor}
+### [Comparing machine learning predictions at [Ericsson ]{.project-title-end}[→]{.project-arrow aria-hidden="true"}](work/reliability-engineering-interfaces/index.qmd) {.no-anchor}
 
-At Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare machine learning predictions and the explanations behind them. In our evaluation, Ericsson data scientists used the chart to identify influential inputs, compare explanation methods and check whether the results made sense.
+Two models can make the same prediction for different reasons. At Ericsson’s Global AI Accelerator, I helped design a polar chart for reliability engineers to compare model predictions and explanations. In our evaluation, Ericsson data scientists used it to identify influential inputs and compare explanation methods.
 :::
 
 {{< include _figures/ericsson.qmd >}}
-
 ::::
-
-:::::::::::::
+:::::::::::::::::

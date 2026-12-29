@@ -1,23 +1,19 @@
 ---
 title: About
-description: Davide Gentile’s work in human factors engineering, experimental research and machine learning in Canada.
 ---
 
 :::: portfolio-prose
-I’m Davide Gentile. I’m interested in how technology can extend human capabilities and how we can measure whether it actually does.
 
-I work as a human factors engineering analyst at Kinectrics, where I contribute to [nuclear engineering and medical device projects](work/medical-device.qmd). I also teach data science ethics and law part-time at George Brown Polytechnic.
+I’m a human factors engineering analyst at Kinectrics, where I work on [nuclear systems and medical devices](work/medical-device.qmd). I also teach ethics and law in data science part-time at George Brown Polytechnic.
 
-Before joining Kinectrics, I led a seven-person research team at the University of Toronto studying [how crews supervise automated reactors](work/reactor-research.qmd). My doctoral research explored [when people should question an AI diagnosis](work/explanation-studies.qmd).
+Before joining Kinectrics, I led a team of seven at the University of Toronto studying [how crews supervise automated reactors](work/reactor-research.qmd). During my PhD, I studied [how explanations affect people’s willingness to accept an AI diagnosis](work/explanation-studies.qmd).
 
-I’ve also built [collision risk models](work/fleet-collision-risk.qmd) using more than two million trips and worked with a team at Ericsson to [help engineers interpret machine learning predictions](work/reliability-engineering-interfaces/index.qmd).
+I’ve also built [models of collision risk](work/fleet-collision-risk.qmd) from fleet records and helped design [a tool for comparing machine learning predictions](work/reliability-engineering-interfaces/index.qmd) at Ericsson.
 
-I came to engineering by way of *lettere* in Bologna, Italy, where I studied literature, history, philology and computer science. I moved to Canada for an MSc in cognitive science of language in Hamilton, Ontario, before getting my PhD in industrial engineering at the University of Toronto.
+I started out studying *lettere* in Bologna, Italy, where my coursework ranged from literature and history to philology and computer science. I moved to Canada for an MSc in cognitive science of language in Hamilton, Ontario, before getting my PhD in industrial engineering at the University of Toronto.
 
-I still enjoy reading history, especially accounts that let me see a decision through the eyes of someone who didn’t yet know how it would turn out.
 
 ::: profile-links
 [Publications ↗](https://scholar.google.com/citations?user=hpdB69EAAAAJ&hl=en&oi=sra)
-[Contact me on LinkedIn ↗](https://www.linkedin.com/in/davide-gentile-)
 :::
 ::::
